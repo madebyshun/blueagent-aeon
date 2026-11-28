@@ -1,0 +1,565 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Security Digest — 2026-11-28",
+        "description": "3 actively exploited (KEV), 3 to schedule, 1 to monitor"
+      },
+      "children": [
+        "verdict-intro",
+        "sep1",
+        "patch-today-stack",
+        "sep2",
+        "patch-week-stack",
+        "sep3",
+        "monitor-stack"
+      ]
+    },
+    "verdict-intro": {
+      "type": "Text",
+      "props": {
+        "text": "Verdict: 3 actively exploited (KEV), 3 to schedule, 1 to monitor. Sources: CISA KEV, GH Advisory, EPSS",
+        "variant": "lead"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "patch-today-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "patch-today-heading",
+        "cve-133469-entry",
+        "cve-131914-entry",
+        "cve-132224-entry"
+      ]
+    },
+    "patch-today-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "PATCH TODAY",
+        "level": "h2"
+      }
+    },
+    "cve-133469-entry": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-133469-link",
+        "cve-133469-desc",
+        "cve-133469-meta",
+        "cve-133469-action"
+      ]
+    },
+    "cve-133469-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-133469 — xo-server (npm)",
+        "href": "https://github.com/advisories/GHSA-2r3w-c2vx-fv5g",
+        "source": "CISA KEV"
+      }
+    },
+    "cve-133469-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Empty-object login token bypasses all auth; attackers take admin over Xen Orchestra VM fleets. Actively exploited. No patch yet.",
+        "variant": "body"
+      }
+    },
+    "cve-133469-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "cve-133469-badge-kev",
+        "cve-133469-epss",
+        "cve-133469-cvss"
+      ]
+    },
+    "cve-133469-badge-kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV 2026-11-25",
+        "variant": "destructive"
+      }
+    },
+    "cve-133469-epss": {
+      "type": "Stat",
+      "props": {
+        "label": "EPSS",
+        "value": "0.333"
+      }
+    },
+    "cve-133469-cvss": {
+      "type": "Stat",
+      "props": {
+        "label": "CVSS",
+        "value": "9.8"
+      }
+    },
+    "cve-133469-action": {
+      "type": "Alert",
+      "props": {
+        "type": "error",
+        "message": "Block internet exposure; apply CISA BOD 26-04 mitigations immediately."
+      }
+    },
+    "cve-131914-entry": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-131914-link",
+        "cve-131914-desc",
+        "cve-131914-meta",
+        "cve-131914-action"
+      ]
+    },
+    "cve-131914-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-131914 — Idunno.AntiCsrf (NuGet)",
+        "href": "https://cve.threatint.com/CVE/CVE-2026-131914",
+        "source": "CISA KEV"
+      }
+    },
+    "cve-131914-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Deserialization/object injection in ASP.NET CSRF library → unauth'd RCE.",
+        "variant": "body"
+      }
+    },
+    "cve-131914-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "cve-131914-badge-kev",
+        "cve-131914-epss",
+        "cve-131914-cvss"
+      ]
+    },
+    "cve-131914-badge-kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV 2026-11-24",
+        "variant": "destructive"
+      }
+    },
+    "cve-131914-epss": {
+      "type": "Stat",
+      "props": {
+        "label": "EPSS",
+        "value": "0.042"
+      }
+    },
+    "cve-131914-cvss": {
+      "type": "Stat",
+      "props": {
+        "label": "CVSS",
+        "value": "9.3"
+      }
+    },
+    "cve-131914-action": {
+      "type": "Alert",
+      "props": {
+        "type": "error",
+        "message": "Upgrade Idunno.AntiCsrf to ≥0.9.1.0 and redeploy today."
+      }
+    },
+    "cve-132224-entry": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-132224-link",
+        "cve-132224-desc",
+        "cve-132224-meta",
+        "cve-132224-action"
+      ]
+    },
+    "cve-132224-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-132224 — Optimizely Web Experimentation",
+        "href": "https://www.bitsight.com/blog/cve-2026-132224-optimizely-third-party-supply-chain-attack",
+        "source": "Bitsight"
+      }
+    },
+    "cve-132224-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Supply chain: hijacked Optimizely JS snippets delivered crypto-clipper malware to 178 orgs, Nov 16–24. KEV due date was yesterday.",
+        "variant": "body"
+      }
+    },
+    "cve-132224-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "cve-132224-badge-kev",
+        "cve-132224-epss",
+        "cve-132224-cvss"
+      ]
+    },
+    "cve-132224-badge-kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV 2026-11-24",
+        "variant": "destructive"
+      }
+    },
+    "cve-132224-epss": {
+      "type": "Stat",
+      "props": {
+        "label": "EPSS",
+        "value": "0.011"
+      }
+    },
+    "cve-132224-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS N/A",
+        "variant": "outline"
+      }
+    },
+    "cve-132224-action": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "message": "Audit all Optimizely snippet deployments Nov 16–24; check IOCs via Sophos/Bitsight reports."
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "patch-week-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "patch-week-heading",
+        "cve-59726-entry",
+        "cve-133311-entry",
+        "cve-64855-entry"
+      ]
+    },
+    "patch-week-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "PATCH THIS WEEK",
+        "level": "h2"
+      }
+    },
+    "cve-59726-entry": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-59726-link",
+        "cve-59726-desc",
+        "cve-59726-meta",
+        "cve-59726-action"
+      ]
+    },
+    "cve-59726-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-59726 — ruflo (npm, MCP bridge)",
+        "href": "https://github.com/advisories/GHSA-c4hm-4h84-2cf3",
+        "source": "GitHub Advisory"
+      }
+    },
+    "cve-59726-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Unauth'd RCE in default Docker Compose deploy of ruflo MCP bridge. Affects AI agent setups.",
+        "variant": "body"
+      }
+    },
+    "cve-59726-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "cve-59726-cvss",
+        "cve-59726-epss"
+      ]
+    },
+    "cve-59726-cvss": {
+      "type": "Stat",
+      "props": {
+        "label": "CVSS",
+        "value": "10.0"
+      }
+    },
+    "cve-59726-epss": {
+      "type": "Stat",
+      "props": {
+        "label": "EPSS",
+        "value": "0.062"
+      }
+    },
+    "cve-59726-action": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "message": "Schedule upgrade: ruflo → ≥3.16.3."
+      }
+    },
+    "cve-133311-entry": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-133311-link",
+        "cve-133311-desc",
+        "cve-133311-meta",
+        "cve-133311-action"
+      ]
+    },
+    "cve-133311-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-133311 — Mitel MiCollab AWV",
+        "href": "https://stack.watch/vuln/CVE-2026-133311/",
+        "source": "CISA KEV"
+      }
+    },
+    "cve-133311-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Predictable session identifiers leak sensitive info; exploited in the wild per CISA.",
+        "variant": "body"
+      }
+    },
+    "cve-133311-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "cve-133311-badge-kev",
+        "cve-133311-cvss",
+        "cve-133311-epss"
+      ]
+    },
+    "cve-133311-badge-kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV 2026-11-25",
+        "variant": "secondary"
+      }
+    },
+    "cve-133311-cvss": {
+      "type": "Stat",
+      "props": {
+        "label": "CVSS",
+        "value": "~5.9"
+      }
+    },
+    "cve-133311-epss": {
+      "type": "Stat",
+      "props": {
+        "label": "EPSS",
+        "value": "0.011"
+      }
+    },
+    "cve-133311-action": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "message": "Schedule upgrade: MiCollab → ≥10.3.0.19."
+      }
+    },
+    "cve-64855-entry": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-64855-link",
+        "cve-64855-desc",
+        "cve-64855-meta",
+        "cve-64855-action"
+      ]
+    },
+    "cve-64855-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-64855 — soapbar (pip)",
+        "href": "https://github.com/advisories/GHSA-859w-52fx-hcm6",
+        "source": "GitHub Advisory"
+      }
+    },
+    "cve-64855-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Unauthenticated cert forgery bypasses SOAP envelope signature validation.",
+        "variant": "body"
+      }
+    },
+    "cve-64855-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "cve-64855-cvss",
+        "cve-64855-epss"
+      ]
+    },
+    "cve-64855-cvss": {
+      "type": "Stat",
+      "props": {
+        "label": "CVSS",
+        "value": "8.2"
+      }
+    },
+    "cve-64855-epss": {
+      "type": "Stat",
+      "props": {
+        "label": "EPSS",
+        "value": "0.002"
+      }
+    },
+    "cve-64855-action": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "message": "Schedule upgrade: soapbar → ≥0.13.0."
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "monitor-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "monitor-heading",
+        "cve-64670-entry"
+      ]
+    },
+    "monitor-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "MONITOR",
+        "level": "h2"
+      }
+    },
+    "cve-64670-entry": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-64670-link",
+        "cve-64670-desc",
+        "cve-64670-meta",
+        "cve-64670-action"
+      ]
+    },
+    "cve-64670-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-64670 — @waline/client (npm)",
+        "href": "https://github.com/advisories/GHSA-crj3-q72p-ggqm",
+        "source": "GitHub Advisory"
+      }
+    },
+    "cve-64670-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Stored XSS via unsanitized comment edit previews; can exfiltrate admin tokens. No fix available.",
+        "variant": "body"
+      }
+    },
+    "cve-64670-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "cve-64670-cvss",
+        "cve-64670-epss",
+        "cve-64670-no-patch"
+      ]
+    },
+    "cve-64670-cvss": {
+      "type": "Stat",
+      "props": {
+        "label": "CVSS",
+        "value": "9.3"
+      }
+    },
+    "cve-64670-epss": {
+      "type": "Stat",
+      "props": {
+        "label": "EPSS",
+        "value": "0.004"
+      }
+    },
+    "cve-64670-no-patch": {
+      "type": "Badge",
+      "props": {
+        "text": "No patch",
+        "variant": "outline"
+      }
+    },
+    "cve-64670-action": {
+      "type": "Alert",
+      "props": {
+        "type": "info",
+        "message": "Track GHSA-crj3-q72p-ggqm; avoid exposing admin UI; watch for patched release."
+      }
+    }
+  }
+}
