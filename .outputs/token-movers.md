@@ -1,42 +1,42 @@
-*Token Movers — 2026-11-27*
+*Token Movers — 2026-11-28*
 
-_Mixed tape with mild red bias — BTC -1.5%, median top-50 near flat; ~53% of non-stable top-100 green, led by mid-cap DeFi/AI names while BTC, ETH, XMR drag._
+_Broad risk-off — ~12% of non-stable top-100 green, BTC -0.9%; median top-50 around -2.4%; most L1s and DeFi down with selective reversals in Monero and Mantle._
 
 *Top Winners (24h)*
-1. BTW (Bitway) — $1.160  +16.6% / 7d +76.9% / 1h -0.9%  •  $15M / #45  [BREAKOUT]
-2. SKY (Sky) — $0.04959  +7.7% / 7d +13.5% / 1h +4.3%  •  $33M / #63
-3. GEOD (Geodnet) — $0.1922  +7.5% / 7d -0.8% / 1h -1.4%  •  $1.2M / #188
-4. SOXLB (Semicon Bull 3X ETF) — $36.07  +7.2% / 7d +3.7% / 1h +0.4%  •  $80M / #208
-5. FET (ASI Alliance) — $0.1262  +5.8% / 7d +9.9% / 1h +0.2%  •  $104M / #124
-6. SENT (Sentient) — $0.02278  +5.0% / 7d +11.3% / 1h -1.6%  •  $13M / #171
-7. RENDER (Render) — $1.400  +4.9% / 7d +10.3% / 1h -0.5%  •  $33M / #79
-8. JUP (Jupiter) — $0.2479  +4.6% / 7d +10.8% / 1h +0.7%  •  $56M / #77
-9. APEPE (Ape and Pepe) — $0.0000015  +4.4% / 7d -1.5% / 1h +0.2%  •  $20M / #122
-10. NIGHT (Midnight) — $0.05033  +4.1% / 7d +17.7% / 1h +1.2%  •  $32M / #75
+1. O (o1.exchange) — $0.895  +34.0% / 7d +54.5% / 1h -7.5%  •  $177M / #185  [PUMP-RISK][TRENDING+UP]
+2. XMR (Monero) — $434.14  +8.2% / 7d -8.3% / 1h +4.3%  •  $68.3M / #14  [MAJOR]
+3. MNT (Mantle) — $0.394  +6.3% / 7d +6.4% / 1h +0.3%  •  $69M / #57
+4. BTW (Bitway) — $1.22  +5.6% / 7d +86.7% / 1h -2.6%  •  $30.4M / #43 (day 4, fading)
+5. BDX (Beldex) — $0.0644  +3.3% / 7d -7.9% / 1h +1.6%  •  $6.5M / #94
+6. SOSO (SoSoValue) — $0.327  +3.7% / 7d +24.4% / 1h -0.7%  •  $5.1M / #210
+7. GOMINING — $0.377  +1.9% / 7d +5.1% / 1h -0.1%  •  $17M / #181
+8. GMX — $8.45  +1.3% / 7d +18.5% / 1h +0.2%  •  $5.7M / #249
+9. STX (Stacks) — $0.2632  +1.6% / 7d +6.5% / 1h +0.2%  •  $12.1M / #97
+10. BCH (Bitcoin Cash) — $208.86  +1.1% / 7d +5.0% / 1h +1.4%  •  $84.2M / #22  [MAJOR]
 
 *Top Losers (24h)*
-1. WLFI (World Liberty Financial) — $0.03581  -15.5% / 7d -17.8% / 1h -3.0%  •  $47M / #65
-2. PEARL (Pearl) — $1.740  -10.7% / 7d -15.2% / 1h -0.0%  •  $19M / #84  [TRENDING+DOWN]
-3. XMR (Monero) — $402.6  -10.0% / 7d -11.0% / 1h -0.2%  •  $139M / #14  [MAJOR] [TRENDING+DOWN]
-4. RAIN (Rain) — $0.002304  -9.4% / 7d -36.6% / 1h +0.3%  •  $8.0M / #47
-5. FF (Falcon Finance) — $0.09426  -9.2% / 7d -6.5% / 1h -2.0%  •  $4.3M / #118
-6. BDX (Beldex) — $0.06234  -7.5% / 7d -10.4% / 1h +0.2%  •  $7.1M / #98
-7. BAT (Basic Attention) — $0.07463  -7.0% / 7d -6.2% / 1h +0.2%  •  $8.1M / #225
-8. SEI (Sei) — $0.03791  -6.0% / 7d +9.3% / 1h -1.2%  •  $54M / #136
-9. PI (Pi Network) — $0.05114  -5.8% / 7d +5.3% / 1h +0.0%  •  $3.6M / #91
-10. DRV (Derive) — $0.3654  -5.5% / 7d +48.9% / 1h +0.9%  •  $8.0M / #109  [TRENDING+DOWN]
+1. WLFI (World Liberty Fin.) — $0.01686  -54.9% / 7d -60.9% / 1h +5.0%  •  $571M / #93  [CAPITULATION][TRENDING+DOWN]
+2. TRUMP (Official Trump) — $0.751  -13.3% / 7d -14.6% / 1h +2.3%  •  $194M / #146  [TRENDING+DOWN][CAPITULATION]
+3. MET (Meteora) — $0.176  -11.8% / 7d -24.1% / 1h +1.2%  •  $7.5M / #239
+4. MON (Monad) — $0.00947  -7.9% / 7d -29.8% / 1h -0.5%  •  $20.5M / #140
+5. EIGEN (EigenCloud) — $0.104  -6.8% / 7d -10.0% / 1h +0.6%  •  $7.2M / #229
+6. PIEVERSE — $3.94  -6.4% / 7d +20.2% / 1h +1.5%  •  $33.4M / #65
+7. BEAM — $0.00305  -6.2% / 7d -12.9% / 1h -0.5%  •  $5.0M / #165
+8. FIL (Filecoin) — $0.5046  -5.8% / 7d -2.8% / 1h +1.1%  •  $38.1M / #104
+9. VET (VeChain) — $0.00468  -5.8% / 7d +1.6% / 1h +0.4%  •  $4.8M / #108
+10. ICP (Internet Computer) — $1.90  -5.6% / 7d -1.7% / 1h +0.2%  •  $31M / #66
 
 *Trending*
-1. PENGU (Pudgy Penguins) — #127, $0.004451, +0.8%
-2. PUMPCHAN — #865, $0.01581, +0.0%
-3. PORTAL — #504, $0.03918, +214.0%  [PUMP-RISK]
-4. ZYLO (Zylo Ecosystem) — #724, $0.02453, +1.7%
-5. ZEC (Zcash) — #11, $739.8, +3.0%
-6. BTC (Bitcoin) — #1, $59,732, -1.5%
-7. HYPE (Hyperliquid) — #10, $64.03, +2.2%
+1. WLFI — #93, $0.01698, -54.9%  [CAPITULATION][TRENDING+DOWN]
+2. VAR (Variational X) — #948, $0.01300, +251.4%  [PUMP-RISK]
+3. ZYLO — #713, $0.0245, -0.3%
+4. PUMPCHAN — #974, $0.01229, -23.0%
+5. TRUMP — #146, $0.751, -13.3%  [TRENDING+DOWN]
+6. ZEC (Zcash) — #11, $718.83, -3.7%
+7. PENGU (Pudgy Penguins) — #131, $0.00428, -4.4%
 
 *Notable*
-• PORTAL trending #3 (rank #504) — +214% [PUMP-RISK]: extreme pump, manipulation probability very high
-• BTW day 3: [BREAKOUT] 24h +16.6% / 7d +77% — rare 3-day sustained momentum
-• XMR + PEARL [TRENDING+DOWN] 2nd consecutive day — privacy coin flush continues
-• SEI +20% yesterday → -6% today; BAT +5.4% → -7.0% — 1-day runner reversals confirmed
+• WLFI trending #1, down 55% on $571M volume (1.1× mcap) — [CAPITULATION][TRENDING+DOWN]; second day of collapse
+• VAR (Variational X) trending #2 at rank #948, +251% — extreme [PUMP-RISK], micro-cap
+• O (o1.exchange) rank #185 up 34% trending — [PUMP-RISK][TRENDING+UP], $177M volume on $143M mcap
+• TRUMP trending −13% on $194M volume (88% of mcap in 24h) — [TRENDING+DOWN][CAPITULATION]
