@@ -1,0 +1,945 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Narrative Tracker — 2026-11-28"
+      },
+      "children": [
+        "transitions-section",
+        "sep-1",
+        "reflexivity-section",
+        "sep-2",
+        "positions-section",
+        "sep-3",
+        "map-section"
+      ]
+    },
+    "transitions-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "transitions-heading",
+        "transition-1",
+        "transition-2",
+        "transition-3",
+        "transition-4"
+      ]
+    },
+    "transitions-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "TRANSITIONS",
+        "level": "h2"
+      }
+    },
+    "transition-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "trans-1-badges",
+        "trans-1-text"
+      ]
+    },
+    "trans-1-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-new",
+        "badge-wlfi-title"
+      ]
+    },
+    "badge-new": {
+      "type": "Badge",
+      "props": {
+        "text": "NEW",
+        "variant": "default"
+      }
+    },
+    "badge-wlfi-title": {
+      "type": "Badge",
+      "props": {
+        "text": "WLFI/Political Token Capitulation",
+        "variant": "outline"
+      }
+    },
+    "trans-1-text": {
+      "type": "Text",
+      "props": {
+        "text": "WLFI -55% day 2 (1.1× mcap vol, trending); TRUMP -13% capitulation same session; political meme space unwinding fast",
+        "variant": "body"
+      }
+    },
+    "transition-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "trans-2-badges",
+        "trans-2-text"
+      ]
+    },
+    "trans-2-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-promoted",
+        "badge-meme-pump-title"
+      ]
+    },
+    "badge-promoted": {
+      "type": "Badge",
+      "props": {
+        "text": "PROMOTED",
+        "variant": "secondary"
+      }
+    },
+    "badge-meme-pump-title": {
+      "type": "Badge",
+      "props": {
+        "text": "Meme/Pump Rotation Emerging → Rising",
+        "variant": "outline"
+      }
+    },
+    "trans-2-text": {
+      "type": "Text",
+      "props": {
+        "text": "2nd consecutive day active; rotation shifted from mid-caps (PORTAL +214% yesterday) to micro-caps (VAR +251% rank #948, ZYLO trending); PUMPCHAN+PENGU still active",
+        "variant": "body"
+      }
+    },
+    "transition-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "trans-3-badges",
+        "trans-3-text"
+      ]
+    },
+    "trans-3-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-demoted",
+        "badge-privacy-title"
+      ]
+    },
+    "badge-demoted": {
+      "type": "Badge",
+      "props": {
+        "text": "DEMOTED",
+        "variant": "secondary"
+      }
+    },
+    "badge-privacy-title": {
+      "type": "Badge",
+      "props": {
+        "text": "Privacy Coin Flush Rising → Fading",
+        "variant": "outline"
+      }
+    },
+    "trans-3-text": {
+      "type": "Text",
+      "props": {
+        "text": "XMR +8.2% bounce today after -10% day 1; flush energy exhausting; ZEC still fear-of-contagion but no new Zcash catalyst",
+        "variant": "body"
+      }
+    },
+    "transition-4": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "trans-4-badges",
+        "trans-4-text"
+      ]
+    },
+    "trans-4-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-dead",
+        "badge-holiday-title"
+      ]
+    },
+    "badge-dead": {
+      "type": "Badge",
+      "props": {
+        "text": "DEAD",
+        "variant": "destructive"
+      }
+    },
+    "badge-holiday-title": {
+      "type": "Badge",
+      "props": {
+        "text": "Pre-Holiday Altcoin Rally",
+        "variant": "outline"
+      }
+    },
+    "trans-4-text": {
+      "type": "Text",
+      "props": {
+        "text": "Nov 27 options expiry resolved; BTC -0.9%; ~12% alts green; rally narrative fully collapsed",
+        "variant": "body"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "reflexivity-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "reflexivity-heading",
+        "reflexivity-alert-1",
+        "reflexivity-alert-2"
+      ]
+    },
+    "reflexivity-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "REFLEXIVITY ALERT",
+        "level": "h2"
+      }
+    },
+    "reflexivity-alert-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "refl-1-title",
+        "refl-1-text"
+      ]
+    },
+    "refl-1-title": {
+      "type": "Heading",
+      "props": {
+        "text": "WLFI/Political Token",
+        "level": "h4"
+      }
+    },
+    "refl-1-text": {
+      "type": "Text",
+      "props": {
+        "text": "political narrative drove speculative inflows on Trump endorsement alone; now unwinding at 1.1× mcap vol day 2 — the story built the trade and the trade is now reversing",
+        "variant": "body"
+      }
+    },
+    "reflexivity-alert-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "refl-2-title",
+        "refl-2-text"
+      ]
+    },
+    "refl-2-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Meme/Pump Rotation",
+        "level": "h4"
+      }
+    },
+    "refl-2-text": {
+      "type": "Text",
+      "props": {
+        "text": "each cycle rotates to smaller caps (PORTAL → VAR rank #948); the rotation narrative is self-perpetuating but diminishing returns per cycle",
+        "variant": "body"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "positions-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "positions-heading",
+        "position-1",
+        "position-2",
+        "position-3",
+        "position-4",
+        "position-5",
+        "position-6",
+        "position-7",
+        "position-8"
+      ]
+    },
+    "positions-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "POSITIONS",
+        "level": "h2"
+      }
+    },
+    "position-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-1-badges",
+        "pos-1-text"
+      ]
+    },
+    "pos-1-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-1-action",
+        "pos-1-name",
+        "pos-1-rank",
+        "pos-1-sentiment"
+      ]
+    },
+    "pos-1-action": {
+      "type": "Badge",
+      "props": {
+        "text": "FADE",
+        "variant": "destructive"
+      }
+    },
+    "pos-1-name": {
+      "type": "Badge",
+      "props": {
+        "text": "WLFI/Political Token Capitulation",
+        "variant": "outline"
+      }
+    },
+    "pos-1-rank": {
+      "type": "Badge",
+      "props": {
+        "text": "mindshare 2 ↑↑",
+        "variant": "outline"
+      }
+    },
+    "pos-1-sentiment": {
+      "type": "Badge",
+      "props": {
+        "text": "Bear",
+        "variant": "destructive"
+      }
+    },
+    "pos-1-text": {
+      "type": "Text",
+      "props": {
+        "text": "day 2 cap volume, peak likely passed; bear case: Trump news could reignite",
+        "variant": "body"
+      }
+    },
+    "position-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-2-badges",
+        "pos-2-text"
+      ]
+    },
+    "pos-2-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-2-action",
+        "pos-2-name",
+        "pos-2-rank",
+        "pos-2-sentiment"
+      ]
+    },
+    "pos-2-action": {
+      "type": "Badge",
+      "props": {
+        "text": "RIDE",
+        "variant": "secondary"
+      }
+    },
+    "pos-2-name": {
+      "type": "Badge",
+      "props": {
+        "text": "Meme/Pump Rotation",
+        "variant": "outline"
+      }
+    },
+    "pos-2-rank": {
+      "type": "Badge",
+      "props": {
+        "text": "3 →",
+        "variant": "outline"
+      }
+    },
+    "pos-2-sentiment": {
+      "type": "Badge",
+      "props": {
+        "text": "Cope",
+        "variant": "outline"
+      }
+    },
+    "pos-2-text": {
+      "type": "Text",
+      "props": {
+        "text": "BTW +5.6%, PUMPCHAN+PENGU trending, VAR +251%; rotation still active; bear case: each cycle diminishes",
+        "variant": "body"
+      }
+    },
+    "position-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-3-badges",
+        "pos-3-text"
+      ]
+    },
+    "pos-3-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-3-action",
+        "pos-3-name",
+        "pos-3-rank",
+        "pos-3-sentiment"
+      ]
+    },
+    "pos-3-action": {
+      "type": "Badge",
+      "props": {
+        "text": "WATCH",
+        "variant": "outline"
+      }
+    },
+    "pos-3-name": {
+      "type": "Badge",
+      "props": {
+        "text": "AI Agent Security Risk",
+        "variant": "outline"
+      }
+    },
+    "pos-3-rank": {
+      "type": "Badge",
+      "props": {
+        "text": "2 →",
+        "variant": "outline"
+      }
+    },
+    "pos-3-sentiment": {
+      "type": "Badge",
+      "props": {
+        "text": "Bear",
+        "variant": "destructive"
+      }
+    },
+    "pos-3-text": {
+      "type": "Text",
+      "props": {
+        "text": "CSA 31 vulns, Virtuals exploit unresolved; no escalation today",
+        "variant": "body"
+      }
+    },
+    "position-4": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-4-badges",
+        "pos-4-text"
+      ]
+    },
+    "pos-4-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-4-action",
+        "pos-4-name",
+        "pos-4-rank",
+        "pos-4-sentiment"
+      ]
+    },
+    "pos-4-action": {
+      "type": "Badge",
+      "props": {
+        "text": "FADE",
+        "variant": "destructive"
+      }
+    },
+    "pos-4-name": {
+      "type": "Badge",
+      "props": {
+        "text": "Privacy Coin Flush",
+        "variant": "outline"
+      }
+    },
+    "pos-4-rank": {
+      "type": "Badge",
+      "props": {
+        "text": "3 ↓",
+        "variant": "outline"
+      }
+    },
+    "pos-4-sentiment": {
+      "type": "Badge",
+      "props": {
+        "text": "Mixed",
+        "variant": "outline"
+      }
+    },
+    "pos-4-text": {
+      "type": "Text",
+      "props": {
+        "text": "XMR bouncing; flush losing momentum",
+        "variant": "body"
+      }
+    },
+    "position-5": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-5-badges",
+        "pos-5-text"
+      ]
+    },
+    "pos-5-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-5-action",
+        "pos-5-name",
+        "pos-5-rank",
+        "pos-5-sentiment"
+      ]
+    },
+    "pos-5-action": {
+      "type": "Badge",
+      "props": {
+        "text": "RIDE",
+        "variant": "secondary"
+      }
+    },
+    "pos-5-name": {
+      "type": "Badge",
+      "props": {
+        "text": "x402 Agentic Payments",
+        "variant": "outline"
+      }
+    },
+    "pos-5-rank": {
+      "type": "Badge",
+      "props": {
+        "text": "3 →",
+        "variant": "outline"
+      }
+    },
+    "pos-5-sentiment": {
+      "type": "Badge",
+      "props": {
+        "text": "Mixed",
+        "variant": "outline"
+      }
+    },
+    "pos-5-text": {
+      "type": "Text",
+      "props": {
+        "text": "agents outperforming AI tokens this week; infra traction continues; security risk clouds thesis",
+        "variant": "body"
+      }
+    },
+    "position-6": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-6-badges",
+        "pos-6-text"
+      ]
+    },
+    "pos-6-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-6-action",
+        "pos-6-name",
+        "pos-6-rank",
+        "pos-6-sentiment"
+      ]
+    },
+    "pos-6-action": {
+      "type": "Badge",
+      "props": {
+        "text": "RIDE",
+        "variant": "secondary"
+      }
+    },
+    "pos-6-name": {
+      "type": "Badge",
+      "props": {
+        "text": "RWA Tokenization / Chainlink",
+        "variant": "outline"
+      }
+    },
+    "pos-6-rank": {
+      "type": "Badge",
+      "props": {
+        "text": "4 →",
+        "variant": "outline"
+      }
+    },
+    "pos-6-sentiment": {
+      "type": "Badge",
+      "props": {
+        "text": "Bull",
+        "variant": "secondary"
+      }
+    },
+    "pos-6-text": {
+      "type": "Text",
+      "props": {
+        "text": "structural thesis intact, no new catalyst",
+        "variant": "body"
+      }
+    },
+    "position-7": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-7-badges",
+        "pos-7-text"
+      ]
+    },
+    "pos-7-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-7-action",
+        "pos-7-name",
+        "pos-7-rank",
+        "pos-7-sentiment"
+      ]
+    },
+    "pos-7-action": {
+      "type": "Badge",
+      "props": {
+        "text": "RIDE",
+        "variant": "secondary"
+      }
+    },
+    "pos-7-name": {
+      "type": "Badge",
+      "props": {
+        "text": "Stablecoin / CLARITY Act",
+        "variant": "outline"
+      }
+    },
+    "pos-7-rank": {
+      "type": "Badge",
+      "props": {
+        "text": "4 →",
+        "variant": "outline"
+      }
+    },
+    "pos-7-sentiment": {
+      "type": "Badge",
+      "props": {
+        "text": "Bull",
+        "variant": "secondary"
+      }
+    },
+    "pos-7-text": {
+      "type": "Text",
+      "props": {
+        "text": "bill still in play",
+        "variant": "body"
+      }
+    },
+    "position-8": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-8-badges",
+        "pos-8-text"
+      ]
+    },
+    "pos-8-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-8-action",
+        "pos-8-name",
+        "pos-8-rank",
+        "pos-8-sentiment"
+      ]
+    },
+    "pos-8-action": {
+      "type": "Badge",
+      "props": {
+        "text": "RIDE",
+        "variant": "secondary"
+      }
+    },
+    "pos-8-name": {
+      "type": "Badge",
+      "props": {
+        "text": "AI Agent Economy",
+        "variant": "outline"
+      }
+    },
+    "pos-8-rank": {
+      "type": "Badge",
+      "props": {
+        "text": "4 →",
+        "variant": "outline"
+      }
+    },
+    "pos-8-sentiment": {
+      "type": "Badge",
+      "props": {
+        "text": "Peak",
+        "variant": "outline"
+      }
+    },
+    "pos-8-text": {
+      "type": "Text",
+      "props": {
+        "text": "agents beating AI tokens; structural not speculative",
+        "variant": "body"
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "map-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "map-heading",
+        "map-emerging",
+        "map-rising",
+        "map-peak",
+        "map-fading",
+        "map-dead"
+      ]
+    },
+    "map-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "MAP",
+        "level": "h2"
+      }
+    },
+    "map-emerging": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "map-emerging-label",
+        "map-emerging-items"
+      ]
+    },
+    "map-emerging-label": {
+      "type": "Badge",
+      "props": {
+        "text": "Emerging",
+        "variant": "outline"
+      }
+    },
+    "map-emerging-items": {
+      "type": "Text",
+      "props": {
+        "text": "AI Agent Security Risk",
+        "variant": "body"
+      }
+    },
+    "map-rising": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "map-rising-label",
+        "map-rising-items"
+      ]
+    },
+    "map-rising-label": {
+      "type": "Badge",
+      "props": {
+        "text": "Rising",
+        "variant": "outline"
+      }
+    },
+    "map-rising-items": {
+      "type": "Text",
+      "props": {
+        "text": "Meme/Pump Rotation, x402 Agentic Payments, RWA Tokenization, WLFI/Political Token Capitulation",
+        "variant": "body"
+      }
+    },
+    "map-peak": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "map-peak-label",
+        "map-peak-items"
+      ]
+    },
+    "map-peak-label": {
+      "type": "Badge",
+      "props": {
+        "text": "Peak",
+        "variant": "outline"
+      }
+    },
+    "map-peak-items": {
+      "type": "Text",
+      "props": {
+        "text": "AI Agent Economy, Stablecoin/CLARITY Act Infrastructure",
+        "variant": "body"
+      }
+    },
+    "map-fading": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "map-fading-label",
+        "map-fading-items"
+      ]
+    },
+    "map-fading-label": {
+      "type": "Badge",
+      "props": {
+        "text": "Fading",
+        "variant": "outline"
+      }
+    },
+    "map-fading-items": {
+      "type": "Text",
+      "props": {
+        "text": "Privacy Coin Flush",
+        "variant": "body"
+      }
+    },
+    "map-dead": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "map-dead-label",
+        "map-dead-items"
+      ]
+    },
+    "map-dead-label": {
+      "type": "Badge",
+      "props": {
+        "text": "Dead",
+        "variant": "destructive"
+      }
+    },
+    "map-dead-items": {
+      "type": "Text",
+      "props": {
+        "text": "Pre-Holiday Altcoin Rally",
+        "variant": "body"
+      }
+    }
+  }
+}
