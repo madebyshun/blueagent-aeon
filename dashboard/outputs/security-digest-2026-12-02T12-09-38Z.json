@@ -1,0 +1,679 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "Security Digest — 2026-12-02",
+        "description": "Verdict: 3 actively exploited (top 3 of 11 new KEV entries this week), 4 to schedule, 2 to monitor. Sources: KEV, GH Advisory, EPSS"
+      },
+      "children": [
+        "verdict-section",
+        "separator-1",
+        "patch-today-heading",
+        "patch-today-stack",
+        "separator-2",
+        "patch-week-heading",
+        "patch-week-stack",
+        "separator-3",
+        "monitor-heading",
+        "monitor-stack"
+      ]
+    },
+    "verdict-section": {
+      "type": "Text",
+      "props": {
+        "text": "3 actively exploited (top 3 of 11 new KEV entries this week), 4 to schedule, 2 to monitor",
+        "variant": "lead"
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "patch-today-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "PATCH TODAY",
+        "level": "h2"
+      }
+    },
+    "patch-today-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "cve-129243",
+        "cve-120705",
+        "cve-133323"
+      ]
+    },
+    "cve-129243": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-129243-link",
+        "cve-129243-meta",
+        "cve-129243-desc",
+        "cve-129243-action"
+      ]
+    },
+    "cve-129243-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-129243",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
+        "source": "GeoServer (OSGeo)"
+      }
+    },
+    "cve-129243-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-129243-badge1",
+        "cve-129243-badge2",
+        "cve-129243-badge3"
+      ]
+    },
+    "cve-129243-badge1": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV 2026-11-27",
+        "variant": "destructive"
+      }
+    },
+    "cve-129243-badge2": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.71",
+        "variant": "destructive"
+      }
+    },
+    "cve-129243-badge3": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS ~9.8",
+        "variant": "destructive"
+      }
+    },
+    "cve-129243-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Incorrect auth bypass via prefixed service param; unauthenticated RCE when chained.",
+        "variant": "body"
+      }
+    },
+    "cve-129243-action": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "message": "Apply GeoServer vendor patch; restrict public WFS/WMS access immediately."
+      }
+    },
+    "cve-120705": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-120705-link",
+        "cve-120705-meta",
+        "cve-120705-desc",
+        "cve-120705-action"
+      ]
+    },
+    "cve-120705-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-120705",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
+        "source": "GeoServer (OSGeo)"
+      }
+    },
+    "cve-120705-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-120705-badge1",
+        "cve-120705-badge2",
+        "cve-120705-badge3"
+      ]
+    },
+    "cve-120705-badge1": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV 2026-11-27",
+        "variant": "destructive"
+      }
+    },
+    "cve-120705-badge2": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.21",
+        "variant": "destructive"
+      }
+    },
+    "cve-120705-badge3": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS ~9.8",
+        "variant": "destructive"
+      }
+    },
+    "cve-120705-desc": {
+      "type": "Text",
+      "props": {
+        "text": "XML injection via crafted WFS GetFeatureById; file read + SSRF chainable to RCE.",
+        "variant": "body"
+      }
+    },
+    "cve-120705-action": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "message": "Same patch as CVE-2026-129243; disable unauthenticated WFS as interim."
+      }
+    },
+    "cve-133323": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-133323-link",
+        "cve-133323-meta",
+        "cve-133323-desc",
+        "cve-133323-action"
+      ]
+    },
+    "cve-133323-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-133323",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2026-133323",
+        "source": "Mitel MiCollab AWV"
+      }
+    },
+    "cve-133323-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-133323-badge1",
+        "cve-133323-badge2",
+        "cve-133323-badge3"
+      ]
+    },
+    "cve-133323-badge1": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV 2026-11-25",
+        "variant": "destructive"
+      }
+    },
+    "cve-133323-badge2": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.12",
+        "variant": "destructive"
+      }
+    },
+    "cve-133323-badge3": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS ~9.8",
+        "variant": "destructive"
+      }
+    },
+    "cve-133323-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Unauthenticated OS command injection in AWV component.",
+        "variant": "body"
+      }
+    },
+    "cve-133323-action": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "message": "Apply Mitel MiCollab AWV patch per BOD 26-04; take AWV off public internet now."
+      }
+    },
+    "separator-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "patch-week-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "PATCH THIS WEEK",
+        "level": "h2"
+      }
+    },
+    "patch-week-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "ghsa-ghv9-86vm-4v8m",
+        "ghsa-v36f-rjg3-3v46",
+        "ghsa-f8rf-rcrx-h6r9",
+        "ghsa-7c2r-jhm9-43vf"
+      ]
+    },
+    "ghsa-ghv9-86vm-4v8m": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa-ghv9-86vm-4v8m-link",
+        "ghsa-ghv9-86vm-4v8m-meta",
+        "ghsa-ghv9-86vm-4v8m-desc",
+        "ghsa-ghv9-86vm-4v8m-action"
+      ]
+    },
+    "ghsa-ghv9-86vm-4v8m-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "GHSA-ghv9-86vm-4v8m",
+        "href": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m",
+        "source": "cross-spawn (npm) — CVE-2026-137199"
+      }
+    },
+    "ghsa-ghv9-86vm-4v8m-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa-ghv9-86vm-4v8m-badge1",
+        "ghsa-ghv9-86vm-4v8m-badge2"
+      ]
+    },
+    "ghsa-ghv9-86vm-4v8m-badge1": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS4 9.2",
+        "variant": "secondary"
+      }
+    },
+    "ghsa-ghv9-86vm-4v8m-badge2": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.010",
+        "variant": "secondary"
+      }
+    },
+    "ghsa-ghv9-86vm-4v8m-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Command injection on Windows spawning .bat/.cmd files with user-controlled args.",
+        "variant": "body"
+      }
+    },
+    "ghsa-ghv9-86vm-4v8m-action": {
+      "type": "Alert",
+      "props": {
+        "type": "info",
+        "message": "Schedule upgrade: cross-spawn → ≥7.1.0 (or ≥6.0.7 for v6)."
+      }
+    },
+    "ghsa-v36f-rjg3-3v46": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa-v36f-rjg3-3v46-link",
+        "ghsa-v36f-rjg3-3v46-meta",
+        "ghsa-v36f-rjg3-3v46-desc",
+        "ghsa-v36f-rjg3-3v46-action"
+      ]
+    },
+    "ghsa-v36f-rjg3-3v46-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "GHSA-v36f-rjg3-3v46",
+        "href": "https://github.com/advisories/GHSA-v36f-rjg3-3v46",
+        "source": "websocket-driver (npm) — CVE-2026-140004"
+      }
+    },
+    "ghsa-v36f-rjg3-3v46-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa-v36f-rjg3-3v46-badge1",
+        "ghsa-v36f-rjg3-3v46-badge2"
+      ]
+    },
+    "ghsa-v36f-rjg3-3v46-badge1": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 9.1",
+        "variant": "secondary"
+      }
+    },
+    "ghsa-v36f-rjg3-3v46-badge2": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.006",
+        "variant": "secondary"
+      }
+    },
+    "ghsa-v36f-rjg3-3v46-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Crafted client message triggers message corruption and DoS.",
+        "variant": "body"
+      }
+    },
+    "ghsa-v36f-rjg3-3v46-action": {
+      "type": "Alert",
+      "props": {
+        "type": "info",
+        "message": "Schedule upgrade: websocket-driver → ≥0.8.0."
+      }
+    },
+    "ghsa-f8rf-rcrx-h6r9": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa-f8rf-rcrx-h6r9-link",
+        "ghsa-f8rf-rcrx-h6r9-meta",
+        "ghsa-f8rf-rcrx-h6r9-desc",
+        "ghsa-f8rf-rcrx-h6r9-action"
+      ]
+    },
+    "ghsa-f8rf-rcrx-h6r9-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "GHSA-f8rf-rcrx-h6r9",
+        "href": "https://github.com/advisories/GHSA-f8rf-rcrx-h6r9",
+        "source": "jupyter-mcp-server (pip) — CVE-2026-137189"
+      }
+    },
+    "ghsa-f8rf-rcrx-h6r9-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa-f8rf-rcrx-h6r9-badge1",
+        "ghsa-f8rf-rcrx-h6r9-badge2"
+      ]
+    },
+    "ghsa-f8rf-rcrx-h6r9-badge1": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS4 9.3",
+        "variant": "secondary"
+      }
+    },
+    "ghsa-f8rf-rcrx-h6r9-badge2": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.004",
+        "variant": "secondary"
+      }
+    },
+    "ghsa-f8rf-rcrx-h6r9-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Host-header spoof bypasses the prior auth bypass fix (second bypass, same component).",
+        "variant": "body"
+      }
+    },
+    "ghsa-f8rf-rcrx-h6r9-action": {
+      "type": "Alert",
+      "props": {
+        "type": "info",
+        "message": "Schedule upgrade: jupyter-mcp-server → ≥2.1.3."
+      }
+    },
+    "ghsa-7c2r-jhm9-43vf": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa-7c2r-jhm9-43vf-link",
+        "ghsa-7c2r-jhm9-43vf-meta",
+        "ghsa-7c2r-jhm9-43vf-desc",
+        "ghsa-7c2r-jhm9-43vf-action"
+      ]
+    },
+    "ghsa-7c2r-jhm9-43vf-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "GHSA-7c2r-jhm9-43vf",
+        "href": "https://github.com/advisories/GHSA-7c2r-jhm9-43vf",
+        "source": "pion/dtls/v3 (Go) — CVE-2026-135388"
+      }
+    },
+    "ghsa-7c2r-jhm9-43vf-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa-7c2r-jhm9-43vf-badge1",
+        "ghsa-7c2r-jhm9-43vf-badge2"
+      ]
+    },
+    "ghsa-7c2r-jhm9-43vf-badge1": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 9.1",
+        "variant": "secondary"
+      }
+    },
+    "ghsa-7c2r-jhm9-43vf-badge2": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.003",
+        "variant": "secondary"
+      }
+    },
+    "ghsa-7c2r-jhm9-43vf-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Signature scheme confusion in DTLS handshake allows peer impersonation; v2 has no patch.",
+        "variant": "body"
+      }
+    },
+    "ghsa-7c2r-jhm9-43vf-action": {
+      "type": "Alert",
+      "props": {
+        "type": "info",
+        "message": "Schedule upgrade: pion/dtls/v3 → ≥3.1.13; migrate off v2 (EOL, unfixed)."
+      }
+    },
+    "separator-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "monitor-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "MONITOR",
+        "level": "h2"
+      }
+    },
+    "monitor-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "ghsa-3r7g-mq96-7hhc",
+        "ghsa-mpg7-vg3p-wc3m"
+      ]
+    },
+    "ghsa-3r7g-mq96-7hhc": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa-3r7g-mq96-7hhc-link",
+        "ghsa-3r7g-mq96-7hhc-meta",
+        "ghsa-3r7g-mq96-7hhc-desc",
+        "ghsa-3r7g-mq96-7hhc-action"
+      ]
+    },
+    "ghsa-3r7g-mq96-7hhc-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "GHSA-3r7g-mq96-7hhc",
+        "href": "https://github.com/advisories/GHSA-3r7g-mq96-7hhc",
+        "source": "tables/PyTables (pip) — CVE-2026-134019"
+      }
+    },
+    "ghsa-3r7g-mq96-7hhc-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa-3r7g-mq96-7hhc-badge1",
+        "ghsa-3r7g-mq96-7hhc-badge2",
+        "ghsa-3r7g-mq96-7hhc-badge3"
+      ]
+    },
+    "ghsa-3r7g-mq96-7hhc-badge1": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 9.8",
+        "variant": "outline"
+      }
+    },
+    "ghsa-3r7g-mq96-7hhc-badge2": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.012",
+        "variant": "outline"
+      }
+    },
+    "ghsa-3r7g-mq96-7hhc-badge3": {
+      "type": "Badge",
+      "props": {
+        "text": "no fix",
+        "variant": "outline"
+      }
+    },
+    "ghsa-3r7g-mq96-7hhc-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Auto-unpickles HDF5 file attributes on load → RCE from untrusted .h5 inputs; no patch yet.",
+        "variant": "body"
+      }
+    },
+    "ghsa-3r7g-mq96-7hhc-action": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "message": "Track GHSA-3r7g-mq96-7hhc; block untrusted HDF5 input at application boundary."
+      }
+    },
+    "ghsa-mpg7-vg3p-wc3m": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa-mpg7-vg3p-wc3m-link",
+        "ghsa-mpg7-vg3p-wc3m-meta",
+        "ghsa-mpg7-vg3p-wc3m-desc",
+        "ghsa-mpg7-vg3p-wc3m-action"
+      ]
+    },
+    "ghsa-mpg7-vg3p-wc3m-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "GHSA-mpg7-vg3p-wc3m",
+        "href": "https://github.com/advisories/GHSA-mpg7-vg3p-wc3m",
+        "source": "node-tar (npm) — 12 CVEs published Dec 2"
+      }
+    },
+    "ghsa-mpg7-vg3p-wc3m-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa-mpg7-vg3p-wc3m-badge1",
+        "ghsa-mpg7-vg3p-wc3m-badge2"
+      ]
+    },
+    "ghsa-mpg7-vg3p-wc3m-badge1": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS4 max 7.2",
+        "variant": "outline"
+      }
+    },
+    "ghsa-mpg7-vg3p-wc3m-badge2": {
+      "type": "Badge",
+      "props": {
+        "text": "no EPSS yet",
+        "variant": "outline"
+      }
+    },
+    "ghsa-mpg7-vg3p-wc3m-desc": {
+      "type": "Text",
+      "props": {
+        "text": "12 parsing/extraction flaws; worst: PAX header injection → path overwrite → npm postinstall RCE on Windows.",
+        "variant": "body"
+      }
+    },
+    "ghsa-mpg7-vg3p-wc3m-action": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "message": "Upgrade node-tar to ≥8.0.2 (all fixed); v7 users ≥7.5.24 for subset."
+      }
+    }
+  }
+}
