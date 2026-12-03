@@ -1,7 +1,6 @@
 ## Summary
 
-- Read `memory/MEMORY.md`, soul files, and `skills/defi-monitor/SKILL.md`.
-- Checked for `memory/on-chain-watches.yml` — file does not exist, so no DeFi positions are configured.
-- Per skill instructions: logged `DEFI_MONITOR_OK` to `memory/logs/2026-12-02.md` and ended.
-
-**Follow-up:** To activate this skill, create `memory/on-chain-watches.yml` with wallet addresses, pool contracts, and RPC URLs to monitor.
+- **`memory/on-chain-watches.yml`** does not exist — no DeFi positions are configured.
+- Per skill instructions, skipped all contract queries and notifications.
+- Logged `DEFI_MONITOR_OK` to `memory/logs/2026-12-03.md`.
+- No notification sent; no follow-up action required unless `memory/on-chain-watches.yml` is created with watched positions.
