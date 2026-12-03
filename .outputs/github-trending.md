@@ -1,32 +1,30 @@
-*GitHub Trending — 2026-12-02*
+*GitHub Trending — 2026-12-03*
 
 *Top pick* — [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
-With agentic coding now powerful enough to execute red-team workflows, this skills bundle closes the gap between "AI writes code" and "AI finds bugs in someone else's code" — a qualitative shift in what Claude Code can be pointed at.
-
-*Devtools*
-• [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) — ★ 1,587 today (32K total) · Python · [ACCELERATING]
-Claude Code skill bundle purpose-built for agentic red-team work — brings bug-hunting and exploit-research workflows to any codebase.
-
-• [obra/superpowers](https://github.com/obra/superpowers) — ★ 1,022 today (331K total) · Shell · [RETURNING]
-The canonical agentic dev methodology is trending again — signals the agentic-workflow meta is reaching mainstream developer adoption.
-
-• [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) — ★ 618 today (70K total) · Python · [ACCELERATING]
-Wraps any CLI tool in a machine-readable interface so agents can invoke it without custom adapters — broad unlock for existing toolchains.
+The skills-as-code wave just hit security: 85 wired Claude Code skills for bug-hunting — highest-velocity new release in today's list.
 
 *AI/ML*
-• [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) — ★ 897 today (77K total) · HTML · [ACCELERATING]
-Gives any AI coding agent a vocabulary of 54 diagram types — sequence diagrams to network topologies — out of the box.
+• [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — ★ 839 today (215.8k total) · TypeScript · [RETURNING]
+Now ships an MCP server alongside its scraping API — agents can crawl any URL and ingest structured context mid-task.
 
-• [jingyaogong/minimind](https://github.com/jingyaogong/minimind) — ★ 699 today (74K total) · Python · [ACCELERATING]
-Trains a working 64M-param transformer from raw text in ~2 hours on consumer hardware — full pipeline, no shortcuts.
+• [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) — ★ 790 today (21.3k total) · Python · [RETURNING]
+Fully local AI video clipper with an MCP interface — agents can call clip generation programmatically without cloud round-trips.
 
-*Infra*
-• [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — ★ 814 today (215K total) · TypeScript · [RETURNING]
-The go-to web-scraping layer for AI agents; just pushed major updates to streaming and structured-extraction APIs.
+• [jingyaogong/minimind](https://github.com/jingyaogong/minimind) — ★ 557 today (75.1k total) · Python · [RETURNING]
+Trains a 64M-param LLM in 2 hours on a consumer GPU — fastest practical route to understanding the full training loop end-to-end.
 
-*Web/Apps*
-• [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) — ★ 799 today (20K total) · Python · [RETURNING]
-Runs entirely offline — no API key, no upload — slicing long videos into short clips with auto-generated subtitles.
+*Devtools*
+• [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) — ★ 1.6k today (33.8k total) · Python · [ACCELERATING]
+85 pre-built skills covering recon → exploit → report — drops bug-hunting capability into any Claude Code session without custom setup.
+
+• [obra/superpowers](https://github.com/obra/superpowers) — ★ 973 today (331.8k total) · Shell · [RETURNING]
+The framework that seeded the current Claude Code skills ecosystem — trending again after a Nov 28 push suggests a methodology update.
+
+• [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) — ★ 809 today (78.2k total) · HTML · [ACCELERATING]
+54 diagram types with explicit AI-agent prompts covering C4 to Wardley maps — no more hand-describing diagram structure in chat.
+
+• [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) — ★ 693 today (79.9k total) · Python · [ACCELERATING]
+Aggregates Reddit, X, YouTube, HN, and 12+ more in one agent call — a reusable research primitive any skill chain can invoke.
 
 ---
 sources: trending=ok · gh_api=ok · kept 7/16

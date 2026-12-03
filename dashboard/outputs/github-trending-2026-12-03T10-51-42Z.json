@@ -1,0 +1,565 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "GitHub Trending — 2026-12-03"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "section-toppick",
+        "sep-1",
+        "section-aiml",
+        "sep-2",
+        "section-devtools",
+        "sep-3",
+        "footer-text"
+      ]
+    },
+    "section-toppick": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-toppick",
+        "repo-toppick"
+      ]
+    },
+    "heading-toppick": {
+      "type": "Heading",
+      "props": {
+        "text": "Top pick",
+        "level": "h3"
+      }
+    },
+    "repo-toppick": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-toppick",
+        "text-toppick-desc"
+      ]
+    },
+    "link-toppick": {
+      "type": "StoryLink",
+      "props": {
+        "title": "elementalsouls/Claude-BugHunter",
+        "href": "https://github.com/elementalsouls/Claude-BugHunter"
+      }
+    },
+    "text-toppick-desc": {
+      "type": "Text",
+      "props": {
+        "text": "The skills-as-code wave just hit security: 85 wired Claude Code skills for bug-hunting — highest-velocity new release in today's list."
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-aiml": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-aiml",
+        "grid-aiml"
+      ]
+    },
+    "heading-aiml": {
+      "type": "Heading",
+      "props": {
+        "text": "AI/ML",
+        "level": "h3"
+      }
+    },
+    "grid-aiml": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "repo-aiml-1",
+        "repo-aiml-2",
+        "repo-aiml-3"
+      ]
+    },
+    "repo-aiml-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-aiml-1",
+        "meta-aiml-1",
+        "text-aiml-1-desc",
+        "stats-aiml-1"
+      ]
+    },
+    "link-aiml-1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "firecrawl/firecrawl",
+        "href": "https://github.com/firecrawl/firecrawl"
+      }
+    },
+    "meta-aiml-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-lang-ts",
+        "badge-status-returning"
+      ]
+    },
+    "badge-lang-ts": {
+      "type": "Badge",
+      "props": {
+        "text": "TypeScript",
+        "variant": "secondary"
+      }
+    },
+    "badge-status-returning": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "outline"
+      }
+    },
+    "text-aiml-1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Now ships an MCP server alongside its scraping API — agents can crawl any URL and ingest structured context mid-task."
+      }
+    },
+    "stats-aiml-1": {
+      "type": "Text",
+      "props": {
+        "text": "★ 839 today (215.8k total)",
+        "variant": "muted"
+      }
+    },
+    "repo-aiml-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-aiml-2",
+        "meta-aiml-2",
+        "text-aiml-2-desc",
+        "stats-aiml-2"
+      ]
+    },
+    "link-aiml-2": {
+      "type": "StoryLink",
+      "props": {
+        "title": "zhouxiaoka/autoclip",
+        "href": "https://github.com/zhouxiaoka/autoclip"
+      }
+    },
+    "meta-aiml-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-lang-py-1",
+        "badge-status-returning-2"
+      ]
+    },
+    "badge-lang-py-1": {
+      "type": "Badge",
+      "props": {
+        "text": "Python",
+        "variant": "secondary"
+      }
+    },
+    "badge-status-returning-2": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "outline"
+      }
+    },
+    "text-aiml-2-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Fully local AI video clipper with an MCP interface — agents can call clip generation programmatically without cloud round-trips."
+      }
+    },
+    "stats-aiml-2": {
+      "type": "Text",
+      "props": {
+        "text": "★ 790 today (21.3k total)",
+        "variant": "muted"
+      }
+    },
+    "repo-aiml-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-aiml-3",
+        "meta-aiml-3",
+        "text-aiml-3-desc",
+        "stats-aiml-3"
+      ]
+    },
+    "link-aiml-3": {
+      "type": "StoryLink",
+      "props": {
+        "title": "jingyaogong/minimind",
+        "href": "https://github.com/jingyaogong/minimind"
+      }
+    },
+    "meta-aiml-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-lang-py-2",
+        "badge-status-returning-3"
+      ]
+    },
+    "badge-lang-py-2": {
+      "type": "Badge",
+      "props": {
+        "text": "Python",
+        "variant": "secondary"
+      }
+    },
+    "badge-status-returning-3": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "outline"
+      }
+    },
+    "text-aiml-3-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Trains a 64M-param LLM in 2 hours on a consumer GPU — fastest practical route to understanding the full training loop end-to-end."
+      }
+    },
+    "stats-aiml-3": {
+      "type": "Text",
+      "props": {
+        "text": "★ 557 today (75.1k total)",
+        "variant": "muted"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-devtools": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-devtools",
+        "grid-devtools"
+      ]
+    },
+    "heading-devtools": {
+      "type": "Heading",
+      "props": {
+        "text": "Devtools",
+        "level": "h3"
+      }
+    },
+    "grid-devtools": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "repo-devtools-1",
+        "repo-devtools-2",
+        "repo-devtools-3",
+        "repo-devtools-4"
+      ]
+    },
+    "repo-devtools-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-devtools-1",
+        "meta-devtools-1",
+        "text-devtools-1-desc",
+        "stats-devtools-1"
+      ]
+    },
+    "link-devtools-1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "elementalsouls/Claude-BugHunter",
+        "href": "https://github.com/elementalsouls/Claude-BugHunter"
+      }
+    },
+    "meta-devtools-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-lang-py-3",
+        "badge-status-accelerating"
+      ]
+    },
+    "badge-lang-py-3": {
+      "type": "Badge",
+      "props": {
+        "text": "Python",
+        "variant": "secondary"
+      }
+    },
+    "badge-status-accelerating": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "outline"
+      }
+    },
+    "text-devtools-1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "85 pre-built skills covering recon → exploit → report — drops bug-hunting capability into any Claude Code session without custom setup."
+      }
+    },
+    "stats-devtools-1": {
+      "type": "Text",
+      "props": {
+        "text": "★ 1.6k today (33.8k total)",
+        "variant": "muted"
+      }
+    },
+    "repo-devtools-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-devtools-2",
+        "meta-devtools-2",
+        "text-devtools-2-desc",
+        "stats-devtools-2"
+      ]
+    },
+    "link-devtools-2": {
+      "type": "StoryLink",
+      "props": {
+        "title": "obra/superpowers",
+        "href": "https://github.com/obra/superpowers"
+      }
+    },
+    "meta-devtools-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-lang-shell",
+        "badge-status-returning-4"
+      ]
+    },
+    "badge-lang-shell": {
+      "type": "Badge",
+      "props": {
+        "text": "Shell",
+        "variant": "secondary"
+      }
+    },
+    "badge-status-returning-4": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "outline"
+      }
+    },
+    "text-devtools-2-desc": {
+      "type": "Text",
+      "props": {
+        "text": "The framework that seeded the current Claude Code skills ecosystem — trending again after a Nov 28 push suggests a methodology update."
+      }
+    },
+    "stats-devtools-2": {
+      "type": "Text",
+      "props": {
+        "text": "★ 973 today (331.8k total)",
+        "variant": "muted"
+      }
+    },
+    "repo-devtools-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-devtools-3",
+        "meta-devtools-3",
+        "text-devtools-3-desc",
+        "stats-devtools-3"
+      ]
+    },
+    "link-devtools-3": {
+      "type": "StoryLink",
+      "props": {
+        "title": "cathrynlavery/diagram-design",
+        "href": "https://github.com/cathrynlavery/diagram-design"
+      }
+    },
+    "meta-devtools-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-lang-html",
+        "badge-status-accelerating-2"
+      ]
+    },
+    "badge-lang-html": {
+      "type": "Badge",
+      "props": {
+        "text": "HTML",
+        "variant": "secondary"
+      }
+    },
+    "badge-status-accelerating-2": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "outline"
+      }
+    },
+    "text-devtools-3-desc": {
+      "type": "Text",
+      "props": {
+        "text": "54 diagram types with explicit AI-agent prompts covering C4 to Wardley maps — no more hand-describing diagram structure in chat."
+      }
+    },
+    "stats-devtools-3": {
+      "type": "Text",
+      "props": {
+        "text": "★ 809 today (78.2k total)",
+        "variant": "muted"
+      }
+    },
+    "repo-devtools-4": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-devtools-4",
+        "meta-devtools-4",
+        "text-devtools-4-desc",
+        "stats-devtools-4"
+      ]
+    },
+    "link-devtools-4": {
+      "type": "StoryLink",
+      "props": {
+        "title": "mvanhorn/last30days-skill",
+        "href": "https://github.com/mvanhorn/last30days-skill"
+      }
+    },
+    "meta-devtools-4": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-lang-py-4",
+        "badge-status-accelerating-3"
+      ]
+    },
+    "badge-lang-py-4": {
+      "type": "Badge",
+      "props": {
+        "text": "Python",
+        "variant": "secondary"
+      }
+    },
+    "badge-status-accelerating-3": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "outline"
+      }
+    },
+    "text-devtools-4-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Aggregates Reddit, X, YouTube, HN, and 12+ more in one agent call — a reusable research primitive any skill chain can invoke."
+      }
+    },
+    "stats-devtools-4": {
+      "type": "Text",
+      "props": {
+        "text": "★ 693 today (79.9k total)",
+        "variant": "muted"
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "footer-text": {
+      "type": "Text",
+      "props": {
+        "text": "sources: trending=ok · gh_api=ok · kept 7/16",
+        "variant": "caption"
+      }
+    }
+  }
+}
