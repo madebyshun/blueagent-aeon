@@ -1,0 +1,351 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Morning Brief — 2026-12-03"
+      },
+      "children": [
+        "focus-section",
+        "sep-1",
+        "yesterday-section",
+        "sep-2",
+        "running-section"
+      ]
+    },
+    "focus-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "focus-heading",
+        "focus-item-1",
+        "focus-item-2",
+        "focus-item-3"
+      ]
+    },
+    "focus-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Focus today",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "focus-item-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "focus-1-label",
+        "focus-1-why"
+      ]
+    },
+    "focus-1-label": {
+      "type": "Text",
+      "props": {
+        "text": "1. deal-flow: diagnose root cause",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "focus-1-why": {
+      "type": "Text",
+      "props": {
+        "text": "why now: 7 fails in a row; next Mon run will repeat",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "focus-item-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "focus-2-label",
+        "focus-2-why"
+      ]
+    },
+    "focus-2-label": {
+      "type": "Text",
+      "props": {
+        "text": "2. XAI credits: replenish team account",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "focus-2-why": {
+      "type": "Text",
+      "props": {
+        "text": "why now: narrative-tracker on fallback 15 days; runs today",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "focus-item-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "focus-3-label",
+        "focus-3-why"
+      ]
+    },
+    "focus-3-label": {
+      "type": "Text",
+      "props": {
+        "text": "3. background: MEMORY.md \"Next Priorities\" 7 months stale",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "focus-3-why": {
+      "type": "Text",
+      "props": {
+        "text": "why now: onboarding tasks done since May",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "yesterday-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "yesterday-heading",
+        "yesterday-item-1",
+        "yesterday-item-2",
+        "yesterday-item-3",
+        "yesterday-item-4",
+        "yesterday-item-5"
+      ]
+    },
+    "yesterday-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Since yesterday",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "yesterday-item-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-resolved",
+        "text-yesterday-1"
+      ]
+    },
+    "badge-resolved": {
+      "type": "Badge",
+      "props": {
+        "text": "resolved",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "text-yesterday-1": {
+      "type": "Text",
+      "props": {
+        "text": "API failure wave cleared — all skills back to 0 consecutive failures",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "yesterday-item-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-fallback",
+        "text-yesterday-2"
+      ]
+    },
+    "badge-fallback": {
+      "type": "Badge",
+      "props": {
+        "text": "fallback",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "text-yesterday-2": {
+      "type": "Text",
+      "props": {
+        "text": "narrative-tracker: running on WebSearch fallback (XAI 403 persists, no credits)",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "yesterday-item-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stat-token-pick",
+        "text-yesterday-3"
+      ]
+    },
+    "stat-token-pick": {
+      "type": "Stat",
+      "props": {
+        "label": "token-pick: MON",
+        "value": "+8.99%",
+        "trend": "up"
+      },
+      "children": []
+    },
+    "text-yesterday-3": {
+      "type": "Text",
+      "props": {
+        "text": "MONAD_NINE upgrade + staking vaults TVL >100M",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "yesterday-item-4": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stat-token-movers",
+        "text-yesterday-4"
+      ]
+    },
+    "stat-token-movers": {
+      "type": "Stat",
+      "props": {
+        "label": "token-movers: RITUAL",
+        "value": "+1430%",
+        "delta": "breakout flagged",
+        "trend": "up"
+      },
+      "children": []
+    },
+    "text-yesterday-4": {
+      "type": "Text",
+      "props": {
+        "text": "Decentralized AI Compute narrative new; catalyst unconfirmed",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "yesterday-item-5": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "alert-security"
+      ]
+    },
+    "alert-security": {
+      "type": "Alert",
+      "props": {
+        "title": "security-digest",
+        "message": "PyTables CVSS 9.8 RCE (no fix available); node-tar 12-CVE batch (fix: >=8.0.2)",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "running-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "running-heading",
+        "running-item-1",
+        "running-item-2",
+        "running-item-3",
+        "running-item-4",
+        "running-item-5"
+      ]
+    },
+    "running-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Running today",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "running-item-1": {
+      "type": "Text",
+      "props": {
+        "text": "heartbeat @ 08:00, 14:00, 20:00 UTC",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "running-item-2": {
+      "type": "Text",
+      "props": {
+        "text": "github-monitor @ 09:00 UTC",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "running-item-3": {
+      "type": "Text",
+      "props": {
+        "text": "token-movers @ 12:00 UTC",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "running-item-4": {
+      "type": "Text",
+      "props": {
+        "text": "token-pick @ 12:00 UTC",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "running-item-5": {
+      "type": "Text",
+      "props": {
+        "text": "narrative-tracker @ 13:30 UTC",
+        "variant": "body"
+      },
+      "children": []
+    }
+  }
+}
