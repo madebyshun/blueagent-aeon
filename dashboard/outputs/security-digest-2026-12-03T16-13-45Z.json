@@ -1,0 +1,448 @@
+{
+  "root": "mainCard",
+  "state": {},
+  "elements": {
+    "mainCard": {
+      "type": "Card",
+      "props": {
+        "title": "Security Digest — 2026-12-03",
+        "description": "nothing urgent today. 5 to schedule, 2 to monitor. Sources: GH Advisory (KEV: no new adds), EPSS"
+      },
+      "children": [
+        "mainStack"
+      ]
+    },
+    "mainStack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "patchHeading",
+        "cve1Stack",
+        "cve2Stack",
+        "cve3Stack",
+        "cve4Stack",
+        "mainSeparator",
+        "monitorHeading",
+        "cve5Stack",
+        "cve6Stack"
+      ]
+    },
+    "patchHeading": {
+      "type": "Heading",
+      "props": {
+        "text": "PATCH THIS WEEK",
+        "level": "h2"
+      }
+    },
+    "cve1Stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve1Title",
+        "cve1Meta",
+        "cve1Desc",
+        "cve1Fix"
+      ]
+    },
+    "cve1Title": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-135389 — pion/dtls (Go)",
+        "href": "https://github.com/advisories/GHSA-hhpj-h56m-9f2p",
+        "source": "GitHub Advisory"
+      }
+    },
+    "cve1Meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve1Cvss",
+        "cve1Epss"
+      ]
+    },
+    "cve1Cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 9.1",
+        "variant": "destructive"
+      }
+    },
+    "cve1Epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.009",
+        "variant": "secondary"
+      }
+    },
+    "cve1Desc": {
+      "type": "Text",
+      "props": {
+        "text": "Auth bypass via premature DTLS 1.2 session caching; affects v2 (no fix) + v3/v4."
+      }
+    },
+    "cve1Fix": {
+      "type": "Text",
+      "props": {
+        "text": "upgrade to pion/dtls v3 ≥3.1.14 or v4 ≥4.0.0-rc.6; migrate off v2."
+      }
+    },
+    "cve2Stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve2Title",
+        "cve2Meta",
+        "cve2Desc",
+        "cve2Fix"
+      ]
+    },
+    "cve2Title": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal"
+      },
+      "children": [
+        "cve2a",
+        "cve2plus",
+        "cve2b",
+        "cve2Package"
+      ]
+    },
+    "cve2a": {
+      "type": "Link",
+      "props": {
+        "label": "CVE-2026-14534",
+        "href": "https://github.com/advisories/GHSA-m6fh-58r7-x697"
+      }
+    },
+    "cve2plus": {
+      "type": "Text",
+      "props": {
+        "text": " + "
+      }
+    },
+    "cve2b": {
+      "type": "Link",
+      "props": {
+        "label": "CVE-2026-14535",
+        "href": "https://github.com/advisories/GHSA-cffv-grgg-g429"
+      }
+    },
+    "cve2Package": {
+      "type": "Text",
+      "props": {
+        "text": " — fickling (pip)"
+      }
+    },
+    "cve2Meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve2Cvss",
+        "cve2Epss"
+      ]
+    },
+    "cve2Cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 8.4",
+        "variant": "destructive"
+      }
+    },
+    "cve2Epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.004",
+        "variant": "secondary"
+      }
+    },
+    "cve2Desc": {
+      "type": "Text",
+      "props": {
+        "text": "ML pickle safety scanner bypasses: misses dangerous stdlib imports and non-allowlisted MLAllowlist entries; malicious model weights can evade detection."
+      }
+    },
+    "cve2Fix": {
+      "type": "Text",
+      "props": {
+        "text": "upgrade fickling to ≥0.1.12 (fixes both CVEs)."
+      }
+    },
+    "cve3Stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve3Title",
+        "cve3Meta",
+        "cve3Desc",
+        "cve3Fix"
+      ]
+    },
+    "cve3Title": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-10055 — @theia/core + @theia/request (npm)",
+        "href": "https://github.com/advisories/GHSA-2m57-xxmh-v696",
+        "source": "GitHub Advisory"
+      }
+    },
+    "cve3Meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve3Cvss",
+        "cve3Epss"
+      ]
+    },
+    "cve3Cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 8.5",
+        "variant": "destructive"
+      }
+    },
+    "cve3Epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.003",
+        "variant": "secondary"
+      }
+    },
+    "cve3Desc": {
+      "type": "Text",
+      "props": {
+        "text": "SSRF + internal response disclosure via unauthenticated request-service RPC call."
+      }
+    },
+    "cve3Fix": {
+      "type": "Text",
+      "props": {
+        "text": "upgrade @theia/core and @theia/request to ≥1.73.0."
+      }
+    },
+    "cve4Stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve4Title",
+        "cve4Meta",
+        "cve4Desc",
+        "cve4Fix"
+      ]
+    },
+    "cve4Title": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-10054 — @theia/core + @theia/terminal (npm)",
+        "href": "https://github.com/advisories/GHSA-78g8-vm3p-97c6",
+        "source": "GitHub Advisory"
+      }
+    },
+    "cve4Meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve4Cvss",
+        "cve4Epss"
+      ]
+    },
+    "cve4Cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 8.8",
+        "variant": "destructive"
+      }
+    },
+    "cve4Epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.002",
+        "variant": "secondary"
+      }
+    },
+    "cve4Desc": {
+      "type": "Text",
+      "props": {
+        "text": "WebSocket origin validation bypass → arbitrary terminal command execution."
+      }
+    },
+    "cve4Fix": {
+      "type": "Text",
+      "props": {
+        "text": "upgrade @theia/core and @theia/terminal to ≥1.73.0."
+      }
+    },
+    "mainSeparator": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "monitorHeading": {
+      "type": "Heading",
+      "props": {
+        "text": "MONITOR",
+        "level": "h2"
+      }
+    },
+    "cve5Stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve5Title",
+        "cve5Meta",
+        "cve5Desc",
+        "cve5Fix"
+      ]
+    },
+    "cve5Title": {
+      "type": "StoryLink",
+      "props": {
+        "title": "GHSA-7w94-hxwm-gg99 — @waline/client (npm)",
+        "href": "https://github.com/advisories/GHSA-7w94-hxwm-gg99",
+        "source": "GitHub Advisory"
+      }
+    },
+    "cve5Meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve5Cvss",
+        "cve5Status",
+        "cve5Epss"
+      ]
+    },
+    "cve5Cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 7.2",
+        "variant": "outline"
+      }
+    },
+    "cve5Status": {
+      "type": "Badge",
+      "props": {
+        "text": "no fix",
+        "variant": "secondary"
+      }
+    },
+    "cve5Epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.003",
+        "variant": "secondary"
+      }
+    },
+    "cve5Desc": {
+      "type": "Text",
+      "props": {
+        "text": "Stored XSS via unescaped commenter fields in UserList."
+      }
+    },
+    "cve5Fix": {
+      "type": "Text",
+      "props": {
+        "text": "track GHSA-7w94-hxwm-gg99; disable UserList or sanitize at render until patched."
+      }
+    },
+    "cve6Stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve6Title",
+        "cve6Meta",
+        "cve6Desc",
+        "cve6Fix"
+      ]
+    },
+    "cve6Title": {
+      "type": "StoryLink",
+      "props": {
+        "title": "GHSA-cqhp-ggp7-58qj — pion/dtls v2 (Go)",
+        "href": "https://github.com/advisories/GHSA-cqhp-ggp7-58qj",
+        "source": "GitHub Advisory"
+      }
+    },
+    "cve6Meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve6Cvss",
+        "cve6Status",
+        "cve6Epss"
+      ]
+    },
+    "cve6Cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 7.4",
+        "variant": "outline"
+      }
+    },
+    "cve6Status": {
+      "type": "Badge",
+      "props": {
+        "text": "no v2 fix",
+        "variant": "secondary"
+      }
+    },
+    "cve6Epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.006",
+        "variant": "secondary"
+      }
+    },
+    "cve6Desc": {
+      "type": "Text",
+      "props": {
+        "text": "Auth bypass when client and server share a session store; v2 branch will not be patched."
+      }
+    },
+    "cve6Fix": {
+      "type": "Text",
+      "props": {
+        "text": "migrate to v3 ≥3.1.14 or v4; v2 is end-of-life for security fixes."
+      }
+    }
+  }
+}
