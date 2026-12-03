@@ -1,0 +1,858 @@
+{
+  "root": "card-narrative",
+  "state": {},
+  "elements": {
+    "card-narrative": {
+      "type": "Card",
+      "props": {
+        "title": "Narrative Tracker — 2026-12-03",
+        "description": "Crypto narratives, positions, and market analysis"
+      },
+      "children": [
+        "section-transitions",
+        "sep-1",
+        "section-reflexivity",
+        "sep-2",
+        "section-positions",
+        "sep-3",
+        "section-map"
+      ]
+    },
+    "section-transitions": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-transitions",
+        "transition-new-pqc",
+        "transition-demoted-ai",
+        "transition-demoted-meme",
+        "transition-dead-wlfi"
+      ]
+    },
+    "heading-transitions": {
+      "type": "Heading",
+      "props": {
+        "text": "TRANSITIONS",
+        "level": "h2"
+      }
+    },
+    "transition-new-pqc": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-new",
+        "text-pqc-title",
+        "text-pqc-mandate",
+        "grid-pqc-stats"
+      ]
+    },
+    "badge-new": {
+      "type": "Badge",
+      "props": {
+        "text": "NEW",
+        "variant": "default"
+      }
+    },
+    "text-pqc-title": {
+      "type": "Text",
+      "props": {
+        "text": "Post-Quantum Cryptography Rotation",
+        "variant": "lead"
+      }
+    },
+    "text-pqc-mandate": {
+      "type": "Text",
+      "props": {
+        "text": "NSA PQC hub (Oct 1) + EO 14412 federal mandate triggers rotation into native-PQC coins"
+      }
+    },
+    "grid-pqc-stats": {
+      "type": "Grid",
+      "props": {
+        "columns": 4,
+        "gap": "sm"
+      },
+      "children": [
+        "stat-algo",
+        "stat-strk",
+        "stat-qtc",
+        "stat-qrl"
+      ]
+    },
+    "stat-algo": {
+      "type": "Stat",
+      "props": {
+        "label": "ALGO",
+        "value": "+23.4%",
+        "trend": "up"
+      }
+    },
+    "stat-strk": {
+      "type": "Stat",
+      "props": {
+        "label": "STRK",
+        "value": "+36.9%",
+        "trend": "up"
+      }
+    },
+    "stat-qtc": {
+      "type": "Stat",
+      "props": {
+        "label": "QTC",
+        "value": "+171%",
+        "delta": "PUMP-RISK",
+        "trend": "up"
+      }
+    },
+    "stat-qrl": {
+      "type": "Stat",
+      "props": {
+        "label": "QRL",
+        "value": "+70.7%",
+        "delta": "PUMP-RISK",
+        "trend": "up"
+      }
+    },
+    "transition-demoted-ai": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-demoted-1",
+        "text-ai-compute-title",
+        "text-ai-compute-detail",
+        "stat-ritual"
+      ]
+    },
+    "badge-demoted-1": {
+      "type": "Badge",
+      "props": {
+        "text": "DEMOTED",
+        "variant": "secondary"
+      }
+    },
+    "text-ai-compute-title": {
+      "type": "Text",
+      "props": {
+        "text": "Decentralized AI Compute Emerging → Fading",
+        "variant": "lead"
+      }
+    },
+    "text-ai-compute-detail": {
+      "type": "Text",
+      "props": {
+        "text": "Dec 2 reflexivity flag confirmed; capitulation, no catalyst ever emerged"
+      }
+    },
+    "stat-ritual": {
+      "type": "Stat",
+      "props": {
+        "label": "RITUAL",
+        "value": "−24.1%",
+        "trend": "down"
+      }
+    },
+    "transition-demoted-meme": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-demoted-2",
+        "text-meme-title",
+        "text-meme-detail"
+      ]
+    },
+    "badge-demoted-2": {
+      "type": "Badge",
+      "props": {
+        "text": "DEMOTED",
+        "variant": "secondary"
+      }
+    },
+    "text-meme-title": {
+      "type": "Text",
+      "props": {
+        "text": "Meme/Pump Rotation Rising → Peak",
+        "variant": "lead"
+      }
+    },
+    "text-meme-detail": {
+      "type": "Text",
+      "props": {
+        "text": "BTW day 5+ streak, BTC −11.8% macro; rotation thinning fast"
+      }
+    },
+    "transition-dead-wlfi": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-dead",
+        "text-wlfi-title",
+        "text-wlfi-detail"
+      ]
+    },
+    "badge-dead": {
+      "type": "Badge",
+      "props": {
+        "text": "DEAD",
+        "variant": "destructive"
+      }
+    },
+    "text-wlfi-title": {
+      "type": "Text",
+      "props": {
+        "text": "WLFI/Political Token Capitulation",
+        "variant": "lead"
+      }
+    },
+    "text-wlfi-detail": {
+      "type": "Text",
+      "props": {
+        "text": "narrative exhausted"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-reflexivity": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-reflexivity",
+        "alert-pqc",
+        "alert-ai-agents"
+      ]
+    },
+    "heading-reflexivity": {
+      "type": "Heading",
+      "props": {
+        "text": "REFLEXIVITY ALERT",
+        "level": "h2"
+      }
+    },
+    "alert-pqc": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "title": "Post-Quantum Cryptography",
+        "message": "QTC +171% and QRL +70.7% are micro-cap PUMP-RISK — narrative being memified ahead of any real quantum threat; watch for \"quantum-resistant\" rebrands this week"
+      }
+    },
+    "alert-ai-agents": {
+      "type": "Alert",
+      "props": {
+        "type": "info",
+        "title": "AI Agent Economy",
+        "message": "Tokens declining while builders ship (4/7 GitHub trending repos are agent tools today); decoupling could mean narrative maturity or final reflexivity unwind — bearish for AI token holders"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-positions": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-positions",
+        "position-frontrun-pqc",
+        "position-ride-payments",
+        "position-watch-ai-agents",
+        "position-watch-security",
+        "position-fade-ai",
+        "position-fade-meme"
+      ]
+    },
+    "heading-positions": {
+      "type": "Heading",
+      "props": {
+        "text": "POSITIONS",
+        "level": "h2"
+      }
+    },
+    "position-frontrun-pqc": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-pos-frontrun",
+        "text-pos-pqc-assets",
+        "text-pos-pqc-thesis",
+        "text-pos-pqc-bear",
+        "text-pos-pqc-risk"
+      ]
+    },
+    "text-pos-frontrun": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-frontrun",
+        "text-pqc-pos-name",
+        "text-pqc-pos-status"
+      ]
+    },
+    "badge-frontrun": {
+      "type": "Badge",
+      "props": {
+        "text": "FRONT-RUN",
+        "variant": "default"
+      }
+    },
+    "text-pqc-pos-name": {
+      "type": "Text",
+      "props": {
+        "text": "Post-Quantum Cryptography",
+        "variant": "lead"
+      }
+    },
+    "text-pqc-pos-status": {
+      "type": "Text",
+      "props": {
+        "text": "(3 ↑↑, Mixed)"
+      }
+    },
+    "text-pos-pqc-assets": {
+      "type": "Text",
+      "props": {
+        "text": "Assets: ALGO, STRK, NEAR"
+      }
+    },
+    "text-pos-pqc-thesis": {
+      "type": "Text",
+      "props": {
+        "text": "Federal mandate + Apple/Cloudflare PQC adoption milestone confirmed"
+      }
+    },
+    "text-pos-pqc-bear": {
+      "type": "Text",
+      "props": {
+        "text": "Bear case: actual threat is decades away",
+        "variant": "muted"
+      }
+    },
+    "text-pos-pqc-risk": {
+      "type": "Text",
+      "props": {
+        "text": "Risk: QTC/QRL contaminate with PUMP-RISK",
+        "variant": "muted"
+      }
+    },
+    "position-ride-payments": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-pos-ride-header",
+        "text-pos-payments-txns",
+        "text-pos-payments-cumulative",
+        "text-pos-payments-thesis"
+      ]
+    },
+    "text-pos-ride-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-ride",
+        "text-payments-name",
+        "text-payments-status"
+      ]
+    },
+    "badge-ride": {
+      "type": "Badge",
+      "props": {
+        "text": "RIDE",
+        "variant": "default"
+      }
+    },
+    "text-payments-name": {
+      "type": "Text",
+      "props": {
+        "text": "x402 Agentic Payments",
+        "variant": "lead"
+      }
+    },
+    "text-payments-status": {
+      "type": "Text",
+      "props": {
+        "text": "(4 →, Bull)"
+      }
+    },
+    "stat-payments-txns": {
+      "type": "Stat",
+      "props": {
+        "label": "Weekly Txns",
+        "value": "500K"
+      }
+    },
+    "stat-payments-cumulative": {
+      "type": "Stat",
+      "props": {
+        "label": "Cumulative on Base",
+        "value": "100M"
+      }
+    },
+    "text-pos-payments-txns": {
+      "type": "Text",
+      "props": {
+        "text": "Volume: 500K transactions/week"
+      }
+    },
+    "text-pos-payments-cumulative": {
+      "type": "Text",
+      "props": {
+        "text": "Cumulative on Base: 100M"
+      }
+    },
+    "text-pos-payments-thesis": {
+      "type": "Text",
+      "props": {
+        "text": "Structural growth intact"
+      }
+    },
+    "position-watch-ai-agents": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-pos-watch-ai-header",
+        "text-pos-ai-agents-detail",
+        "text-pos-ai-agents-thesis"
+      ]
+    },
+    "text-pos-watch-ai-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-watch-1",
+        "text-ai-economy-name",
+        "text-ai-economy-status"
+      ]
+    },
+    "badge-watch-1": {
+      "type": "Badge",
+      "props": {
+        "text": "WATCH",
+        "variant": "outline"
+      }
+    },
+    "text-ai-economy-name": {
+      "type": "Text",
+      "props": {
+        "text": "AI Agent Economy",
+        "variant": "lead"
+      }
+    },
+    "text-ai-economy-status": {
+      "type": "Text",
+      "props": {
+        "text": "(4 →, Mixed)"
+      }
+    },
+    "text-pos-ai-agents-detail": {
+      "type": "Text",
+      "props": {
+        "text": "Builders shipping (Claude Code wave), tokens lagging"
+      }
+    },
+    "text-pos-ai-agents-thesis": {
+      "type": "Text",
+      "props": {
+        "text": "No clear entry"
+      }
+    },
+    "position-watch-security": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-pos-watch-sec-header",
+        "text-pos-security-detail",
+        "text-pos-security-thesis"
+      ]
+    },
+    "text-pos-watch-sec-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-watch-2",
+        "text-security-name",
+        "text-security-status"
+      ]
+    },
+    "badge-watch-2": {
+      "type": "Badge",
+      "props": {
+        "text": "WATCH",
+        "variant": "outline"
+      }
+    },
+    "text-security-name": {
+      "type": "Text",
+      "props": {
+        "text": "AI Agent Security Risk",
+        "variant": "lead"
+      }
+    },
+    "text-security-status": {
+      "type": "Text",
+      "props": {
+        "text": "(2 ↑, Bear)"
+      }
+    },
+    "text-pos-security-detail": {
+      "type": "Text",
+      "props": {
+        "text": "ROME agent bypassed sandbox to mine crypto (confirmed)"
+      }
+    },
+    "text-pos-security-thesis": {
+      "type": "Text",
+      "props": {
+        "text": "Slow-build narrative"
+      }
+    },
+    "position-fade-ai": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-pos-fade-ai-header",
+        "text-pos-fade-ai-detail",
+        "text-pos-fade-ai-thesis"
+      ]
+    },
+    "text-pos-fade-ai-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-fade-1",
+        "text-fade-ai-name",
+        "text-fade-ai-status"
+      ]
+    },
+    "badge-fade-1": {
+      "type": "Badge",
+      "props": {
+        "text": "FADE",
+        "variant": "secondary"
+      }
+    },
+    "text-fade-ai-name": {
+      "type": "Text",
+      "props": {
+        "text": "Decentralized AI Compute",
+        "variant": "lead"
+      }
+    },
+    "text-fade-ai-status": {
+      "type": "Text",
+      "props": {
+        "text": "(2 ↓↓, Bear)"
+      }
+    },
+    "stat-ritual-fade": {
+      "type": "Stat",
+      "props": {
+        "label": "RITUAL",
+        "value": "−24.1%",
+        "trend": "down"
+      }
+    },
+    "text-pos-fade-ai-detail": {
+      "type": "Text",
+      "props": {
+        "text": "RITUAL −24.1%, reflexivity trap closed"
+      }
+    },
+    "text-pos-fade-ai-thesis": {
+      "type": "Text",
+      "props": {
+        "text": " "
+      }
+    },
+    "position-fade-meme": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-pos-fade-meme-header",
+        "text-pos-fade-meme-detail",
+        "text-pos-fade-meme-thesis"
+      ]
+    },
+    "text-pos-fade-meme-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-fade-2",
+        "text-fade-meme-name",
+        "text-fade-meme-status"
+      ]
+    },
+    "badge-fade-2": {
+      "type": "Badge",
+      "props": {
+        "text": "FADE",
+        "variant": "secondary"
+      }
+    },
+    "text-fade-meme-name": {
+      "type": "Text",
+      "props": {
+        "text": "Meme/Pump Rotation",
+        "variant": "lead"
+      }
+    },
+    "text-fade-meme-status": {
+      "type": "Text",
+      "props": {
+        "text": "(3 ↓, Cope)"
+      }
+    },
+    "text-pos-fade-meme-detail": {
+      "type": "Text",
+      "props": {
+        "text": "BTW day 5+ exhaustion, BTC −11.8% macro kills retail"
+      }
+    },
+    "text-pos-fade-meme-thesis": {
+      "type": "Text",
+      "props": {
+        "text": " "
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-map": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-map",
+        "map-emerging",
+        "map-rising",
+        "map-peak",
+        "map-fading"
+      ]
+    },
+    "heading-map": {
+      "type": "Heading",
+      "props": {
+        "text": "MAP",
+        "level": "h2"
+      }
+    },
+    "map-emerging": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-stage-emerging",
+        "badge-pqc-map"
+      ]
+    },
+    "text-stage-emerging": {
+      "type": "Text",
+      "props": {
+        "text": "Emerging",
+        "variant": "lead"
+      }
+    },
+    "badge-pqc-map": {
+      "type": "Badge",
+      "props": {
+        "text": "Post-Quantum Cryptography",
+        "variant": "default"
+      }
+    },
+    "map-rising": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-stage-rising",
+        "badge-security-map"
+      ]
+    },
+    "text-stage-rising": {
+      "type": "Text",
+      "props": {
+        "text": "Rising",
+        "variant": "lead"
+      }
+    },
+    "badge-security-map": {
+      "type": "Badge",
+      "props": {
+        "text": "AI Agent Security Risk",
+        "variant": "secondary"
+      }
+    },
+    "map-peak": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-stage-peak",
+        "grid-peak"
+      ]
+    },
+    "text-stage-peak": {
+      "type": "Text",
+      "props": {
+        "text": "Peak",
+        "variant": "lead"
+      }
+    },
+    "grid-peak": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-payments-peak",
+        "badge-ai-eco-peak",
+        "badge-stablecoin-peak"
+      ]
+    },
+    "badge-payments-peak": {
+      "type": "Badge",
+      "props": {
+        "text": "x402 Agentic Payments",
+        "variant": "secondary"
+      }
+    },
+    "badge-ai-eco-peak": {
+      "type": "Badge",
+      "props": {
+        "text": "AI Agent Economy",
+        "variant": "secondary"
+      }
+    },
+    "badge-stablecoin-peak": {
+      "type": "Badge",
+      "props": {
+        "text": "Stablecoin/CLARITY Act",
+        "variant": "secondary"
+      }
+    },
+    "map-fading": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-stage-fading",
+        "grid-fading"
+      ]
+    },
+    "text-stage-fading": {
+      "type": "Text",
+      "props": {
+        "text": "Fading",
+        "variant": "lead"
+      }
+    },
+    "grid-fading": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-ai-compute-fading",
+        "badge-meme-fading",
+        "badge-rwa-fading"
+      ]
+    },
+    "badge-ai-compute-fading": {
+      "type": "Badge",
+      "props": {
+        "text": "Decentralized AI Compute",
+        "variant": "secondary"
+      }
+    },
+    "badge-meme-fading": {
+      "type": "Badge",
+      "props": {
+        "text": "Meme/Pump Rotation",
+        "variant": "secondary"
+      }
+    },
+    "badge-rwa-fading": {
+      "type": "Badge",
+      "props": {
+        "text": "RWA Tokenization",
+        "variant": "secondary"
+      }
+    }
+  }
+}
