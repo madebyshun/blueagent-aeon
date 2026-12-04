@@ -1,0 +1,635 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "GitHub Trending — 2026-12-04"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "top-pick-heading",
+        "top-pick-repo",
+        "sep-1",
+        "ai-ml-heading",
+        "ai-ml-repos-stack",
+        "sep-2",
+        "devtools-heading",
+        "devtools-repos-stack",
+        "sep-3",
+        "web-heading",
+        "web-repos-stack",
+        "sep-4",
+        "infra-heading",
+        "infra-repos-stack",
+        "sep-5",
+        "footer-text"
+      ]
+    },
+    "top-pick-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Top pick",
+        "level": "h3"
+      }
+    },
+    "top-pick-repo": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "top-pick-link",
+        "top-pick-desc",
+        "top-pick-badges"
+      ]
+    },
+    "top-pick-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "mattpocock/skills",
+        "href": "https://github.com/mattpocock/skills"
+      }
+    },
+    "top-pick-desc": {
+      "type": "Text",
+      "props": {
+        "text": "The TypeScript world's most-followed educator open-sourcing their actual agent skills directory — signals the agentic coding toolkit genre going from experiment to craft.",
+        "variant": "body"
+      }
+    },
+    "top-pick-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "top-pick-stars",
+        "top-pick-lang",
+        "top-pick-status"
+      ]
+    },
+    "top-pick-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars today",
+        "value": "743",
+        "delta": "339K total"
+      }
+    },
+    "top-pick-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "Shell",
+        "variant": "secondary"
+      }
+    },
+    "top-pick-status": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "outline"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "ai-ml-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "AI/ML",
+        "level": "h3"
+      }
+    },
+    "ai-ml-repos-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "ai-ml-repo-1",
+        "ai-ml-repo-2",
+        "ai-ml-repo-3"
+      ]
+    },
+    "ai-ml-repo-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ai-ml-link-1",
+        "ai-ml-desc-1",
+        "ai-ml-badges-1"
+      ]
+    },
+    "ai-ml-link-1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "mattpocock/skills",
+        "href": "https://github.com/mattpocock/skills"
+      }
+    },
+    "ai-ml-desc-1": {
+      "type": "Text",
+      "props": {
+        "text": "Real agent skill files from TypeScript's most-followed educator — signals agentic coding toolkit going from experiment to craft.",
+        "variant": "body"
+      }
+    },
+    "ai-ml-badges-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "ai-ml-stars-1",
+        "ai-ml-lang-1",
+        "ai-ml-status-1"
+      ]
+    },
+    "ai-ml-stars-1": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars today",
+        "value": "743",
+        "delta": "339K total"
+      }
+    },
+    "ai-ml-lang-1": {
+      "type": "Badge",
+      "props": {
+        "text": "Shell",
+        "variant": "secondary"
+      }
+    },
+    "ai-ml-status-1": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "outline"
+      }
+    },
+    "ai-ml-repo-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ai-ml-link-2",
+        "ai-ml-desc-2",
+        "ai-ml-badges-2"
+      ]
+    },
+    "ai-ml-link-2": {
+      "type": "StoryLink",
+      "props": {
+        "title": "andrewyng/openworker",
+        "href": "https://github.com/andrewyng/openworker"
+      }
+    },
+    "ai-ml-desc-2": {
+      "type": "Text",
+      "props": {
+        "text": "Andrew Ng's worker abstraction turns any LLM into a persistent agent with built-in memory and tool registration.",
+        "variant": "body"
+      }
+    },
+    "ai-ml-badges-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "ai-ml-stars-2",
+        "ai-ml-lang-2",
+        "ai-ml-status-2"
+      ]
+    },
+    "ai-ml-stars-2": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars today",
+        "value": "291",
+        "delta": "20K total"
+      }
+    },
+    "ai-ml-lang-2": {
+      "type": "Badge",
+      "props": {
+        "text": "Python",
+        "variant": "secondary"
+      }
+    },
+    "ai-ml-status-2": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "outline"
+      }
+    },
+    "ai-ml-repo-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ai-ml-link-3",
+        "ai-ml-desc-3",
+        "ai-ml-badges-3"
+      ]
+    },
+    "ai-ml-link-3": {
+      "type": "StoryLink",
+      "props": {
+        "title": "TauricResearch/TradingAgents",
+        "href": "https://github.com/TauricResearch/TradingAgents"
+      }
+    },
+    "ai-ml-desc-3": {
+      "type": "Text",
+      "props": {
+        "text": "Multi-agent framework where specialized AI traders collaborate like a hedge fund desk — now TypeScript-native.",
+        "variant": "body"
+      }
+    },
+    "ai-ml-badges-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "ai-ml-stars-3",
+        "ai-ml-lang-3",
+        "ai-ml-status-3"
+      ]
+    },
+    "ai-ml-stars-3": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars today",
+        "value": "212",
+        "delta": "125K total"
+      }
+    },
+    "ai-ml-lang-3": {
+      "type": "Badge",
+      "props": {
+        "text": "TypeScript",
+        "variant": "secondary"
+      }
+    },
+    "ai-ml-status-3": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "outline"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "devtools-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Devtools",
+        "level": "h3"
+      }
+    },
+    "devtools-repos-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "devtools-repo-1"
+      ]
+    },
+    "devtools-repo-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "devtools-link-1",
+        "devtools-desc-1",
+        "devtools-badges-1"
+      ]
+    },
+    "devtools-link-1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "ChromeDevTools/chrome-devtools-mcp",
+        "href": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+      }
+    },
+    "devtools-desc-1": {
+      "type": "Text",
+      "props": {
+        "text": "Official Chrome DevTools ships as an MCP server — coding agents can now inspect and step through browser sessions.",
+        "variant": "body"
+      }
+    },
+    "devtools-badges-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "devtools-stars-1",
+        "devtools-lang-1",
+        "devtools-status-1"
+      ]
+    },
+    "devtools-stars-1": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars today",
+        "value": "156",
+        "delta": "61K total"
+      }
+    },
+    "devtools-lang-1": {
+      "type": "Badge",
+      "props": {
+        "text": "TypeScript",
+        "variant": "secondary"
+      }
+    },
+    "devtools-status-1": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "outline"
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "web-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Web/Apps",
+        "level": "h3"
+      }
+    },
+    "web-repos-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "web-repo-1"
+      ]
+    },
+    "web-repo-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "web-link-1",
+        "web-desc-1",
+        "web-badges-1"
+      ]
+    },
+    "web-link-1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "thesysdev/openui",
+        "href": "https://github.com/thesysdev/openui"
+      }
+    },
+    "web-desc-1": {
+      "type": "Text",
+      "props": {
+        "text": "Proposes an open standard for LLMs to output structured UI components — JSON schema but for frontend rendering.",
+        "variant": "body"
+      }
+    },
+    "web-badges-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "web-stars-1",
+        "web-lang-1",
+        "web-status-1"
+      ]
+    },
+    "web-stars-1": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars today",
+        "value": "222",
+        "delta": "17K total"
+      }
+    },
+    "web-lang-1": {
+      "type": "Badge",
+      "props": {
+        "text": "TypeScript",
+        "variant": "secondary"
+      }
+    },
+    "web-status-1": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "outline"
+      }
+    },
+    "sep-4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "infra-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Infra",
+        "level": "h3"
+      }
+    },
+    "infra-repos-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "infra-repo-1",
+        "infra-repo-2"
+      ]
+    },
+    "infra-repo-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "infra-link-1",
+        "infra-desc-1",
+        "infra-badges-1"
+      ]
+    },
+    "infra-link-1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Infisical/infisical",
+        "href": "https://github.com/Infisical/infisical"
+      }
+    },
+    "infra-desc-1": {
+      "type": "Text",
+      "props": {
+        "text": "Now explicitly targets AI agent credentials — open-source secret store gaining urgency as agent security risks mount.",
+        "variant": "body"
+      }
+    },
+    "infra-badges-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "infra-stars-1",
+        "infra-lang-1",
+        "infra-status-1"
+      ]
+    },
+    "infra-stars-1": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars today",
+        "value": "102",
+        "delta": "31K total"
+      }
+    },
+    "infra-lang-1": {
+      "type": "Badge",
+      "props": {
+        "text": "TypeScript",
+        "variant": "secondary"
+      }
+    },
+    "infra-status-1": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "outline"
+      }
+    },
+    "infra-repo-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "infra-link-2",
+        "infra-desc-2",
+        "infra-badges-2"
+      ]
+    },
+    "infra-link-2": {
+      "type": "StoryLink",
+      "props": {
+        "title": "ravindu644/Droidspaces-OSS",
+        "href": "https://github.com/ravindu644/Droidspaces-OSS"
+      }
+    },
+    "infra-desc-2": {
+      "type": "Text",
+      "props": {
+        "text": "Runs isolated Linux containers on Android without root — true process namespacing on mobile, no VM overhead.",
+        "variant": "body"
+      }
+    },
+    "infra-badges-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "infra-stars-2",
+        "infra-lang-2",
+        "infra-status-2"
+      ]
+    },
+    "infra-stars-2": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars today",
+        "value": "134",
+        "delta": "3K total"
+      }
+    },
+    "infra-lang-2": {
+      "type": "Badge",
+      "props": {
+        "text": "Kotlin",
+        "variant": "secondary"
+      }
+    },
+    "infra-status-2": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "outline"
+      }
+    },
+    "sep-5": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "footer-text": {
+      "type": "Text",
+      "props": {
+        "text": "sources: trending=ok · gh_api=ok · kept 7/10",
+        "variant": "caption"
+      }
+    }
+  }
+}

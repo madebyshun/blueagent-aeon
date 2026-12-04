@@ -1,30 +1,32 @@
-*GitHub Trending — 2026-12-03*
+*GitHub Trending — 2026-12-04*
 
-*Top pick* — [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
-The skills-as-code wave just hit security: 85 wired Claude Code skills for bug-hunting — highest-velocity new release in today's list.
+*Top pick* — [mattpocock/skills](https://github.com/mattpocock/skills)
+The TypeScript world's most-followed educator open-sourcing their actual agent skills directory — signals the agentic coding toolkit genre going from experiment to craft.
 
 *AI/ML*
-• [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — ★ 839 today (215.8k total) · TypeScript · [RETURNING]
-Now ships an MCP server alongside its scraping API — agents can crawl any URL and ingest structured context mid-task.
+• [mattpocock/skills](https://github.com/mattpocock/skills) — ★ 743 today (339K total) · Shell · [ACCELERATING]
+Real agent skill files from TypeScript's most-followed educator — signals agentic coding toolkit going from experiment to craft.
 
-• [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) — ★ 790 today (21.3k total) · Python · [RETURNING]
-Fully local AI video clipper with an MCP interface — agents can call clip generation programmatically without cloud round-trips.
+• [andrewyng/openworker](https://github.com/andrewyng/openworker) — ★ 291 today (20K total) · Python · [ACCELERATING]
+Andrew Ng's worker abstraction turns any LLM into a persistent agent with built-in memory and tool registration.
 
-• [jingyaogong/minimind](https://github.com/jingyaogong/minimind) — ★ 557 today (75.1k total) · Python · [RETURNING]
-Trains a 64M-param LLM in 2 hours on a consumer GPU — fastest practical route to understanding the full training loop end-to-end.
+• [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) — ★ 212 today (125K total) · TypeScript · [ACCELERATING]
+Multi-agent framework where specialized AI traders collaborate like a hedge fund desk — now TypeScript-native.
 
 *Devtools*
-• [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) — ★ 1.6k today (33.8k total) · Python · [ACCELERATING]
-85 pre-built skills covering recon → exploit → report — drops bug-hunting capability into any Claude Code session without custom setup.
+• [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) — ★ 156 today (61K total) · TypeScript · [ACCELERATING]
+Official Chrome DevTools ships as an MCP server — coding agents can now inspect and step through browser sessions.
 
-• [obra/superpowers](https://github.com/obra/superpowers) — ★ 973 today (331.8k total) · Shell · [RETURNING]
-The framework that seeded the current Claude Code skills ecosystem — trending again after a Nov 28 push suggests a methodology update.
+*Web/Apps*
+• [thesysdev/openui](https://github.com/thesysdev/openui) — ★ 222 today (17K total) · TypeScript · [RETURNING]
+Proposes an open standard for LLMs to output structured UI components — JSON schema but for frontend rendering.
 
-• [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) — ★ 809 today (78.2k total) · HTML · [ACCELERATING]
-54 diagram types with explicit AI-agent prompts covering C4 to Wardley maps — no more hand-describing diagram structure in chat.
+*Infra*
+• [Infisical/infisical](https://github.com/Infisical/infisical) — ★ 102 today (31K total) · TypeScript · [RETURNING]
+Now explicitly targets AI agent credentials — open-source secret store gaining urgency as agent security risks mount.
 
-• [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) — ★ 693 today (79.9k total) · Python · [ACCELERATING]
-Aggregates Reddit, X, YouTube, HN, and 12+ more in one agent call — a reusable research primitive any skill chain can invoke.
+• [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) — ★ 134 today (3K total) · Kotlin · [RETURNING]
+Runs isolated Linux containers on Android without root — true process namespacing on mobile, no VM overhead.
 
 ---
-sources: trending=ok · gh_api=ok · kept 7/16
+sources: trending=ok · gh_api=ok · kept 7/10
