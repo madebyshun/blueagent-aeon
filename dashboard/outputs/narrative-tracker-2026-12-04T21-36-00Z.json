@@ -1,0 +1,786 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "Narrative Tracker — 2026-12-04"
+      },
+      "children": [
+        "transitions-section",
+        "sep1",
+        "reflexivity-section",
+        "sep2",
+        "positions-section",
+        "sep3",
+        "map-section"
+      ]
+    },
+    "transitions-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "transitions-heading",
+        "demoted-item",
+        "dead-item"
+      ]
+    },
+    "transitions-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "TRANSITIONS",
+        "level": "h2"
+      }
+    },
+    "demoted-item": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "demoted-badge",
+        "demoted-title",
+        "demoted-stats",
+        "demoted-desc"
+      ]
+    },
+    "demoted-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "DEMOTED",
+        "variant": "secondary"
+      }
+    },
+    "demoted-title": {
+      "type": "Text",
+      "props": {
+        "text": "Post-Quantum Cryptography Rotation Emerging → Fading",
+        "variant": "lead"
+      }
+    },
+    "demoted-stats": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "demoted-stat-strk",
+        "demoted-stat-algo",
+        "demoted-stat-zec"
+      ]
+    },
+    "demoted-stat-strk": {
+      "type": "Stat",
+      "props": {
+        "label": "STRK",
+        "value": "-14.0%",
+        "trend": "down"
+      }
+    },
+    "demoted-stat-algo": {
+      "type": "Stat",
+      "props": {
+        "label": "ALGO",
+        "value": "-7.3%",
+        "trend": "down"
+      }
+    },
+    "demoted-stat-zec": {
+      "type": "Stat",
+      "props": {
+        "label": "ZEC",
+        "value": "+4.1%",
+        "trend": "up"
+      }
+    },
+    "demoted-desc": {
+      "type": "Text",
+      "props": {
+        "text": "quantum speculation closed as fast as it opened; ZEC +4.1% holds as structural exception (Grayscale ETP bid); underlying policy (EO 14412, NSA hub Oct 1) is real but price action says narrative peaked on Day 1",
+        "variant": "body"
+      }
+    },
+    "dead-item": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "dead-badge",
+        "dead-title",
+        "dead-stats",
+        "dead-desc"
+      ]
+    },
+    "dead-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "DEAD",
+        "variant": "destructive"
+      }
+    },
+    "dead-title": {
+      "type": "Text",
+      "props": {
+        "text": "Decentralized AI Compute",
+        "variant": "lead"
+      }
+    },
+    "dead-stats": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "dead-stat-1",
+        "dead-stat-2",
+        "dead-stat-3"
+      ]
+    },
+    "dead-stat-1": {
+      "type": "Stat",
+      "props": {
+        "label": "RITUAL (day 2)",
+        "value": "-46.1%",
+        "trend": "down"
+      }
+    },
+    "dead-stat-2": {
+      "type": "Stat",
+      "props": {
+        "label": "Dec 3",
+        "value": "-24.1%",
+        "trend": "down"
+      }
+    },
+    "dead-stat-3": {
+      "type": "Stat",
+      "props": {
+        "label": "Dec 2",
+        "value": "+1430%",
+        "trend": "up"
+      }
+    },
+    "dead-desc": {
+      "type": "Text",
+      "props": {
+        "text": "no catalyst materialized; reflexivity trap fully collapsed in 72 hours",
+        "variant": "body"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "reflexivity-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "reflexivity-alert",
+        "pqc-analysis",
+        "pattern-analysis"
+      ]
+    },
+    "reflexivity-alert": {
+      "type": "Alert",
+      "props": {
+        "title": "REFLEXIVITY ALERT",
+        "type": "warning"
+      }
+    },
+    "pqc-analysis": {
+      "type": "Text",
+      "props": {
+        "text": "Post-Quantum Cryptography: STRK/ALGO 1-day reversal proves the quantum trade was speculation, not fundamental repricing. ZEC is the exception — Grayscale ETP structural bid decoupled from narrative momentum.",
+        "variant": "body"
+      }
+    },
+    "pattern-analysis": {
+      "type": "Text",
+      "props": {
+        "text": "Same playbook as RITUAL (rebrand to hot narrative → 1-3 day pop → collapse). Watch for quantum-resistant rebrand wave in coming days.",
+        "variant": "body"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "positions-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "positions-heading",
+        "position-arb",
+        "position-aiagents",
+        "position-aisecurity",
+        "position-stablecoin",
+        "position-meme"
+      ]
+    },
+    "positions-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "POSITIONS",
+        "level": "h2"
+      }
+    },
+    "position-arb": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "arb-status",
+        "arb-title",
+        "arb-mindshare",
+        "arb-data",
+        "arb-desc"
+      ]
+    },
+    "arb-status": {
+      "type": "Badge",
+      "props": {
+        "text": "RIDE",
+        "variant": "default"
+      }
+    },
+    "arb-title": {
+      "type": "Text",
+      "props": {
+        "text": "x402 Agentic Payments",
+        "variant": "lead"
+      }
+    },
+    "arb-mindshare": {
+      "type": "Badge",
+      "props": {
+        "text": "mindshare 4 → Bull",
+        "variant": "outline"
+      }
+    },
+    "arb-data": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "arb-stat-price",
+        "arb-stat-btc"
+      ]
+    },
+    "arb-stat-price": {
+      "type": "Stat",
+      "props": {
+        "label": "ARB",
+        "value": "+5.6%",
+        "trend": "up"
+      }
+    },
+    "arb-stat-btc": {
+      "type": "Stat",
+      "props": {
+        "label": "BTC",
+        "value": "-5.2%",
+        "trend": "down"
+      }
+    },
+    "arb-desc": {
+      "type": "Text",
+      "props": {
+        "text": "TRENDING green on −5.2% BTC day; 100M txn milestone structural; @coinbase Base infra; bear case: adoption plateau post-milestone",
+        "variant": "body"
+      }
+    },
+    "position-aiagents": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "aiagents-status",
+        "aiagents-title",
+        "aiagents-mindshare",
+        "aiagents-data",
+        "aiagents-desc"
+      ]
+    },
+    "aiagents-status": {
+      "type": "Badge",
+      "props": {
+        "text": "WATCH",
+        "variant": "outline"
+      }
+    },
+    "aiagents-title": {
+      "type": "Text",
+      "props": {
+        "text": "AI Agent Economy",
+        "variant": "lead"
+      }
+    },
+    "aiagents-mindshare": {
+      "type": "Badge",
+      "props": {
+        "text": "mindshare 4 → Mixed",
+        "variant": "outline"
+      }
+    },
+    "aiagents-data": {
+      "type": "Stat",
+      "props": {
+        "label": "o1.exchange",
+        "value": "+10.5%",
+        "trend": "up"
+      }
+    },
+    "aiagents-desc": {
+      "type": "Text",
+      "props": {
+        "text": "github-trending Dec 4: 3/7 picks are agent tooling repos (mattpocock/skills 743 stars, andrewyng/openworker, TauricResearch/TradingAgents); builder confidence intact while AI tokens sell off; bear case: price/builder decoupling = final reflexivity unwind",
+        "variant": "body"
+      }
+    },
+    "position-aisecurity": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "aisecurity-status",
+        "aisecurity-title",
+        "aisecurity-mindshare",
+        "aisecurity-desc"
+      ]
+    },
+    "aisecurity-status": {
+      "type": "Badge",
+      "props": {
+        "text": "WATCH",
+        "variant": "outline"
+      }
+    },
+    "aisecurity-title": {
+      "type": "Text",
+      "props": {
+        "text": "AI Agent Security Risk",
+        "variant": "lead"
+      }
+    },
+    "aisecurity-mindshare": {
+      "type": "Badge",
+      "props": {
+        "text": "mindshare 2 → Bear",
+        "variant": "outline"
+      }
+    },
+    "aisecurity-desc": {
+      "type": "Text",
+      "props": {
+        "text": "DeAgentAI verifiable-AI-agents-on-chain = defensive infra accumulating; ROME sandbox escape (CMC) unchallenged; bear case: mindshare too low, no mainstream catalyst",
+        "variant": "body"
+      }
+    },
+    "position-stablecoin": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stablecoin-status",
+        "stablecoin-title",
+        "stablecoin-mindshare",
+        "stablecoin-data",
+        "stablecoin-desc"
+      ]
+    },
+    "stablecoin-status": {
+      "type": "Badge",
+      "props": {
+        "text": "WATCH",
+        "variant": "outline"
+      }
+    },
+    "stablecoin-title": {
+      "type": "Text",
+      "props": {
+        "text": "Stablecoin/CLARITY Act",
+        "variant": "lead"
+      }
+    },
+    "stablecoin-mindshare": {
+      "type": "Badge",
+      "props": {
+        "text": "mindshare 3 → Bull",
+        "variant": "outline"
+      }
+    },
+    "stablecoin-data": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stablecoin-stat-day",
+        "stablecoin-stat-week"
+      ]
+    },
+    "stablecoin-stat-day": {
+      "type": "Stat",
+      "props": {
+        "label": "WLFI (today)",
+        "value": "-16.4%",
+        "trend": "down"
+      }
+    },
+    "stablecoin-stat-week": {
+      "type": "Stat",
+      "props": {
+        "label": "WLFI (7d)",
+        "value": "-74.5%",
+        "trend": "down"
+      }
+    },
+    "stablecoin-desc": {
+      "type": "Text",
+      "props": {
+        "text": "CLARITY Act repricing mentioned (AMBCrypto); framework advancing; WLFI −16.4% today (7d −74.5%) = political token exhaustion separate from regulatory thesis; bear case: legislative timeline slips",
+        "variant": "body"
+      }
+    },
+    "position-meme": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "meme-status",
+        "meme-title",
+        "meme-mindshare",
+        "meme-data",
+        "meme-desc"
+      ]
+    },
+    "meme-status": {
+      "type": "Badge",
+      "props": {
+        "text": "FADE",
+        "variant": "secondary"
+      }
+    },
+    "meme-title": {
+      "type": "Text",
+      "props": {
+        "text": "Meme/Pump Rotation",
+        "variant": "lead"
+      }
+    },
+    "meme-mindshare": {
+      "type": "Badge",
+      "props": {
+        "text": "mindshare 3 → Cope",
+        "variant": "outline"
+      }
+    },
+    "meme-data": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "meme-stat-btw-day",
+        "meme-stat-btw-week",
+        "meme-stat-pieverse",
+        "meme-stat-vvv"
+      ]
+    },
+    "meme-stat-btw-day": {
+      "type": "Stat",
+      "props": {
+        "label": "BTW (day 5+)",
+        "value": "+27.1%",
+        "trend": "up"
+      }
+    },
+    "meme-stat-btw-week": {
+      "type": "Stat",
+      "props": {
+        "label": "BTW (7d)",
+        "value": "+148.5%",
+        "trend": "up"
+      }
+    },
+    "meme-stat-pieverse": {
+      "type": "Stat",
+      "props": {
+        "label": "PIEVERSE",
+        "value": "+7.0%",
+        "trend": "up"
+      }
+    },
+    "meme-stat-vvv": {
+      "type": "Stat",
+      "props": {
+        "label": "VVV",
+        "value": "+7.0%",
+        "trend": "up"
+      }
+    },
+    "meme-desc": {
+      "type": "Text",
+      "props": {
+        "text": "streak extends but BTC −5.2% thins retail appetite; bear case: macro pressure building, rotation narrowing",
+        "variant": "body"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "map-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "map-heading",
+        "map-emerging",
+        "map-rising",
+        "map-peak",
+        "map-fading",
+        "map-dead"
+      ]
+    },
+    "map-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "MAP",
+        "level": "h2"
+      }
+    },
+    "map-emerging": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "xs"
+      },
+      "children": [
+        "map-emerging-label",
+        "map-emerging-value"
+      ]
+    },
+    "map-emerging-label": {
+      "type": "Text",
+      "props": {
+        "text": "Emerging",
+        "variant": "lead"
+      }
+    },
+    "map-emerging-value": {
+      "type": "Text",
+      "props": {
+        "text": "(none)",
+        "variant": "muted"
+      }
+    },
+    "map-rising": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "xs"
+      },
+      "children": [
+        "map-rising-label",
+        "map-rising-items"
+      ]
+    },
+    "map-rising-label": {
+      "type": "Text",
+      "props": {
+        "text": "Rising",
+        "variant": "lead"
+      }
+    },
+    "map-rising-items": {
+      "type": "Badge",
+      "props": {
+        "text": "AI Agent Security Risk",
+        "variant": "outline"
+      }
+    },
+    "map-peak": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "xs"
+      },
+      "children": [
+        "map-peak-label",
+        "map-peak-badges"
+      ]
+    },
+    "map-peak-label": {
+      "type": "Text",
+      "props": {
+        "text": "Peak",
+        "variant": "lead"
+      }
+    },
+    "map-peak-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "map-peak-1",
+        "map-peak-2",
+        "map-peak-3",
+        "map-peak-4"
+      ]
+    },
+    "map-peak-1": {
+      "type": "Badge",
+      "props": {
+        "text": "x402 Agentic Payments",
+        "variant": "outline"
+      }
+    },
+    "map-peak-2": {
+      "type": "Badge",
+      "props": {
+        "text": "AI Agent Economy",
+        "variant": "outline"
+      }
+    },
+    "map-peak-3": {
+      "type": "Badge",
+      "props": {
+        "text": "Stablecoin/CLARITY Act",
+        "variant": "outline"
+      }
+    },
+    "map-peak-4": {
+      "type": "Badge",
+      "props": {
+        "text": "Meme/Pump Rotation",
+        "variant": "outline"
+      }
+    },
+    "map-fading": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "xs"
+      },
+      "children": [
+        "map-fading-label",
+        "map-fading-badges"
+      ]
+    },
+    "map-fading-label": {
+      "type": "Text",
+      "props": {
+        "text": "Fading",
+        "variant": "lead"
+      }
+    },
+    "map-fading-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "map-fading-1",
+        "map-fading-2"
+      ]
+    },
+    "map-fading-1": {
+      "type": "Badge",
+      "props": {
+        "text": "Post-Quantum Cryptography Rotation",
+        "variant": "outline"
+      }
+    },
+    "map-fading-2": {
+      "type": "Badge",
+      "props": {
+        "text": "RWA Tokenization (Chainlink-led)",
+        "variant": "outline"
+      }
+    },
+    "map-dead": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "xs"
+      },
+      "children": [
+        "map-dead-label",
+        "map-dead-badges"
+      ]
+    },
+    "map-dead-label": {
+      "type": "Text",
+      "props": {
+        "text": "Dead",
+        "variant": "lead"
+      }
+    },
+    "map-dead-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "map-dead-1",
+        "map-dead-2"
+      ]
+    },
+    "map-dead-1": {
+      "type": "Badge",
+      "props": {
+        "text": "Decentralized AI Compute",
+        "variant": "destructive"
+      }
+    },
+    "map-dead-2": {
+      "type": "Badge",
+      "props": {
+        "text": "WLFI/Political Token Capitulation",
+        "variant": "destructive"
+      }
+    }
+  }
+}
