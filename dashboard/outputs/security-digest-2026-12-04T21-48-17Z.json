@@ -1,0 +1,880 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "Security Digest — 2026-12-04"
+      },
+      "children": [
+        "heading-title",
+        "alert-verdict",
+        "sep-1",
+        "heading-patch-today",
+        "stack-patch-today",
+        "sep-2",
+        "heading-patch-week",
+        "stack-patch-week",
+        "sep-3",
+        "heading-monitor",
+        "stack-monitor"
+      ]
+    },
+    "heading-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Security Digest — 2026-12-04",
+        "level": "h1"
+      },
+      "children": []
+    },
+    "alert-verdict": {
+      "type": "Alert",
+      "props": {
+        "title": "Verdict",
+        "message": "4 actively exploited (all new KEV); 5 to schedule, 3 to monitor. Sources: KEV, GH Advisory, EPSS",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "heading-patch-today": {
+      "type": "Heading",
+      "props": {
+        "text": "PATCH TODAY",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "stack-patch-today": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "cve-87887",
+        "cve-139934",
+        "cve-80325",
+        "cve-80326"
+      ]
+    },
+    "cve-87887": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-87887",
+        "text-desc-87887",
+        "stack-badges-87887",
+        "text-action-87887"
+      ]
+    },
+    "link-87887": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-87887",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
+        "source": "Acronis Backup"
+      },
+      "children": []
+    },
+    "text-desc-87887": {
+      "type": "Text",
+      "props": {
+        "text": "Incorrect authorization in cPanel/WHM + Plesk extensions → sensitive info disclosure. CISA confirmed exploitation.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "stack-badges-87887": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-kev-87887",
+        "badge-epss-87887"
+      ]
+    },
+    "badge-kev-87887": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV added 2026-12-03",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "badge-epss-87887": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 1.84%"
+      },
+      "children": []
+    },
+    "text-action-87887": {
+      "type": "Text",
+      "props": {
+        "text": "→ Apply Acronis vendor patch under BOD 26-04; revoke affected credentials.",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "cve-139934": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-139934",
+        "text-desc-139934",
+        "stack-badges-139934",
+        "text-action-139934"
+      ]
+    },
+    "link-139934": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-139934",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+        "source": "Microsoft Azure APIM"
+      },
+      "children": []
+    },
+    "text-desc-139934": {
+      "type": "Text",
+      "props": {
+        "text": "Unauth'd attacker performs admin actions incl. secrets management via APIM Classic incorrect authz.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "stack-badges-139934": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-kev-139934",
+        "badge-epss-139934"
+      ]
+    },
+    "badge-kev-139934": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV added 2026-12-04",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "badge-epss-139934": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 1.50%"
+      },
+      "children": []
+    },
+    "text-action-139934": {
+      "type": "Text",
+      "props": {
+        "text": "→ Apply MS mitigation; rotate all APIM-managed secrets today.",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "cve-80325": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-80325",
+        "text-desc-80325",
+        "stack-badges-80325",
+        "text-action-80325"
+      ]
+    },
+    "link-80325": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-80325",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+        "source": "Ping Identity PingIDM"
+      },
+      "children": []
+    },
+    "text-desc-80325": {
+      "type": "Text",
+      "props": {
+        "text": "Authenticated user runs arbitrary scripts on IDM server via policy object validation abuse.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "stack-badges-80325": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-kev-80325",
+        "badge-epss-80325"
+      ]
+    },
+    "badge-kev-80325": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV added 2026-12-04",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "badge-epss-80325": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.70%"
+      },
+      "children": []
+    },
+    "text-action-80325": {
+      "type": "Text",
+      "props": {
+        "text": "→ Apply Ping Identity vendor patch; audit IDM for unauthorized policy objects.",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "cve-80326": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-80326",
+        "text-desc-80326",
+        "stack-badges-80326",
+        "text-action-80326"
+      ]
+    },
+    "link-80326": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-80326",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
+        "source": "Ping Identity PingIDM"
+      },
+      "children": []
+    },
+    "text-desc-80326": {
+      "type": "Text",
+      "props": {
+        "text": "Lower-privileged user bypasses field-level access controls via managed object copy.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "stack-badges-80326": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-kev-80326",
+        "badge-epss-80326"
+      ]
+    },
+    "badge-kev-80326": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV added 2026-12-04",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "badge-epss-80326": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.61%"
+      },
+      "children": []
+    },
+    "text-action-80326": {
+      "type": "Text",
+      "props": {
+        "text": "→ Same patch as CVE-2026-80325.",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "heading-patch-week": {
+      "type": "Heading",
+      "props": {
+        "text": "PATCH THIS WEEK",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "stack-patch-week": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "cve-65840",
+        "cve-68548",
+        "cve-135392",
+        "cve-142651",
+        "cve-137197"
+      ]
+    },
+    "cve-65840": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-65840",
+        "text-desc-65840",
+        "stack-badges-65840",
+        "text-action-65840"
+      ]
+    },
+    "link-65840": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-65840",
+        "href": "https://github.com/advisories/GHSA-vxjw-gv4f-vq58",
+        "source": "Fider (Go)"
+      },
+      "children": []
+    },
+    "text-desc-65840": {
+      "type": "Text",
+      "props": {
+        "text": "Multi-tenant: verification key from tenant A authenticates on tenant B. Single-host unaffected.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "stack-badges-65840": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-cvss-65840",
+        "badge-epss-65840",
+        "badge-poc-65840"
+      ]
+    },
+    "badge-cvss-65840": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 9.6"
+      },
+      "children": []
+    },
+    "badge-epss-65840": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.33%"
+      },
+      "children": []
+    },
+    "badge-poc-65840": {
+      "type": "Badge",
+      "props": {
+        "text": "PoC published",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "text-action-65840": {
+      "type": "Text",
+      "props": {
+        "text": "→ upgrade getfider/fider to ≥v0.36.0.",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "cve-68548": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-68548",
+        "text-desc-68548",
+        "stack-badges-68548",
+        "text-action-68548"
+      ]
+    },
+    "link-68548": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-68548",
+        "href": "https://github.com/advisories/GHSA-vm84-8c4p-64hx",
+        "source": "Algernon (Go)"
+      },
+      "children": []
+    },
+    "text-desc-68548": {
+      "type": "Text",
+      "props": {
+        "text": "Windows/macOS: /Admin/ bypasses /admin auth gate on case-insensitive FS. Unauth'd read/exec of protected Lua.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "stack-badges-68548": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-cvss-68548",
+        "badge-epss-68548"
+      ]
+    },
+    "badge-cvss-68548": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 9.4"
+      },
+      "children": []
+    },
+    "badge-epss-68548": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.75%"
+      },
+      "children": []
+    },
+    "text-action-68548": {
+      "type": "Text",
+      "props": {
+        "text": "→ upgrade github.com/xyproto/algernon to ≥v1.17.10.",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "cve-135392": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-135392",
+        "text-desc-135392",
+        "stack-badges-135392",
+        "text-action-135392"
+      ]
+    },
+    "link-135392": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-135392",
+        "href": "https://github.com/advisories/GHSA-jm57-r6vj-mwg9",
+        "source": "Pion DTLS (Go)"
+      },
+      "children": []
+    },
+    "text-desc-135392": {
+      "type": "Text",
+      "props": {
+        "text": "Unbounded handshake cache → remote memory exhaustion DoS. v2 branch EOL with no fix.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "stack-badges-135392": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-cvss-135392",
+        "badge-epss-135392"
+      ]
+    },
+    "badge-cvss-135392": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSSv4 8.7"
+      },
+      "children": []
+    },
+    "badge-epss-135392": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.94%"
+      },
+      "children": []
+    },
+    "text-action-135392": {
+      "type": "Text",
+      "props": {
+        "text": "→ upgrade pion/dtls/v3 to ≥v3.1.13; migrate off v2.",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "cve-142651": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-142651",
+        "text-desc-142651",
+        "stack-badges-142651",
+        "text-action-142651"
+      ]
+    },
+    "link-142651": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-142651",
+        "href": "https://github.com/advisories/GHSA-2mwr-p8j5-rm33",
+        "source": "WhoDB (Go)"
+      },
+      "children": []
+    },
+    "text-desc-142651": {
+      "type": "Text",
+      "props": {
+        "text": "Unauth'd file read via forged IsProfile=true Bearer + allowAllFiles=true MySQL option (bypass of CVE-2025-24787).",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "stack-badges-142651": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-cvss-142651",
+        "badge-epss-142651"
+      ]
+    },
+    "badge-cvss-142651": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 8.6"
+      },
+      "children": []
+    },
+    "badge-epss-142651": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS low"
+      },
+      "children": []
+    },
+    "text-action-142651": {
+      "type": "Text",
+      "props": {
+        "text": "→ upgrade clidey/whodb to ≥0.134.0.",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "cve-137197": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-137197",
+        "text-desc-137197",
+        "stack-badges-137197",
+        "text-action-137197"
+      ]
+    },
+    "link-137197": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-137197",
+        "href": "https://github.com/advisories/GHSA-w3gc-668g-rf8f",
+        "source": "cross-spawn (npm)"
+      },
+      "children": []
+    },
+    "text-desc-137197": {
+      "type": "Text",
+      "props": {
+        "text": "Windows: quoted/spaced cmd bypasses batch file detection → arg injection → arbitrary command execution.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "stack-badges-137197": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-cvss-137197",
+        "badge-epss-137197",
+        "badge-vec-137197"
+      ]
+    },
+    "badge-cvss-137197": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 8.1"
+      },
+      "children": []
+    },
+    "badge-epss-137197": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.82%"
+      },
+      "children": []
+    },
+    "badge-vec-137197": {
+      "type": "Badge",
+      "props": {
+        "text": "vector documented",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "text-action-137197": {
+      "type": "Text",
+      "props": {
+        "text": "→ upgrade cross-spawn to ≥7.1.1 (or ≥6.0.8 on v6 branch).",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "heading-monitor": {
+      "type": "Heading",
+      "props": {
+        "text": "MONITOR",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "stack-monitor": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "cve-144409",
+        "cve-144292",
+        "ghsa-vf52"
+      ]
+    },
+    "cve-144409": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-144409",
+        "text-desc-144409",
+        "stack-badges-144409",
+        "text-action-144409"
+      ]
+    },
+    "link-144409": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-144409",
+        "href": "https://github.com/advisories/GHSA-mp7h-j8pr-w35w",
+        "source": "vue-i18n (npm)"
+      },
+      "children": []
+    },
+    "text-desc-144409": {
+      "type": "Text",
+      "props": {
+        "text": "Prototype pollution via locale arg in mergeLocaleMessage. v11.4.14 fixes it; v7-v10 must migrate to v11.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "stack-badges-144409": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-cvss-144409"
+      ]
+    },
+    "badge-cvss-144409": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 7.3"
+      },
+      "children": []
+    },
+    "text-action-144409": {
+      "type": "Text",
+      "props": {
+        "text": "→ validate untrusted locale input; migrate off v7-v10.",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "cve-144292": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-144292",
+        "text-desc-144292",
+        "stack-badges-144292",
+        "text-action-144292"
+      ]
+    },
+    "link-144292": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-144292",
+        "href": "https://github.com/advisories/GHSA-hrxw-jjj6-2g2j",
+        "source": "DOMPurify (npm)"
+      },
+      "children": []
+    },
+    "text-desc-144292": {
+      "type": "Text",
+      "props": {
+        "text": "SAFE_FOR_TEMPLATES bypass: nested form elems let sanitized output reassemble into live Vue/Angular expression.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "stack-badges-144292": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-cvss-144292"
+      ]
+    },
+    "badge-cvss-144292": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSSv4 7.6"
+      },
+      "children": []
+    },
+    "text-action-144292": {
+      "type": "Text",
+      "props": {
+        "text": "→ upgrade dompurify to ≥3.5.0 if using SAFE_FOR_TEMPLATES.",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "ghsa-vf52": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-vf52",
+        "text-desc-vf52",
+        "stack-badges-vf52",
+        "text-action-vf52"
+      ]
+    },
+    "link-vf52": {
+      "type": "StoryLink",
+      "props": {
+        "title": "GHSA-vf52-ppm4-c35w",
+        "href": "https://github.com/advisories/GHSA-vf52-ppm4-c35w",
+        "source": "OpenTelemetry Collector (Go)"
+      },
+      "children": []
+    },
+    "text-desc-vf52": {
+      "type": "Text",
+      "props": {
+        "text": "zstd decoder pre-auth memory exhaustion; gRPC path bypasses auth. 10-byte request → 512 MiB alloc.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "stack-badges-vf52": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-cvss-vf52"
+      ]
+    },
+    "badge-cvss-vf52": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 7.5"
+      },
+      "children": []
+    },
+    "text-action-vf52": {
+      "type": "Text",
+      "props": {
+        "text": "→ upgrade confighttp + configgrpc to ≥v1.71.0 (collector ≥v0.165.0).",
+        "variant": "caption"
+      },
+      "children": []
+    }
+  }
+}
