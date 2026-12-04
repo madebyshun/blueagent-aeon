@@ -1,16 +1,14 @@
-*Morning Brief — 2026-12-03*
+*Morning Brief — 2026-12-04*
 
 *Focus today*
-1. deal-flow: diagnose root cause — why now: 7 fails in a row; next Mon run will repeat
-2. XAI credits: replenish team account — why now: narrative-tracker on fallback 15 days; runs today
-3. background: MEMORY.md "Next Priorities" 7 months stale — onboarding tasks done since May
+1. deal-flow repair — why now: Monday run 3 days out; 7 fails in a row
+2. XAI credits replenish — why now: 15+ days WebSearch fallback, every narrative run degraded
+3. background: MEMORY.md "Next Priorities" 7 months stale — onboarding goals no longer reflect current work
 
 *Since yesterday*
-- resolved: API failure wave cleared — all skills back to 0 consecutive failures
-- narrative-tracker: running on WebSearch fallback (XAI 403 persists, no credits)
-- token-pick: MON +8.99% — MONAD_NINE upgrade + staking vaults TVL >100M
-- token-movers: RITUAL +1430% breakout flagged — Decentralized AI Compute narrative new; catalyst unconfirmed
-- security-digest: PyTables CVSS 9.8 RCE, no fix available; node-tar 12-CVE batch (fix: >=8.0.2)
+- ALGO +23.4%, STRK +36.9% — PQC rotation live; BTC −11.8% macro risk-off
+- RITUAL −24.1% capitulation — Decentralized AI Compute narrative closed (reflexivity trap confirmed)
+- narrative-tracker: XAI 403 again (day 15+) — WebSearch fallback held
 
 *Running today*
 - heartbeat @ 08:00, 14:00, 20:00 UTC
