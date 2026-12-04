@@ -1,0 +1,324 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Daily Pick — 2026-12-04"
+      },
+      "children": [
+        "section-zec",
+        "separator-1",
+        "section-btc",
+        "separator-2",
+        "section-sources"
+      ]
+    },
+    "section-zec": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "header-zec",
+        "details-zec",
+        "breakdown-zec",
+        "catalyst-zec",
+        "risk-zec"
+      ]
+    },
+    "header-zec": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "heading-zec",
+        "badge-zec-high",
+        "stat-signal-zec"
+      ]
+    },
+    "heading-zec": {
+      "type": "Heading",
+      "props": {
+        "text": "Token: ZEC",
+        "level": "h2"
+      }
+    },
+    "badge-zec-high": {
+      "type": "Badge",
+      "props": {
+        "text": "HIGH",
+        "variant": "destructive"
+      }
+    },
+    "stat-signal-zec": {
+      "type": "Stat",
+      "props": {
+        "label": "Signal",
+        "value": "8/10"
+      }
+    },
+    "details-zec": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stat-price-zec",
+        "stat-mcap-zec",
+        "stat-vol-zec"
+      ]
+    },
+    "stat-price-zec": {
+      "type": "Stat",
+      "props": {
+        "label": "Price",
+        "value": "$937.30",
+        "delta": "±4.1% 24h / ±27.1% 7d"
+      }
+    },
+    "stat-mcap-zec": {
+      "type": "Stat",
+      "props": {
+        "label": "mcap",
+        "value": "$16B"
+      }
+    },
+    "stat-vol-zec": {
+      "type": "Stat",
+      "props": {
+        "label": "vol",
+        "value": "$1.84B",
+        "delta": "vol/mcap 0.12"
+      }
+    },
+    "breakdown-zec": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-breakdown",
+        "text-breakdown"
+      ]
+    },
+    "heading-breakdown": {
+      "type": "Heading",
+      "props": {
+        "text": "Score breakdown",
+        "level": "h3"
+      }
+    },
+    "text-breakdown": {
+      "type": "Text",
+      "props": {
+        "text": "trending +2 | vol/mcap +2 | RS vs BTC/ETH +2 | 24h>0 +1 | 7d>0 +1 = 8/10",
+        "variant": "body"
+      }
+    },
+    "catalyst-zec": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-catalyst",
+        "text-catalyst"
+      ]
+    },
+    "heading-catalyst": {
+      "type": "Heading",
+      "props": {
+        "text": "Catalyst",
+        "level": "h3"
+      }
+    },
+    "text-catalyst": {
+      "type": "Text",
+      "props": {
+        "text": "Quantum-resistant ZK framing (Dec 3-4 narrative pivot) + Grayscale Zcash spot ETP (NYSE Arca, Aug 2026) providing structural institutional bid; ZEC holding +4% today while ALGO/STRK reverse on quantum trade",
+        "variant": "body"
+      }
+    },
+    "risk-zec": {
+      "type": "Alert",
+      "props": {
+        "title": "Risk",
+        "message": "Zcash dev team governance crisis (resignation Nov 27); quantum narrative has short shelf-life — ALGO -7.3% already reversing from Dec 3 PQC push",
+        "type": "warning"
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-btc": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "header-btc",
+        "details-btc",
+        "thesis-btc",
+        "risk-btc"
+      ]
+    },
+    "header-btc": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "heading-btc",
+        "badge-btc-high",
+        "stat-edge-btc"
+      ]
+    },
+    "heading-btc": {
+      "type": "Heading",
+      "props": {
+        "text": "Market: \"Will Bitcoin dip to $45,000 by Dec 31, 2026?\"",
+        "level": "h2"
+      }
+    },
+    "badge-btc-high": {
+      "type": "Badge",
+      "props": {
+        "text": "HIGH",
+        "variant": "destructive"
+      }
+    },
+    "stat-edge-btc": {
+      "type": "Stat",
+      "props": {
+        "label": "edge",
+        "value": "~13pp"
+      }
+    },
+    "details-btc": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-odds",
+        "stat-vol-btc",
+        "text-resolves",
+        "stat-fair-yes",
+        "text-fair-inputs"
+      ]
+    },
+    "text-odds": {
+      "type": "Text",
+      "props": {
+        "text": "Current: YES 62.8¢ / NO 37.2¢",
+        "variant": "body"
+      }
+    },
+    "stat-vol-btc": {
+      "type": "Stat",
+      "props": {
+        "label": "24h vol",
+        "value": "$354K"
+      }
+    },
+    "text-resolves": {
+      "type": "Text",
+      "props": {
+        "text": "Resolves: 2026-12-31",
+        "variant": "body"
+      }
+    },
+    "stat-fair-yes": {
+      "type": "Stat",
+      "props": {
+        "label": "Fair YES",
+        "value": "~50%"
+      }
+    },
+    "text-fair-inputs": {
+      "type": "Text",
+      "props": {
+        "text": "Inputs: BTC at $48.7K, -18.7% 7d; Fed 25bps hike 91-97% priced per CME FedWatch/Binance Dec 2; historical bounce probability post -18%+ drawdown",
+        "variant": "caption"
+      }
+    },
+    "thesis-btc": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-thesis",
+        "text-thesis"
+      ]
+    },
+    "heading-thesis": {
+      "type": "Heading",
+      "props": {
+        "text": "Thesis",
+        "level": "h3"
+      }
+    },
+    "text-thesis": {
+      "type": "Text",
+      "props": {
+        "text": "BET NO — market overprices remaining downside at 62.8%; Fed hike already fully discounted in current BTC price; $45K support + year-end dynamics favor BTC holding above $45K over next 27 days",
+        "variant": "body"
+      }
+    },
+    "risk-btc": {
+      "type": "Alert",
+      "props": {
+        "title": "Risk",
+        "message": "Black swan event (exchange failure, additional macro shock), January Fed hike signals driving continued institutional deleveraging",
+        "type": "warning"
+      }
+    },
+    "separator-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-sources": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-sources",
+        "text-disclaimer"
+      ]
+    },
+    "text-sources": {
+      "type": "Text",
+      "props": {
+        "text": "Sources: cg=ok, dex=fail, poly=ok",
+        "variant": "muted"
+      }
+    },
+    "text-disclaimer": {
+      "type": "Text",
+      "props": {
+        "text": "Not financial advice — pattern-matching only",
+        "variant": "muted"
+      }
+    }
+  }
+}
