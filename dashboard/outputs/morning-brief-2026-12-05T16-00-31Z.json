@@ -1,0 +1,178 @@
+{
+  "root": "card_root",
+  "state": {},
+  "elements": {
+    "card_root": {
+      "type": "Card",
+      "props": {
+        "title": "Morning Brief — 2026-12-05"
+      },
+      "children": [
+        "section_focus",
+        "separator_1",
+        "section_yesterday",
+        "separator_2",
+        "section_today"
+      ]
+    },
+    "section_focus": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading_focus",
+        "focus_item_1",
+        "focus_item_2",
+        "focus_item_3"
+      ]
+    },
+    "heading_focus": {
+      "type": "Heading",
+      "props": {
+        "text": "Focus today",
+        "level": "h2"
+      }
+    },
+    "focus_item_1": {
+      "type": "Text",
+      "props": {
+        "text": "1. deal-flow repair — why now: Monday run 2 days out, 7 consecutive failures",
+        "variant": "body"
+      }
+    },
+    "focus_item_2": {
+      "type": "Text",
+      "props": {
+        "text": "2. XAI credits — why now: 17th day on WebSearch fallback, every narrative-tracker run degraded",
+        "variant": "body"
+      }
+    },
+    "focus_item_3": {
+      "type": "Text",
+      "props": {
+        "text": "3. MEMORY.md \"Next Priorities\" refresh — background: 7-month stale goals distort future prioritization",
+        "variant": "body"
+      }
+    },
+    "separator_1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section_yesterday": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading_yesterday",
+        "yesterday_item_1",
+        "yesterday_item_2",
+        "yesterday_item_3",
+        "yesterday_item_4"
+      ]
+    },
+    "heading_yesterday": {
+      "type": "Heading",
+      "props": {
+        "text": "Since yesterday",
+        "level": "h2"
+      }
+    },
+    "yesterday_item_1": {
+      "type": "Text",
+      "props": {
+        "text": "narrative-tracker: quantum trade fully reversed (STRK −14%, ALGO −7.3%); RITUAL dead (−46% day 2); WebSearch fallback used (day 16)",
+        "variant": "body"
+      }
+    },
+    "yesterday_item_2": {
+      "type": "Text",
+      "props": {
+        "text": "security-digest: 4 KEV entries in 2 days (Acronis, Azure APIM, 2× PingIDM); Fider CVSS 9.6 PoC public",
+        "variant": "body"
+      }
+    },
+    "yesterday_item_3": {
+      "type": "Text",
+      "props": {
+        "text": "token-pick: ZEC 8/10 — Grayscale ETP structural bid holding as quantum narrative fades",
+        "variant": "body"
+      }
+    },
+    "yesterday_item_4": {
+      "type": "Text",
+      "props": {
+        "text": "deal-flow: stuck — 7 consecutive failures, last success Oct 12",
+        "variant": "body"
+      }
+    },
+    "separator_2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section_today": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading_today",
+        "today_item_1",
+        "today_item_2",
+        "today_item_3",
+        "today_item_4",
+        "today_item_5"
+      ]
+    },
+    "heading_today": {
+      "type": "Heading",
+      "props": {
+        "text": "Running today",
+        "level": "h2"
+      }
+    },
+    "today_item_1": {
+      "type": "Text",
+      "props": {
+        "text": "github-monitor @ 09:00 UTC",
+        "variant": "body"
+      }
+    },
+    "today_item_2": {
+      "type": "Text",
+      "props": {
+        "text": "token-movers @ 12:00 UTC",
+        "variant": "body"
+      }
+    },
+    "today_item_3": {
+      "type": "Text",
+      "props": {
+        "text": "token-pick @ 12:00 UTC",
+        "variant": "body"
+      }
+    },
+    "today_item_4": {
+      "type": "Text",
+      "props": {
+        "text": "narrative-tracker @ 13:30 UTC",
+        "variant": "body"
+      }
+    },
+    "today_item_5": {
+      "type": "Text",
+      "props": {
+        "text": "heartbeat @ 08:00, 14:00, 20:00 UTC",
+        "variant": "body"
+      }
+    }
+  }
+}

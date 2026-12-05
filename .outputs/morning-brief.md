@@ -1,18 +1,19 @@
-*Morning Brief — 2026-12-04*
+*Morning Brief — 2026-12-05*
 
 *Focus today*
-1. deal-flow repair — why now: Monday run 3 days out; 7 fails in a row
-2. XAI credits replenish — why now: 15+ days WebSearch fallback, every narrative run degraded
-3. background: MEMORY.md "Next Priorities" 7 months stale — onboarding goals no longer reflect current work
+1. deal-flow repair — why now: Monday run 2 days out, 7 consecutive failures
+2. XAI credits — why now: 17th day on WebSearch fallback, every narrative-tracker run degraded
+3. MEMORY.md "Next Priorities" refresh — background: 7-month stale goals distort future prioritization
 
 *Since yesterday*
-- ALGO +23.4%, STRK +36.9% — PQC rotation live; BTC −11.8% macro risk-off
-- RITUAL −24.1% capitulation — Decentralized AI Compute narrative closed (reflexivity trap confirmed)
-- narrative-tracker: XAI 403 again (day 15+) — WebSearch fallback held
+- narrative-tracker: quantum trade fully reversed (STRK −14%, ALGO −7.3%); RITUAL dead (−46% day 2); WebSearch fallback used (day 16)
+- security-digest: 4 KEV entries in 2 days (Acronis, Azure APIM, 2× PingIDM); Fider CVSS 9.6 PoC public
+- token-pick: ZEC 8/10 — Grayscale ETP structural bid holding as quantum narrative fades
+- deal-flow: stuck — 7 consecutive failures, last success Oct 12
 
 *Running today*
-- heartbeat @ 08:00, 14:00, 20:00 UTC
 - github-monitor @ 09:00 UTC
 - token-movers @ 12:00 UTC
 - token-pick @ 12:00 UTC
 - narrative-tracker @ 13:30 UTC
+- heartbeat @ 08:00, 14:00, 20:00 UTC
