@@ -1,0 +1,504 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "GitHub Trending — 2026-12-08"
+      },
+      "children": [
+        "top-pick-section",
+        "sep1",
+        "aiml-section",
+        "sep2",
+        "devtools-section",
+        "sep3",
+        "footer"
+      ]
+    },
+    "top-pick-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "top-pick-label",
+        "magnitude-top-entry"
+      ]
+    },
+    "top-pick-label": {
+      "type": "Heading",
+      "props": {
+        "text": "Top pick",
+        "level": "h3"
+      }
+    },
+    "magnitude-top-entry": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "magnitude-top-link",
+        "magnitude-top-desc"
+      ]
+    },
+    "magnitude-top-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "magnitudedev/magnitude",
+        "href": "https://github.com/magnitudedev/magnitude",
+        "source": "GitHub"
+      }
+    },
+    "magnitude-top-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Tiered inference across GPU → RAM → SSD solves VRAM scarcity for every local model runner.",
+        "variant": "body"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "aiml-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "aiml-label",
+        "aiml-repos"
+      ]
+    },
+    "aiml-label": {
+      "type": "Heading",
+      "props": {
+        "text": "AI/ML",
+        "level": "h2"
+      }
+    },
+    "aiml-repos": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "aiml-repo1",
+        "aiml-repo2",
+        "aiml-repo3"
+      ]
+    },
+    "aiml-repo1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "aiml-r1-link",
+        "aiml-r1-desc",
+        "aiml-r1-meta"
+      ]
+    },
+    "aiml-r1-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "magnitudedev/magnitude",
+        "href": "https://github.com/magnitudedev/magnitude",
+        "source": "GitHub"
+      }
+    },
+    "aiml-r1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Runs models too large for VRAM by tiering inference across GPU → RAM → SSD automatically.",
+        "variant": "body"
+      }
+    },
+    "aiml-r1-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "aiml-r1-stars",
+        "aiml-r1-lang",
+        "aiml-r1-status"
+      ]
+    },
+    "aiml-r1-stars": {
+      "type": "Badge",
+      "props": {
+        "text": "★ 1416 today (12.9k total)"
+      }
+    },
+    "aiml-r1-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "Rust",
+        "variant": "secondary"
+      }
+    },
+    "aiml-r1-status": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "outline"
+      }
+    },
+    "aiml-repo2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "aiml-r2-link",
+        "aiml-r2-desc",
+        "aiml-r2-meta"
+      ]
+    },
+    "aiml-r2-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "thesysdev/openui",
+        "href": "https://github.com/thesysdev/openui",
+        "source": "GitHub"
+      }
+    },
+    "aiml-r2-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Open protocol spec for how AI systems generate and compose UI components across frameworks.",
+        "variant": "body"
+      }
+    },
+    "aiml-r2-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "aiml-r2-stars",
+        "aiml-r2-lang",
+        "aiml-r2-status"
+      ]
+    },
+    "aiml-r2-stars": {
+      "type": "Badge",
+      "props": {
+        "text": "★ 1182 today (21.4k total)"
+      }
+    },
+    "aiml-r2-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "TypeScript",
+        "variant": "secondary"
+      }
+    },
+    "aiml-r2-status": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "outline"
+      }
+    },
+    "aiml-repo3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "aiml-r3-link",
+        "aiml-r3-desc",
+        "aiml-r3-meta"
+      ]
+    },
+    "aiml-r3-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "jesdga95/basalt",
+        "href": "https://github.com/jesdga95/basalt",
+        "source": "GitHub"
+      }
+    },
+    "aiml-r3-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Purpose-built for NVIDIA Blackwell's new memory architecture — extracts performance gains existing engines miss.",
+        "variant": "body"
+      }
+    },
+    "aiml-r3-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "aiml-r3-stars",
+        "aiml-r3-lang",
+        "aiml-r3-status"
+      ]
+    },
+    "aiml-r3-stars": {
+      "type": "Badge",
+      "props": {
+        "text": "★ 616 today (4.5k total)"
+      }
+    },
+    "aiml-r3-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "C++",
+        "variant": "secondary"
+      }
+    },
+    "aiml-r3-status": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "outline"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "devtools-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "devtools-label",
+        "devtools-repos"
+      ]
+    },
+    "devtools-label": {
+      "type": "Heading",
+      "props": {
+        "text": "Devtools",
+        "level": "h2"
+      }
+    },
+    "devtools-repos": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "devtools-repo1",
+        "devtools-repo2",
+        "devtools-repo3"
+      ]
+    },
+    "devtools-repo1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "devtools-r1-link",
+        "devtools-r1-desc",
+        "devtools-r1-meta"
+      ]
+    },
+    "devtools-r1-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "BitterSecurity/Decepticon",
+        "href": "https://github.com/BitterSecurity/Decepticon",
+        "source": "GitHub"
+      }
+    },
+    "devtools-r1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Autonomous red team agent that chains recon, exploitation, and reporting without manual steering.",
+        "variant": "body"
+      }
+    },
+    "devtools-r1-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "devtools-r1-stars",
+        "devtools-r1-lang",
+        "devtools-r1-status"
+      ]
+    },
+    "devtools-r1-stars": {
+      "type": "Badge",
+      "props": {
+        "text": "★ 713 today (9.1k total)"
+      }
+    },
+    "devtools-r1-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "Python",
+        "variant": "secondary"
+      }
+    },
+    "devtools-r1-status": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "outline"
+      }
+    },
+    "devtools-repo2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "devtools-r2-link",
+        "devtools-r2-desc",
+        "devtools-r2-meta"
+      ]
+    },
+    "devtools-r2-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "jackwener/OpenCLI",
+        "href": "https://github.com/jackwener/OpenCLI",
+        "source": "GitHub"
+      }
+    },
+    "devtools-r2-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Wraps 170+ websites as programmatic CLIs so AI agents interact without browser automation overhead.",
+        "variant": "body"
+      }
+    },
+    "devtools-r2-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "devtools-r2-stars",
+        "devtools-r2-lang",
+        "devtools-r2-status"
+      ]
+    },
+    "devtools-r2-stars": {
+      "type": "Badge",
+      "props": {
+        "text": "★ 576 today (32.7k total)"
+      }
+    },
+    "devtools-r2-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "JavaScript",
+        "variant": "secondary"
+      }
+    },
+    "devtools-r2-status": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "outline"
+      }
+    },
+    "devtools-repo3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "devtools-r3-link",
+        "devtools-r3-desc",
+        "devtools-r3-meta"
+      ]
+    },
+    "devtools-r3-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "ChromeDevTools/chrome-devtools-mcp",
+        "href": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "source": "GitHub"
+      }
+    },
+    "devtools-r3-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Official Chrome DevTools MCP server — coding agents can now breakpoint and inspect live browser sessions.",
+        "variant": "body"
+      }
+    },
+    "devtools-r3-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "devtools-r3-stars",
+        "devtools-r3-lang",
+        "devtools-r3-status"
+      ]
+    },
+    "devtools-r3-stars": {
+      "type": "Badge",
+      "props": {
+        "text": "★ 400 today (62.2k total)"
+      }
+    },
+    "devtools-r3-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "TypeScript",
+        "variant": "secondary"
+      }
+    },
+    "devtools-r3-status": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "outline"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "footer": {
+      "type": "Text",
+      "props": {
+        "text": "sources: trending=ok · gh_api=ok · kept 6/21",
+        "variant": "caption"
+      }
+    }
+  }
+}
