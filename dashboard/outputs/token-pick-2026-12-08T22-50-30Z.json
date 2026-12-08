@@ -1,0 +1,238 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Daily Pick — 2026-12-08"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "ena-section",
+        "sep1",
+        "market-section",
+        "sep2",
+        "sources-section"
+      ]
+    },
+    "ena-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "ena-heading",
+        "ena-content"
+      ]
+    },
+    "ena-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Token: ENA",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "ena-content": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ena-badge",
+        "ena-price-stat",
+        "ena-mcap-stat",
+        "ena-vol-stat",
+        "ena-score-text",
+        "ena-catalyst-text",
+        "ena-risk-text",
+        "ena-recent-text"
+      ]
+    },
+    "ena-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "[HIGH] signal 9/10",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "ena-price-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Price",
+        "value": "$0.110",
+        "delta": "+22.7% (24h), +2.79% (7d)",
+        "trend": "up"
+      },
+      "children": []
+    },
+    "ena-mcap-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Market Cap",
+        "value": "$1.51B"
+      },
+      "children": []
+    },
+    "ena-vol-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "24h Volume",
+        "value": "$692.5M",
+        "delta": "vol/mcap 0.46"
+      },
+      "children": []
+    },
+    "ena-score-text": {
+      "type": "Text",
+      "props": {
+        "text": "Score breakdown: [trending+2, vol/mcap≥0.20+3, RS vs BTC/ETH+2, 24h>0+1, 7d>0+1] = 9/10"
+      },
+      "children": []
+    },
+    "ena-catalyst-text": {
+      "type": "Text",
+      "props": {
+        "text": "Catalyst: Binance USDe listing announcement fueling Ethena fee-switch activation — 95% of protocol revenue directed to ENA buybacks (~$500M est.)"
+      },
+      "children": []
+    },
+    "ena-risk-text": {
+      "type": "Text",
+      "props": {
+        "text": "Risk: StablecoinX holds ~20% supply unlocked; USDe still needs to reach $7.5B trigger; broad market in severe bear cycle (BTC -21% 7d)"
+      },
+      "children": []
+    },
+    "ena-recent-text": {
+      "type": "Text",
+      "props": {
+        "text": "Vs recent picks: last ENA pick was 2026-09-19 — over 80 days ago, fresh catalyst qualifies"
+      },
+      "children": []
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "market-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "market-heading",
+        "market-content"
+      ]
+    },
+    "market-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Market: \"Will Bitcoin dip to $35,000 by December 31, 2026?\"",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "market-content": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "market-badge",
+        "market-odds-text",
+        "market-fair-text",
+        "market-thesis-text",
+        "market-risk-text"
+      ]
+    },
+    "market-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "[MEDIUM] edge 7pp",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "market-odds-text": {
+      "type": "Text",
+      "props": {
+        "text": "Current: YES 16¢ / NO 84¢ | 24h vol $254k | resolves: 2027-01-01"
+      },
+      "children": []
+    },
+    "market-fair-text": {
+      "type": "Text",
+      "props": {
+        "text": "Fair YES: ~9% (inputs: BTC at $47,534 needs -26% more in 23 days; analyst floor $53,200; Dec 2 markets priced BTC $57-62k before crash)"
+      },
+      "children": []
+    },
+    "market-thesis-text": {
+      "type": "Text",
+      "props": {
+        "text": "Thesis: 16¢ YES is too expensive for a 26% further crash in 23 days even in this bear cycle — buy NO"
+      },
+      "children": []
+    },
+    "market-risk-text": {
+      "type": "Text",
+      "props": {
+        "text": "Risk: BTC momentum is severe; a capitulation flush could overshoot to the downside"
+      },
+      "children": []
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "sources-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "sources-text",
+        "disclaimer-text"
+      ]
+    },
+    "sources-text": {
+      "type": "Text",
+      "props": {
+        "text": "sources: cg=ok, dex=fail, poly=ok",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "disclaimer-text": {
+      "type": "Text",
+      "props": {
+        "text": "not financial advice — pattern-matching only",
+        "variant": "muted"
+      },
+      "children": []
+    }
+  }
+}

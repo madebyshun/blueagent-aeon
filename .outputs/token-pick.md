@@ -1,16 +1,17 @@
-*Daily Pick — 2026-12-04*
+*Daily Pick — 2026-12-08*
 
-*Token: ZEC*  [HIGH]  signal 8/10
-Price: $937.30 (±4.1% 24h / ±27.1% 7d) | mcap $16B | vol $1.84B (vol/mcap 0.12)
-Score breakdown: [trending+2, vol/mcap+2, RS vs BTC/ETH+2, 24h>0+1, 7d>0+1] = 8/10
-Catalyst: Quantum-resistant ZK framing (Dec 3-4 narrative pivot) + Grayscale Zcash spot ETP (NYSE Arca, Aug 2026) providing structural institutional bid; ZEC holding +4% today while ALGO/STRK reverse on quantum trade
-Risk: Zcash dev team governance crisis (resignation Nov 27); quantum narrative has short shelf-life — ALGO -7.3% already reversing from Dec 3 PQC push
+*Token: ENA*  [HIGH]  signal 9/10
+Price: $0.110 (+22.7% 24h / +2.79% 7d) | mcap $1.51B | vol $692.5M (vol/mcap 0.46)
+Score breakdown: [trending+2, vol/mcap≥0.20+3, RS vs BTC/ETH+2, 24h>0+1, 7d>0+1] = 9/10
+Catalyst: Binance USDe listing announcement fueling Ethena fee-switch activation — 95% of protocol revenue directed to ENA buybacks (~$500M est.)
+Risk: StablecoinX holds ~20% supply unlocked; USDe still needs to reach $7.5B trigger; broad market in severe bear cycle (BTC -21% 7d)
+Vs recent picks: last ENA pick was 2026-09-19 — over 80 days ago, fresh catalyst qualifies
 
-*Market: "Will Bitcoin dip to $45,000 by Dec 31, 2026?"*  [HIGH]  edge ~13pp
-Current: YES 62.8¢ / NO 37.2¢ | 24h vol $354K | resolves: 2026-12-31
-Fair YES: ~50% (inputs: BTC at $48.7K, -18.7% 7d; Fed 25bps hike 91-97% priced per CME FedWatch/Binance Dec 2; historical bounce probability post -18%+ drawdown)
-Thesis: BET NO — market overprices remaining downside at 62.8%; Fed hike already fully discounted in current BTC price; $45K support + year-end dynamics favor BTC holding above $45K over next 27 days
-Risk: Black swan event (exchange failure, additional macro shock), January Fed hike signals driving continued institutional deleveraging
+*Market: "Will Bitcoin dip to $35,000 by December 31, 2026?"*  [MEDIUM]  edge 7pp
+Current: YES 16¢ / NO 84¢ | 24h vol $254k | resolves: 2027-01-01
+Fair YES: ~9% (inputs: BTC at $47,534 needs -26% more in 23 days; analyst floor $53,200; Dec 2 markets priced BTC $57-62k before crash)
+Thesis: 16¢ YES is too expensive for a 26% further crash in 23 days even in this bear cycle — buy NO
+Risk: BTC momentum is severe; a capitulation flush could overshoot to the downside
 
 sources: cg=ok, dex=fail, poly=ok
 not financial advice — pattern-matching only
