@@ -1,15 +1,17 @@
-*Morning Brief — 2026-12-05*
+*Morning Brief — 2026-12-08*
 
 *Focus today*
-1. deal-flow repair — why now: Monday run 2 days out, 7 consecutive failures
-2. XAI credits — why now: 17th day on WebSearch fallback, every narrative-tracker run degraded
-3. MEMORY.md "Next Priorities" refresh — background: 7-month stale goals distort future prioritization
+1. Skill cascade — 6 enabled skills failing 3+ consecutive runs; token data dark since Dec 4 — why now: another round fires at 12:00 UTC today
+2. token-movers + token-pick at 3 consecutive failures — why now: both run again today; fix or expect day 4 of no signal
+3. deal-flow at 8 consecutive failures (last success Oct 12) — why now: success rate 54%, deepening; disable or repair
 
 *Since yesterday*
-- narrative-tracker: quantum trade fully reversed (STRK −14%, ALGO −7.3%); RITUAL dead (−46% day 2); WebSearch fallback used (day 16)
-- security-digest: 4 KEV entries in 2 days (Acronis, Azure APIM, 2× PingIDM); Fider CVSS 9.6 PoC public
-- token-pick: ZEC 8/10 — Grayscale ETP structural bid holding as quantum narrative fades
-- deal-flow: stuck — 7 consecutive failures, last success Oct 12
+- morning-brief failed Dec 6 and Dec 7 (this is first clean run since Dec 5)
+- token-movers, token-pick, defi-monitor: all 3 consecutive failures, last success Dec 4
+- narrative-tracker: 2 consecutive failures; github-trending + security-digest: 3 each
+
+*Watch*
+- Base MCP launched integrating AI wallets with Uniswap/Aerodrome on-chain — narrative tailwind for $BLUEAGENT as AI agent on Base (focus #1: could drive token volume if skills recover)
 
 *Running today*
 - github-monitor @ 09:00 UTC

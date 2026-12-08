@@ -1,0 +1,217 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Morning Brief — 2026-12-08"
+      },
+      "children": [
+        "main-stack"
+      ]
+    },
+    "main-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "focus-section",
+        "sep-1",
+        "yesterday-section",
+        "sep-2",
+        "watch-section",
+        "sep-3",
+        "running-section"
+      ]
+    },
+    "focus-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "focus-heading",
+        "focus-item-1",
+        "focus-item-2",
+        "focus-item-3"
+      ]
+    },
+    "focus-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Focus today",
+        "level": "h2"
+      }
+    },
+    "focus-item-1": {
+      "type": "Alert",
+      "props": {
+        "title": "Skill cascade",
+        "message": "6 enabled skills failing 3+ consecutive runs; token data dark since Dec 4 — why now: another round fires at 12:00 UTC today",
+        "type": "error"
+      }
+    },
+    "focus-item-2": {
+      "type": "Alert",
+      "props": {
+        "title": "token-movers + token-pick",
+        "message": "At 3 consecutive failures — why now: both run again today; fix or expect day 4 of no signal",
+        "type": "warning"
+      }
+    },
+    "focus-item-3": {
+      "type": "Alert",
+      "props": {
+        "title": "deal-flow",
+        "message": "8 consecutive failures (last success Oct 12) — why now: success rate 54%, deepening; disable or repair",
+        "type": "error"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "yesterday-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "yesterday-heading",
+        "yesterday-status-1",
+        "yesterday-status-2",
+        "yesterday-status-3",
+        "yesterday-status-4"
+      ]
+    },
+    "yesterday-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Since yesterday",
+        "level": "h2"
+      }
+    },
+    "yesterday-status-1": {
+      "type": "Text",
+      "props": {
+        "text": "morning-brief failed Dec 6 and Dec 7 (this is first clean run since Dec 5)",
+        "variant": "body"
+      }
+    },
+    "yesterday-status-2": {
+      "type": "Text",
+      "props": {
+        "text": "token-movers, token-pick, defi-monitor: all 3 consecutive failures, last success Dec 4",
+        "variant": "body"
+      }
+    },
+    "yesterday-status-3": {
+      "type": "Text",
+      "props": {
+        "text": "narrative-tracker: 2 consecutive failures",
+        "variant": "body"
+      }
+    },
+    "yesterday-status-4": {
+      "type": "Text",
+      "props": {
+        "text": "github-trending + security-digest: 3 each",
+        "variant": "body"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "watch-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "watch-heading",
+        "watch-alert"
+      ]
+    },
+    "watch-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Watch",
+        "level": "h2"
+      }
+    },
+    "watch-alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Base MCP launched",
+        "message": "Integrating AI wallets with Uniswap/Aerodrome on-chain — narrative tailwind for $BLUEAGENT as AI agent on Base (focus #1: could drive token volume if skills recover)",
+        "type": "info"
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "running-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "running-heading",
+        "running-table"
+      ]
+    },
+    "running-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Running today",
+        "level": "h2"
+      }
+    },
+    "running-table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Skill",
+          "Time (UTC)"
+        ],
+        "rows": [
+          [
+            "github-monitor",
+            "09:00"
+          ],
+          [
+            "token-movers",
+            "12:00"
+          ],
+          [
+            "token-pick",
+            "12:00"
+          ],
+          [
+            "narrative-tracker",
+            "13:30"
+          ],
+          [
+            "heartbeat",
+            "08:00, 14:00, 20:00"
+          ]
+        ]
+      }
+    }
+  }
+}
