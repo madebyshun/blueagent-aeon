@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
 set -euo pipefail
-cd "$(dirname "$0")"
-MSG=$(cat .token_movers_msg.txt)
+mkdir -p .pending-notify
+MSG=$(cat .security_digest_msg.txt)
 ./notify "$MSG"
