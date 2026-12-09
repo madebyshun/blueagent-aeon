@@ -1,0 +1,498 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "GitHub Trending — 2026-12-09"
+      },
+      "children": [
+        "top-pick-section",
+        "sep1",
+        "ai-ml-section",
+        "sep2",
+        "devtools-section",
+        "sep3",
+        "web-apps-section",
+        "sep4",
+        "sources-section"
+      ]
+    },
+    "top-pick-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "top-pick-badge",
+        "top-pick-title",
+        "top-pick-desc"
+      ]
+    },
+    "top-pick-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "Top pick",
+        "variant": "secondary"
+      }
+    },
+    "top-pick-title": {
+      "type": "StoryLink",
+      "props": {
+        "title": "hindsightai/hindsight",
+        "href": "https://github.com/hindsightai/hindsight"
+      }
+    },
+    "top-pick-desc": {
+      "type": "Text",
+      "props": {
+        "text": "The missing persistence layer for agentic apps: memory that self-improves across sessions, no RAG plumbing required.",
+        "variant": "body"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "ai-ml-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "ai-ml-heading",
+        "hindsight-entry",
+        "ruflo-entry",
+        "unsloth-entry"
+      ]
+    },
+    "ai-ml-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "AI/ML",
+        "level": "h3"
+      }
+    },
+    "hindsight-entry": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "hindsight-title",
+        "hindsight-meta",
+        "hindsight-desc"
+      ]
+    },
+    "hindsight-title": {
+      "type": "StoryLink",
+      "props": {
+        "title": "hindsightai/hindsight",
+        "href": "https://github.com/hindsightai/hindsight"
+      }
+    },
+    "hindsight-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "hindsight-stars",
+        "hindsight-lang",
+        "hindsight-status"
+      ]
+    },
+    "hindsight-stars": {
+      "type": "Text",
+      "props": {
+        "text": "★ 1,563 today (68.3K total)",
+        "variant": "caption"
+      }
+    },
+    "hindsight-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "Python",
+        "variant": "outline"
+      }
+    },
+    "hindsight-status": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "secondary"
+      }
+    },
+    "hindsight-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Agents build and refine their own memory over time — context carries across sessions without manual retrieval setup.",
+        "variant": "body"
+      }
+    },
+    "ruflo-entry": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ruflo-title",
+        "ruflo-meta",
+        "ruflo-desc"
+      ]
+    },
+    "ruflo-title": {
+      "type": "StoryLink",
+      "props": {
+        "title": "ruvnet/ruflo",
+        "href": "https://github.com/ruvnet/ruflo"
+      }
+    },
+    "ruflo-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "ruflo-stars",
+        "ruflo-lang",
+        "ruflo-status"
+      ]
+    },
+    "ruflo-stars": {
+      "type": "Text",
+      "props": {
+        "text": "★ 470 today (83.8K total)",
+        "variant": "caption"
+      }
+    },
+    "ruflo-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "TypeScript",
+        "variant": "outline"
+      }
+    },
+    "ruflo-status": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "secondary"
+      }
+    },
+    "ruflo-desc": {
+      "type": "Text",
+      "props": {
+        "text": "First multi-agent harness with explicit Claude Code + Codex plugin slots, closing the gap between IDE agents and swarm orchestration.",
+        "variant": "body"
+      }
+    },
+    "unsloth-entry": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "unsloth-title",
+        "unsloth-meta",
+        "unsloth-desc"
+      ]
+    },
+    "unsloth-title": {
+      "type": "StoryLink",
+      "props": {
+        "title": "unslothai/unsloth",
+        "href": "https://github.com/unslothai/unsloth"
+      }
+    },
+    "unsloth-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "unsloth-stars",
+        "unsloth-lang",
+        "unsloth-status"
+      ]
+    },
+    "unsloth-stars": {
+      "type": "Text",
+      "props": {
+        "text": "★ 344 today (82.9K total)",
+        "variant": "caption"
+      }
+    },
+    "unsloth-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "Python",
+        "variant": "outline"
+      }
+    },
+    "unsloth-status": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "secondary"
+      }
+    },
+    "unsloth-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Flagship fine-tuning library adds a local no-code UI — model training becomes a GUI operation, no Python required.",
+        "variant": "body"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "devtools-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "devtools-heading",
+        "context-mode-entry",
+        "langbot-entry"
+      ]
+    },
+    "devtools-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Devtools",
+        "level": "h3"
+      }
+    },
+    "context-mode-entry": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "context-mode-title",
+        "context-mode-meta",
+        "context-mode-desc"
+      ]
+    },
+    "context-mode-title": {
+      "type": "StoryLink",
+      "props": {
+        "title": "mksglu/context-mode",
+        "href": "https://github.com/mksglu/context-mode"
+      }
+    },
+    "context-mode-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "context-mode-stars",
+        "context-mode-lang",
+        "context-mode-status"
+      ]
+    },
+    "context-mode-stars": {
+      "type": "Text",
+      "props": {
+        "text": "★ 175 today (35.4K total)",
+        "variant": "caption"
+      }
+    },
+    "context-mode-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "JavaScript",
+        "variant": "outline"
+      }
+    },
+    "context-mode-status": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "secondary"
+      }
+    },
+    "context-mode-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Routes tool outputs to SQLite instead of the context window — kills context bloat without touching agent prompts.",
+        "variant": "body"
+      }
+    },
+    "langbot-entry": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "langbot-title",
+        "langbot-meta",
+        "langbot-desc"
+      ]
+    },
+    "langbot-title": {
+      "type": "StoryLink",
+      "props": {
+        "title": "langbot-app/LangBot",
+        "href": "https://github.com/langbot-app/LangBot"
+      }
+    },
+    "langbot-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "langbot-stars",
+        "langbot-lang",
+        "langbot-status"
+      ]
+    },
+    "langbot-stars": {
+      "type": "Text",
+      "props": {
+        "text": "★ 387 today (20.6K total)",
+        "variant": "caption"
+      }
+    },
+    "langbot-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "Python",
+        "variant": "outline"
+      }
+    },
+    "langbot-status": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "secondary"
+      }
+    },
+    "langbot-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Bridges 15+ chat platforms (WeChat, Discord, Slack, Telegram) to any LLM provider through a single pipeline config.",
+        "variant": "body"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "web-apps-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "web-apps-heading",
+        "locally-uncensored-entry"
+      ]
+    },
+    "web-apps-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Web/Apps",
+        "level": "h3"
+      }
+    },
+    "locally-uncensored-entry": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "locally-uncensored-title",
+        "locally-uncensored-meta",
+        "locally-uncensored-desc"
+      ]
+    },
+    "locally-uncensored-title": {
+      "type": "StoryLink",
+      "props": {
+        "title": "PurpleDoubleD/locally-uncensored",
+        "href": "https://github.com/PurpleDoubleD/locally-uncensored"
+      }
+    },
+    "locally-uncensored-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "locally-uncensored-stars",
+        "locally-uncensored-lang",
+        "locally-uncensored-status"
+      ]
+    },
+    "locally-uncensored-stars": {
+      "type": "Text",
+      "props": {
+        "text": "★ 463 today (6.3K total)",
+        "variant": "caption"
+      }
+    },
+    "locally-uncensored-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "TypeScript",
+        "variant": "outline"
+      }
+    },
+    "locally-uncensored-status": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "secondary"
+      }
+    },
+    "locally-uncensored-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Packages chat, image gen, video gen, and coding agents in one local binary — no cloud dependency, runs on consumer GPUs.",
+        "variant": "body"
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "sources-section": {
+      "type": "Text",
+      "props": {
+        "text": "sources: trending=ok · gh_api=ok · kept 6/12",
+        "variant": "caption"
+      }
+    }
+  }
+}
