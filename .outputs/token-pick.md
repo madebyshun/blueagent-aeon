@@ -1,17 +1,16 @@
-*Daily Pick — 2026-12-08*
+*Daily Pick — 2026-12-10*
 
-*Token: ENA*  [HIGH]  signal 9/10
-Price: $0.110 (+22.7% 24h / +2.79% 7d) | mcap $1.51B | vol $692.5M (vol/mcap 0.46)
-Score breakdown: [trending+2, vol/mcap≥0.20+3, RS vs BTC/ETH+2, 24h>0+1, 7d>0+1] = 9/10
-Catalyst: Binance USDe listing announcement fueling Ethena fee-switch activation — 95% of protocol revenue directed to ENA buybacks (~$500M est.)
-Risk: StablecoinX holds ~20% supply unlocked; USDe still needs to reach $7.5B trigger; broad market in severe bear cycle (BTC -21% 7d)
-Vs recent picks: last ENA pick was 2026-09-19 — over 80 days ago, fresh catalyst qualifies
+*Token: VVV*  [HIGH]  signal 8/10
+Price: $24.52 (+7.7% 24h / +7.1% 7d) | mcap $1.21B | vol $41M (vol/mcap 0.03)
+Score breakdown: [24h>0+1, 7d>0+1, both>+5%+2, CG trending+2, outperforms BTC/ETH 7d+2] = 8/10
+Catalyst: Venice.ai private inference platform growing as AI agents demand confidential compute; staking supply squeeze tightening float — one of few non-stablecoin tokens in positive territory against BTC's -15.5% weekly dump
+Risk: Up ~3,000% in 2026, sitting 29% below September $34.51 ATH; no fresh December catalyst identified — momentum continuation play that can reverse sharply if BTC slides back below $45K
 
-*Market: "Will Bitcoin dip to $35,000 by December 31, 2026?"*  [MEDIUM]  edge 7pp
-Current: YES 16¢ / NO 84¢ | 24h vol $254k | resolves: 2027-01-01
-Fair YES: ~9% (inputs: BTC at $47,534 needs -26% more in 23 days; analyst floor $53,200; Dec 2 markets priced BTC $57-62k before crash)
-Thesis: 16¢ YES is too expensive for a 26% further crash in 23 days even in this bear cycle — buy NO
-Risk: BTC momentum is severe; a capitulation flush could overshoot to the downside
+*Market: "Will Jon Ossoff win the 2028 Democratic presidential nomination?"*  [MEDIUM]  edge 7pp
+Current: YES 22c / NO 78c | 24h vol $93k | resolves: 2028-11-08
+Fair YES: ~15% (inputs: [base rate — early frontrunners convert ~35% of the time], [Newsom at 11.65% structurally underpriced vs Ossoff recency spike], [field crowding, most candidates undeclared])
+Thesis: Ossoff's 22% prices in his Georgia Senate re-election but overweights recency — Newsom has the fundraising machine and national infrastructure that actually wins primaries; buy NO at 78c
+Risk: Ossoff launches formal presidential exploratory committee before Q1 2027, cementing frontrunner narrative and pushing YES above 25%
 
-sources: cg=ok, dex=fail, poly=ok
+sources: cg=ok, dex=ok, poly=ok
 not financial advice — pattern-matching only

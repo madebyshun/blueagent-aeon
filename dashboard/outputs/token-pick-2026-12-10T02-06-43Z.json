@@ -1,0 +1,368 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Daily Pick — 2026-12-10"
+      },
+      "children": [
+        "token-section",
+        "sep1",
+        "market-section",
+        "sep2",
+        "footer"
+      ]
+    },
+    "token-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "token-header",
+        "price-stat",
+        "mcap-vol-text",
+        "score-block",
+        "catalyst-block",
+        "risk-block"
+      ]
+    },
+    "token-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "token-name",
+        "high-badge",
+        "signal-stat"
+      ]
+    },
+    "token-name": {
+      "type": "Heading",
+      "props": {
+        "text": "Token: VVV",
+        "level": "h2"
+      }
+    },
+    "high-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "HIGH",
+        "variant": "destructive"
+      }
+    },
+    "signal-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Signal",
+        "value": "8/10"
+      }
+    },
+    "price-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Price",
+        "value": "$24.52",
+        "delta": "+7.7% (24h) / +7.1% (7d)",
+        "trend": "up"
+      }
+    },
+    "mcap-vol-text": {
+      "type": "Text",
+      "props": {
+        "text": "Market Cap: $1.21B | Volume: $41M | Vol/MCap Ratio: 0.03",
+        "variant": "body"
+      }
+    },
+    "score-block": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "score-heading",
+        "score-detail"
+      ]
+    },
+    "score-heading": {
+      "type": "Text",
+      "props": {
+        "text": "Score Breakdown",
+        "variant": "lead"
+      }
+    },
+    "score-detail": {
+      "type": "Text",
+      "props": {
+        "text": "[24h>0+1, 7d>0+1, both>+5%+2, CG trending+2, outperforms BTC/ETH 7d+2] = 8/10",
+        "variant": "caption"
+      }
+    },
+    "catalyst-block": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "catalyst-heading",
+        "catalyst-text"
+      ]
+    },
+    "catalyst-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Catalyst",
+        "level": "h3"
+      }
+    },
+    "catalyst-text": {
+      "type": "Text",
+      "props": {
+        "text": "Venice.ai private inference platform growing as AI agents demand confidential compute; staking supply squeeze tightening float — one of few non-stablecoin tokens in positive territory against BTC's -15.5% weekly dump",
+        "variant": "body"
+      }
+    },
+    "risk-block": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "risk-heading",
+        "risk-text"
+      ]
+    },
+    "risk-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Risk",
+        "level": "h3"
+      }
+    },
+    "risk-text": {
+      "type": "Text",
+      "props": {
+        "text": "Up ~3,000% in 2026, sitting 29% below September $34.51 ATH; no fresh December catalyst identified — momentum continuation play that can reverse sharply if BTC slides back below $45K",
+        "variant": "body"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "market-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "market-header",
+        "odds-row",
+        "volume-resolution",
+        "fair-block",
+        "thesis-block",
+        "market-risk-block"
+      ]
+    },
+    "market-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "market-question",
+        "market-badges"
+      ]
+    },
+    "market-question": {
+      "type": "Heading",
+      "props": {
+        "text": "Will Jon Ossoff win the 2028 Democratic presidential nomination?",
+        "level": "h2"
+      }
+    },
+    "market-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "medium-badge",
+        "edge-badge"
+      ]
+    },
+    "medium-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "MEDIUM",
+        "variant": "secondary"
+      }
+    },
+    "edge-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "edge 7pp",
+        "variant": "outline"
+      }
+    },
+    "odds-row": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "odds-yes",
+        "odds-no"
+      ]
+    },
+    "odds-yes": {
+      "type": "Stat",
+      "props": {
+        "label": "YES Current",
+        "value": "22¢"
+      }
+    },
+    "odds-no": {
+      "type": "Stat",
+      "props": {
+        "label": "NO Current",
+        "value": "78¢"
+      }
+    },
+    "volume-resolution": {
+      "type": "Text",
+      "props": {
+        "text": "24h Volume: $93k | Resolves: 2028-11-08",
+        "variant": "body"
+      }
+    },
+    "fair-block": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "fair-heading",
+        "fair-value",
+        "fair-inputs"
+      ]
+    },
+    "fair-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Fair YES",
+        "level": "h3"
+      }
+    },
+    "fair-value": {
+      "type": "Stat",
+      "props": {
+        "label": "Fair Value",
+        "value": "~15%"
+      }
+    },
+    "fair-inputs": {
+      "type": "Text",
+      "props": {
+        "text": "Inputs: [base rate — early frontrunners convert ~35% of the time] | [Newsom at 11.65% structurally underpriced vs Ossoff recency spike] | [field crowding, most candidates undeclared]",
+        "variant": "caption"
+      }
+    },
+    "thesis-block": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "thesis-heading",
+        "thesis-text"
+      ]
+    },
+    "thesis-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Thesis",
+        "level": "h3"
+      }
+    },
+    "thesis-text": {
+      "type": "Text",
+      "props": {
+        "text": "Ossoff's 22% prices in his Georgia Senate re-election but overweights recency — Newsom has the fundraising machine and national infrastructure that actually wins primaries; buy NO at 78c",
+        "variant": "body"
+      }
+    },
+    "market-risk-block": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "market-risk-heading",
+        "market-risk-text"
+      ]
+    },
+    "market-risk-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Risk",
+        "level": "h3"
+      }
+    },
+    "market-risk-text": {
+      "type": "Text",
+      "props": {
+        "text": "Ossoff launches formal presidential exploratory committee before Q1 2027, cementing frontrunner narrative and pushing YES above 25%",
+        "variant": "body"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "footer": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "sources-text",
+        "disclaimer-alert"
+      ]
+    },
+    "sources-text": {
+      "type": "Text",
+      "props": {
+        "text": "Sources: cg=ok, dex=ok, poly=ok",
+        "variant": "caption"
+      }
+    },
+    "disclaimer-alert": {
+      "type": "Alert",
+      "props": {
+        "message": "Not financial advice — pattern-matching only",
+        "type": "info"
+      }
+    }
+  }
+}
