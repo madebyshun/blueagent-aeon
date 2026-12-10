@@ -1,0 +1,278 @@
+{
+  "root": "card-morning-brief",
+  "state": {},
+  "elements": {
+    "card-morning-brief": {
+      "type": "Card",
+      "props": {
+        "title": "Morning Brief — 2026-12-10"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "section-focus",
+        "separator-1",
+        "section-yesterday",
+        "separator-2",
+        "section-running"
+      ]
+    },
+    "section-focus": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-focus",
+        "focus-item-1",
+        "focus-item-2",
+        "focus-item-3"
+      ]
+    },
+    "heading-focus": {
+      "type": "Heading",
+      "props": {
+        "text": "Focus today",
+        "level": "h3"
+      }
+    },
+    "focus-item-1": {
+      "type": "Alert",
+      "props": {
+        "title": "File + fix security-digest",
+        "message": "CVE-2026-64854 (CVSS 9.8+PoC) missed today's run",
+        "type": "error"
+      }
+    },
+    "focus-item-2": {
+      "type": "Alert",
+      "props": {
+        "title": "File deal-flow root cause",
+        "message": "59 days broken, no issue filed, no repair started",
+        "type": "warning"
+      }
+    },
+    "focus-item-3": {
+      "type": "Alert",
+      "props": {
+        "title": "Add xAI team credits",
+        "message": "narrative-tracker prefetch 403 today; fallback only",
+        "type": "info"
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-yesterday": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-yesterday",
+        "yesterday-item-1",
+        "yesterday-item-2",
+        "yesterday-item-3"
+      ]
+    },
+    "heading-yesterday": {
+      "type": "Heading",
+      "props": {
+        "text": "Since yesterday",
+        "level": "h3"
+      }
+    },
+    "yesterday-item-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-ena-label",
+        "stat-ena",
+        "text-ena-detail"
+      ]
+    },
+    "text-ena-label": {
+      "type": "Text",
+      "props": {
+        "text": "ENA",
+        "variant": "lead"
+      }
+    },
+    "stat-ena": {
+      "type": "Stat",
+      "props": {
+        "value": "-8.5%",
+        "trend": "down",
+        "label": "Reversed from +23% Dec 9"
+      }
+    },
+    "text-ena-detail": {
+      "type": "Text",
+      "props": {
+        "text": "NO thesis on BTC<$35K Polymarket gaining; expiry Dec 31",
+        "variant": "caption"
+      }
+    },
+    "yesterday-item-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-vvv-label",
+        "stat-vvv-score",
+        "stat-vvv-24h",
+        "stat-vvv-7d",
+        "text-vvv-trend"
+      ]
+    },
+    "text-vvv-label": {
+      "type": "Text",
+      "props": {
+        "text": "token-pick: VVV",
+        "variant": "lead"
+      }
+    },
+    "stat-vvv-score": {
+      "type": "Stat",
+      "props": {
+        "label": "Score",
+        "value": "8/10"
+      }
+    },
+    "stat-vvv-24h": {
+      "type": "Stat",
+      "props": {
+        "label": "24h",
+        "value": "+7.7%",
+        "trend": "up"
+      }
+    },
+    "stat-vvv-7d": {
+      "type": "Stat",
+      "props": {
+        "label": "7d vs BTC",
+        "value": "+7.1% / -15.5%",
+        "trend": "up"
+      }
+    },
+    "text-vvv-trend": {
+      "type": "Text",
+      "props": {
+        "text": "Trending #13 CoinGecko",
+        "variant": "caption"
+      }
+    },
+    "yesterday-item-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-cve-label",
+        "badge-cve",
+        "text-cve-status"
+      ]
+    },
+    "text-cve-label": {
+      "type": "Text",
+      "props": {
+        "text": "security-digest",
+        "variant": "lead"
+      }
+    },
+    "badge-cve": {
+      "type": "Badge",
+      "props": {
+        "text": "CVE-2026-64854 (CVSS 9.8+PoC) in PATCH TODAY",
+        "variant": "destructive"
+      }
+    },
+    "text-cve-status": {
+      "type": "Text",
+      "props": {
+        "text": "today's run failed",
+        "variant": "caption"
+      }
+    },
+    "separator-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-running": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-running",
+        "table-running"
+      ]
+    },
+    "heading-running": {
+      "type": "Heading",
+      "props": {
+        "text": "Running today",
+        "level": "h3"
+      }
+    },
+    "table-running": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Task",
+          "Time",
+          "Status"
+        ],
+        "rows": [
+          [
+            "github-monitor",
+            "09:00 UTC",
+            ""
+          ],
+          [
+            "token-movers",
+            "12:00 UTC",
+            "✓"
+          ],
+          [
+            "token-pick",
+            "12:00 UTC",
+            "✓"
+          ],
+          [
+            "narrative-tracker",
+            "13:30 UTC",
+            "✓"
+          ],
+          [
+            "heartbeat",
+            "08:00, 14:00, 20:00 UTC",
+            ""
+          ]
+        ]
+      }
+    }
+  }
+}
