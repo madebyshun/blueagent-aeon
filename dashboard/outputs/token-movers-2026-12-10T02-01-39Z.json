@@ -1,0 +1,474 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Token Movers — 2026-12-10",
+        "description": "BTC and ETH bouncing +2.5-2.7% while alts stay broadly red — ~60% of top-100 coins down; ENA reversal (-8.5%) after yesterday's +23% spike leads the pullback."
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "section-winners",
+        "sep-1",
+        "section-losers",
+        "sep-2",
+        "section-trending",
+        "sep-3",
+        "section-notable"
+      ]
+    },
+    "section-winners": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-winners",
+        "table-winners"
+      ]
+    },
+    "heading-winners": {
+      "type": "Heading",
+      "props": {
+        "text": "Top Winners (24h)",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "table-winners": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Token",
+          "Price",
+          "24h%",
+          "7d%",
+          "1h%",
+          "Volume",
+          "Rank",
+          "Status"
+        ],
+        "rows": [
+          [
+            "CAP (Cap)",
+            "$0.0924",
+            "+11.1%",
+            "+0.5%",
+            "-0.8%",
+            "$18.2M",
+            "#174",
+            ""
+          ],
+          [
+            "KITE (Kite)",
+            "$0.1098",
+            "+10.6%",
+            "-1.0%",
+            "-1.2%",
+            "$12.7M",
+            "#122",
+            ""
+          ],
+          [
+            "VVV (Venice Token)",
+            "$24.58",
+            "+8.1%",
+            "",
+            "",
+            "",
+            "#56",
+            "TRENDING+UP"
+          ],
+          [
+            "BP (Backpack)",
+            "$0.650",
+            "+6.7%",
+            "-12.0%",
+            "+0.2%",
+            "$3.0M",
+            "#164",
+            ""
+          ],
+          [
+            "AERO (Aerodrome)",
+            "$0.328",
+            "+6.6%",
+            "-13.0%",
+            "-0.7%",
+            "$56.6M",
+            "#123",
+            ""
+          ],
+          [
+            "BTT (BitTorrent)",
+            "$0.000000343",
+            "+6.2%",
+            "+14.0%",
+            "-0.3%",
+            "$26.7M",
+            "#110",
+            ""
+          ],
+          [
+            "LIT (Lighter)",
+            "$1.937",
+            "+5.6%",
+            "",
+            "",
+            "",
+            "#96",
+            "TRENDING+UP"
+          ],
+          [
+            "HYPE (Hyperliquid)",
+            "$62.53",
+            "+4.9%",
+            "-1.2%",
+            "-1.4%",
+            "$1.09B",
+            "#10",
+            "MAJOR"
+          ],
+          [
+            "GOMINING (GoMining)",
+            "$0.339",
+            "+4.5%",
+            "-9.5%",
+            "+0.1%",
+            "$10.4M",
+            "#182",
+            ""
+          ],
+          [
+            "AR (Arweave)",
+            "$1.95",
+            "+3.4%",
+            "-11.7%",
+            "-1.2%",
+            "$9.4M",
+            "#187",
+            ""
+          ]
+        ]
+      },
+      "children": []
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "section-losers": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-losers",
+        "table-losers"
+      ]
+    },
+    "heading-losers": {
+      "type": "Heading",
+      "props": {
+        "text": "Top Losers (24h)",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "table-losers": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Token",
+          "Price",
+          "24h%",
+          "7d%",
+          "1h%",
+          "Volume",
+          "Rank",
+          "Status"
+        ],
+        "rows": [
+          [
+            "FF (Falcon Finance)",
+            "$0.0510",
+            "-11.8%",
+            "-34.9%",
+            "+1.0%",
+            "$47.8M",
+            "#150",
+            "CAPITULATION"
+          ],
+          [
+            "ENA (Ethena)",
+            "$0.0990",
+            "-8.5%",
+            "",
+            "",
+            "",
+            "#53",
+            "TRENDING+DOWN"
+          ],
+          [
+            "BSV (Bitcoin SV)",
+            "$14.54",
+            "-8.1%",
+            "+6.5%",
+            "-2.2%",
+            "$9.0M",
+            "#119",
+            ""
+          ],
+          [
+            "STRK (Starknet)",
+            "$0.04293",
+            "-8.3%",
+            "",
+            "",
+            "",
+            "#107",
+            "TRENDING+DOWN"
+          ],
+          [
+            "Q (Quack AI)",
+            "$0.0244",
+            "-7.9%",
+            "+0.7%",
+            "-1.6%",
+            "$3.9M",
+            "#193",
+            ""
+          ],
+          [
+            "O (o1.exchange)",
+            "$0.801",
+            "-7.4%",
+            "+46.6%",
+            "-0.2%",
+            "$3.4M",
+            "#186",
+            "FADE"
+          ],
+          [
+            "MON (Monad)",
+            "$0.00718",
+            "-6.1%",
+            "-19.2%",
+            "-1.7%",
+            "$23.3M",
+            "#152",
+            ""
+          ],
+          [
+            "NEAR (NEAR Protocol)",
+            "$2.764",
+            "-5.1%",
+            "",
+            "",
+            "",
+            "#23",
+            "TRENDING+DOWN"
+          ],
+          [
+            "WIF (dogwifhat)",
+            "$0.1134",
+            "-5.0%",
+            "-16.2%",
+            "-0.9%",
+            "$37.0M",
+            "#210",
+            ""
+          ],
+          [
+            "STABLE",
+            "$0.0166",
+            "-5.1%",
+            "-29.2%",
+            "-0.4%",
+            "$8.4M",
+            "#117",
+            ""
+          ]
+        ]
+      },
+      "children": []
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "section-trending": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-trending",
+        "table-trending"
+      ]
+    },
+    "heading-trending": {
+      "type": "Heading",
+      "props": {
+        "text": "Trending",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "table-trending": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Token",
+          "Rank",
+          "Price",
+          "24h Change",
+          "Status"
+        ],
+        "rows": [
+          [
+            "BTC (Bitcoin)",
+            "#1",
+            "$48,870",
+            "+2.8%",
+            ""
+          ],
+          [
+            "PENGU (Pudgy Penguins)",
+            "#141",
+            "$0.003284",
+            "-2.1%",
+            "TRENDING+DOWN"
+          ],
+          [
+            "ETH (Ethereum)",
+            "#2",
+            "$1,471.5",
+            "+2.9%",
+            ""
+          ],
+          [
+            "LIT (Lighter)",
+            "#96",
+            "$1.937",
+            "+5.6%",
+            "TRENDING+UP"
+          ],
+          [
+            "ENA (Ethena)",
+            "#53",
+            "$0.0990",
+            "-8.5%",
+            "TRENDING+DOWN"
+          ],
+          [
+            "STRN (Saturn)",
+            "#747",
+            "$0.1151",
+            "0.0%",
+            ""
+          ],
+          [
+            "XTEN (Extended)",
+            "#408",
+            "$0.1455",
+            "+11.0%",
+            ""
+          ]
+        ]
+      },
+      "children": []
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "section-notable": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-notable",
+        "stack-notable-items"
+      ]
+    },
+    "heading-notable": {
+      "type": "Heading",
+      "props": {
+        "text": "Notable",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "stack-notable-items": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "notable-1",
+        "notable-2",
+        "notable-3",
+        "notable-4"
+      ]
+    },
+    "notable-1": {
+      "type": "Text",
+      "props": {
+        "text": "• ENA: reversed hard — +23.4% yesterday, now -8.5%; Binance USDe pump fading fast",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "notable-2": {
+      "type": "Text",
+      "props": {
+        "text": "• FF: #150 -11.8% on $47.8M vol (vol/mcap 0.25) — [CAPITULATION] signal in a 7d -35% slide",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "notable-3": {
+      "type": "Text",
+      "props": {
+        "text": "• O (o1.exchange): [FADE] — 7d +46.6% then -7.4% today; relief rally unwinding",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "notable-4": {
+      "type": "Text",
+      "props": {
+        "text": "• VVV + LIT: Venice (+8.1%) and Lighter (+5.6%) both trending up — AI infra names bucking the red tape",
+        "variant": "body"
+      },
+      "children": []
+    }
+  }
+}
