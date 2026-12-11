@@ -1,0 +1,444 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "GitHub Trending — 2026-12-11"
+      },
+      "children": [
+        "top-pick-section",
+        "sep-1",
+        "ai-ml-section",
+        "sep-2",
+        "devtools-section",
+        "sep-3",
+        "infra-section",
+        "sep-4",
+        "source-info"
+      ]
+    },
+    "top-pick-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "top-pick-label",
+        "magnitude-top-link",
+        "magnitude-top-desc"
+      ]
+    },
+    "top-pick-label": {
+      "type": "Heading",
+      "props": {
+        "text": "Top Pick",
+        "level": "h3"
+      }
+    },
+    "magnitude-top-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "magnitudedev/magnitude",
+        "href": "https://github.com/magnitudedev/magnitude",
+        "source": "GitHub"
+      }
+    },
+    "magnitude-top-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Removes the VRAM ceiling for local inference — splits any model across GPU, RAM, and SSD so it runs on consumer hardware. Most technically impactful pick today.",
+        "variant": "body"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "ai-ml-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "ai-ml-label",
+        "magnitude-repo",
+        "hermes-repo",
+        "minimax-repo"
+      ]
+    },
+    "ai-ml-label": {
+      "type": "Heading",
+      "props": {
+        "text": "AI/ML",
+        "level": "h3"
+      }
+    },
+    "magnitude-repo": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "magnitude-header",
+        "magnitude-desc"
+      ]
+    },
+    "magnitude-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "magnitude-link",
+        "magnitude-stars",
+        "magnitude-lang",
+        "magnitude-status"
+      ]
+    },
+    "magnitude-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "magnitudedev/magnitude",
+        "href": "https://github.com/magnitudedev/magnitude"
+      }
+    },
+    "magnitude-stars": {
+      "type": "Stat",
+      "props": {
+        "value": "16.6k",
+        "delta": "+1,741",
+        "trend": "up"
+      }
+    },
+    "magnitude-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "Rust",
+        "variant": "outline"
+      }
+    },
+    "magnitude-status": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "secondary"
+      }
+    },
+    "magnitude-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Splits a 70B+ param model across GPU, RAM, and SSD — no cloud, no VRAM ceiling, runs on a laptop.",
+        "variant": "body"
+      }
+    },
+    "hermes-repo": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "hermes-header",
+        "hermes-desc"
+      ]
+    },
+    "hermes-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "hermes-link",
+        "hermes-stars",
+        "hermes-lang",
+        "hermes-status"
+      ]
+    },
+    "hermes-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "NousResearch/hermes-agent",
+        "href": "https://github.com/NousResearch/hermes-agent"
+      }
+    },
+    "hermes-stars": {
+      "type": "Stat",
+      "props": {
+        "value": "270.3k",
+        "delta": "+384",
+        "trend": "up"
+      }
+    },
+    "hermes-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "Python",
+        "variant": "outline"
+      }
+    },
+    "hermes-status": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "secondary"
+      }
+    },
+    "hermes-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Persistent user-aware agent that builds behavioral memory across sessions — adapts to your workflow, not a generic default.",
+        "variant": "body"
+      }
+    },
+    "minimax-repo": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "minimax-header",
+        "minimax-desc"
+      ]
+    },
+    "minimax-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "minimax-link",
+        "minimax-stars",
+        "minimax-lang",
+        "minimax-status"
+      ]
+    },
+    "minimax-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "MiniMax-AI/minimax-code",
+        "href": "https://github.com/MiniMax-AI/minimax-code"
+      }
+    },
+    "minimax-stars": {
+      "type": "Stat",
+      "props": {
+        "value": "3.0k",
+        "delta": "+201",
+        "trend": "up"
+      }
+    },
+    "minimax-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "TypeScript",
+        "variant": "outline"
+      }
+    },
+    "minimax-status": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "secondary"
+      }
+    },
+    "minimax-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Open coding assistant optimized for cost and long-context efficiency — open-weights alternative to hosted coding services.",
+        "variant": "body"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "devtools-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "devtools-label",
+        "gpui-repo"
+      ]
+    },
+    "devtools-label": {
+      "type": "Heading",
+      "props": {
+        "text": "Devtools",
+        "level": "h3"
+      }
+    },
+    "gpui-repo": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "gpui-header",
+        "gpui-desc"
+      ]
+    },
+    "gpui-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "gpui-link",
+        "gpui-stars",
+        "gpui-lang",
+        "gpui-status"
+      ]
+    },
+    "gpui-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "zed-industries/gpui",
+        "href": "https://github.com/zed-industries/gpui"
+      }
+    },
+    "gpui-stars": {
+      "type": "Stat",
+      "props": {
+        "value": "4.6k",
+        "delta": "+948",
+        "trend": "up"
+      }
+    },
+    "gpui-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "Rust",
+        "variant": "outline"
+      }
+    },
+    "gpui-status": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "secondary"
+      }
+    },
+    "gpui-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Zed's GPU rendering layer extracted as a standalone crate — Metal/Vulkan-accelerated Rust UIs without Electron overhead.",
+        "variant": "body"
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "infra-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "infra-label",
+        "worldmonitor-repo"
+      ]
+    },
+    "infra-label": {
+      "type": "Heading",
+      "props": {
+        "text": "Infra",
+        "level": "h3"
+      }
+    },
+    "worldmonitor-repo": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "worldmonitor-header",
+        "worldmonitor-desc"
+      ]
+    },
+    "worldmonitor-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "worldmonitor-link",
+        "worldmonitor-stars",
+        "worldmonitor-lang",
+        "worldmonitor-status"
+      ]
+    },
+    "worldmonitor-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "koala73/worldmonitor",
+        "href": "https://github.com/koala73/worldmonitor"
+      }
+    },
+    "worldmonitor-stars": {
+      "type": "Stat",
+      "props": {
+        "value": "92.3k",
+        "delta": "+239",
+        "trend": "up"
+      }
+    },
+    "worldmonitor-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "TypeScript",
+        "variant": "outline"
+      }
+    },
+    "worldmonitor-status": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "secondary"
+      }
+    },
+    "worldmonitor-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Real-time geopolitical and market intelligence exposed as an MCP server — pipe live world signals into any AI tool.",
+        "variant": "body"
+      }
+    },
+    "sep-4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "source-info": {
+      "type": "Text",
+      "props": {
+        "text": "sources: trending=ok · gh_api=ok · kept 5/12",
+        "variant": "caption"
+      }
+    }
+  }
+}

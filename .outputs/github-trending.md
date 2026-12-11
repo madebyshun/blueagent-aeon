@@ -1,28 +1,25 @@
-*GitHub Trending — 2026-12-09*
+*GitHub Trending — 2026-12-11*
 
-*Top pick* — [hindsightai/hindsight](https://github.com/hindsightai/hindsight)
-The missing persistence layer for agentic apps: memory that self-improves across sessions, no RAG plumbing required.
+*Top pick* — [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
+Removes the VRAM ceiling for local inference — splits any model across GPU, RAM, and SSD so it runs on consumer hardware. Most technically impactful pick today.
 
 *AI/ML*
-• [hindsightai/hindsight](https://github.com/hindsightai/hindsight) — ★ 1,563 today (68.3K total) · Python · [ACCELERATING]
-Agents build and refine their own memory over time — context carries across sessions without manual retrieval setup.
+• [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) — ★ 1,741 today (16.6k total) · Rust · [ACCELERATING]
+Splits a 70B+ param model across GPU, RAM, and SSD — no cloud, no VRAM ceiling, runs on a laptop.
 
-• [ruvnet/ruflo](https://github.com/ruvnet/ruflo) — ★ 470 today (83.8K total) · TypeScript · [ACCELERATING]
-First multi-agent harness with explicit Claude Code + Codex plugin slots, closing the gap between IDE agents and swarm orchestration.
+• [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — ★ 384 today (270.3k total) · Python · [ACCELERATING]
+Persistent user-aware agent that builds behavioral memory across sessions — adapts to your workflow, not a generic default.
 
-• [unslothai/unsloth](https://github.com/unslothai/unsloth) — ★ 344 today (82.9K total) · Python · [ACCELERATING]
-Flagship fine-tuning library adds a local no-code UI — model training becomes a GUI operation, no Python required.
+• [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) — ★ 201 today (3.0k total) · TypeScript · [RETURNING]
+Open coding assistant optimized for cost and long-context efficiency — open-weights alternative to hosted coding services.
 
 *Devtools*
-• [mksglu/context-mode](https://github.com/mksglu/context-mode) — ★ 175 today (35.4K total) · JavaScript · [ACCELERATING]
-Routes tool outputs to SQLite instead of the context window — kills context bloat without touching agent prompts.
+• [zed-industries/gpui](https://github.com/zed-industries/gpui) — ★ 948 today (4.6k total) · Rust · [RETURNING]
+Zed's GPU rendering layer extracted as a standalone crate — Metal/Vulkan-accelerated Rust UIs without Electron overhead.
 
-• [langbot-app/LangBot](https://github.com/langbot-app/LangBot) — ★ 387 today (20.6K total) · Python · [RETURNING]
-Bridges 15+ chat platforms (WeChat, Discord, Slack, Telegram) to any LLM provider through a single pipeline config.
-
-*Web/Apps*
-• [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) — ★ 463 today (6.3K total) · TypeScript · [RETURNING]
-Packages chat, image gen, video gen, and coding agents in one local binary — no cloud dependency, runs on consumer GPUs.
+*Infra*
+• [koala73/worldmonitor](https://github.com/koala73/worldmonitor) — ★ 239 today (92.3k total) · TypeScript · [ACCELERATING]
+Real-time geopolitical and market intelligence exposed as an MCP server — pipe live world signals into any AI tool.
 
 ---
-sources: trending=ok · gh_api=ok · kept 6/12
+sources: trending=ok · gh_api=ok · kept 5/12
