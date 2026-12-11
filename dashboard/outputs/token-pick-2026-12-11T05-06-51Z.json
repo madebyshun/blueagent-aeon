@@ -1,0 +1,347 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Daily Pick — 2026-12-11"
+      },
+      "children": [
+        "mainStack"
+      ]
+    },
+    "mainStack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "tokenSection",
+        "separator1",
+        "marketSection"
+      ]
+    },
+    "tokenSection": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "tokenHeader",
+        "tokenStats",
+        "scoreHeading",
+        "scoreBreakdown",
+        "catalystHeading",
+        "catalystText",
+        "riskHeading",
+        "riskText"
+      ]
+    },
+    "tokenHeader": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "tokenName",
+        "highBadge",
+        "signalStat"
+      ]
+    },
+    "tokenName": {
+      "type": "Text",
+      "props": {
+        "text": "BTW (Bitway)",
+        "variant": "lead"
+      }
+    },
+    "highBadge": {
+      "type": "Badge",
+      "props": {
+        "text": "HIGH",
+        "variant": "destructive"
+      }
+    },
+    "signalStat": {
+      "type": "Stat",
+      "props": {
+        "label": "signal",
+        "value": "9/10"
+      }
+    },
+    "tokenStats": {
+      "type": "Grid",
+      "props": {
+        "columns": 3,
+        "gap": "md"
+      },
+      "children": [
+        "priceStat",
+        "priceChange24hStat",
+        "priceChange7dStat",
+        "mcapStat",
+        "volumeStat",
+        "volMcapRatio"
+      ]
+    },
+    "priceStat": {
+      "type": "Stat",
+      "props": {
+        "label": "Price",
+        "value": "$3.48"
+      }
+    },
+    "priceChange24hStat": {
+      "type": "Stat",
+      "props": {
+        "label": "24h",
+        "value": "+52.1%",
+        "trend": "up"
+      }
+    },
+    "priceChange7dStat": {
+      "type": "Stat",
+      "props": {
+        "label": "7d",
+        "value": "+42.6%",
+        "trend": "up"
+      }
+    },
+    "mcapStat": {
+      "type": "Stat",
+      "props": {
+        "label": "mcap",
+        "value": "$2.5B"
+      }
+    },
+    "volumeStat": {
+      "type": "Stat",
+      "props": {
+        "label": "vol",
+        "value": "$34.8M"
+      }
+    },
+    "volMcapRatio": {
+      "type": "Stat",
+      "props": {
+        "label": "vol/mcap",
+        "value": "0.014"
+      }
+    },
+    "scoreHeading": {
+      "type": "Heading",
+      "props": {
+        "text": "Score breakdown",
+        "level": "h3"
+      }
+    },
+    "scoreBreakdown": {
+      "type": "Text",
+      "props": {
+        "text": "trending +2, both >5% +2, RS vs BTC/ETH on 7d +2, 24h +1, 7d +1, dex gainers +1 = 9/10"
+      }
+    },
+    "catalystHeading": {
+      "type": "Heading",
+      "props": {
+        "text": "Catalyst",
+        "level": "h3"
+      }
+    },
+    "catalystText": {
+      "type": "Text",
+      "props": {
+        "text": "Post-Dec-2 unlock absorption — 101.6M BTW ($136M) dissolved without suppressing price, signaling strong bid from Internet Capital Gateway thesis; institutional momentum cycle now in new ATH territory ($3.48 vs $2.75 Oct ATH)"
+      }
+    },
+    "riskHeading": {
+      "type": "Heading",
+      "props": {
+        "text": "Risk",
+        "level": "h3"
+      }
+    },
+    "riskText": {
+      "type": "Text",
+      "props": {
+        "text": "No fresh named December catalyst beyond momentum; multiple contract addresses across chains (verify 0x601464 on BSC before trading); recurring monthly unlocks into 2027"
+      }
+    },
+    "separator1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "marketSection": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "marketHeader",
+        "marketOdds",
+        "marketStats",
+        "fairValueSection",
+        "thesisHeading",
+        "thesisText",
+        "marketRiskHeading",
+        "marketRiskText",
+        "sourcesText"
+      ]
+    },
+    "marketHeader": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "marketQuestion",
+        "mediumBadge",
+        "edgeStat"
+      ]
+    },
+    "marketQuestion": {
+      "type": "Text",
+      "props": {
+        "text": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+        "variant": "lead"
+      }
+    },
+    "mediumBadge": {
+      "type": "Badge",
+      "props": {
+        "text": "MEDIUM",
+        "variant": "secondary"
+      }
+    },
+    "edgeStat": {
+      "type": "Stat",
+      "props": {
+        "label": "edge",
+        "value": "8.5pp"
+      }
+    },
+    "marketOdds": {
+      "type": "Grid",
+      "props": {
+        "columns": 3,
+        "gap": "md"
+      },
+      "children": [
+        "yesStat",
+        "noStat",
+        "resolvesStat"
+      ]
+    },
+    "yesStat": {
+      "type": "Stat",
+      "props": {
+        "label": "YES",
+        "value": "31.5¢"
+      }
+    },
+    "noStat": {
+      "type": "Stat",
+      "props": {
+        "label": "NO",
+        "value": "68.5¢"
+      }
+    },
+    "resolvesStat": {
+      "type": "Stat",
+      "props": {
+        "label": "Resolves",
+        "value": "2027-01-28"
+      }
+    },
+    "marketStats": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "volumeStat24h",
+        "fairYesStat"
+      ]
+    },
+    "volumeStat24h": {
+      "type": "Stat",
+      "props": {
+        "label": "24h vol",
+        "value": "$833k"
+      }
+    },
+    "fairYesStat": {
+      "type": "Stat",
+      "props": {
+        "label": "Fair YES",
+        "value": "~40%"
+      }
+    },
+    "fairValueSection": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "fairValueHeading",
+        "fairValueText"
+      ]
+    },
+    "fairValueHeading": {
+      "type": "Heading",
+      "props": {
+        "text": "Fair Value Inputs",
+        "level": "h4"
+      }
+    },
+    "fairValueText": {
+      "type": "Text",
+      "props": {
+        "text": "Dec 2026 hike was ~100% priced at FOMC; Fed typically pauses to assess after a hike; Dec jobs report weak enough to fuel cut speculation per CryptoBriefing"
+      }
+    },
+    "thesisHeading": {
+      "type": "Heading",
+      "props": {
+        "text": "Thesis",
+        "level": "h3"
+      }
+    },
+    "thesisText": {
+      "type": "Text",
+      "props": {
+        "text": "Market underprices a January hold at 31.5¢; the Fed hiked December with near-certainty, weak jobs data reduces urgency for another immediate hike — buy YES (hold)"
+      }
+    },
+    "marketRiskHeading": {
+      "type": "Heading",
+      "props": {
+        "text": "Risk",
+        "level": "h3"
+      }
+    },
+    "marketRiskText": {
+      "type": "Text",
+      "props": {
+        "text": "Hot Jan CPI/PCE before meeting could confirm another hike; Fed's December dot plot projected more hikes in 2027"
+      }
+    },
+    "sourcesText": {
+      "type": "Text",
+      "props": {
+        "text": "sources: cg=ok, dex=ok, poly=ok\nnot financial advice — pattern-matching only",
+        "variant": "caption"
+      }
+    }
+  }
+}
