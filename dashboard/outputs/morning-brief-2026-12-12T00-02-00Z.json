@@ -1,0 +1,380 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Morning Brief"
+      },
+      "children": [
+        "subtitle",
+        "sep1",
+        "section-focus",
+        "sep2",
+        "section-yesterday",
+        "sep3",
+        "section-watch",
+        "sep4",
+        "section-running"
+      ]
+    },
+    "subtitle": {
+      "type": "Text",
+      "props": {
+        "text": "2026-12-11",
+        "variant": "caption"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-focus": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-focus",
+        "focus-item1",
+        "focus-item2",
+        "focus-item3"
+      ]
+    },
+    "heading-focus": {
+      "type": "Heading",
+      "props": {
+        "text": "Focus today",
+        "level": "h2"
+      }
+    },
+    "focus-item1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "focus-label1",
+        "focus-reason1"
+      ]
+    },
+    "focus-label1": {
+      "type": "Text",
+      "props": {
+        "text": "1. deal-flow repair",
+        "variant": "lead"
+      }
+    },
+    "focus-reason1": {
+      "type": "Text",
+      "props": {
+        "text": "why now: week 9 starts; still no issue filed, no repair started",
+        "variant": "muted"
+      }
+    },
+    "focus-item2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "focus-label2",
+        "focus-reason2"
+      ]
+    },
+    "focus-label2": {
+      "type": "Text",
+      "props": {
+        "text": "2. xAI credits",
+        "variant": "lead"
+      }
+    },
+    "focus-reason2": {
+      "type": "Text",
+      "props": {
+        "text": "why now: 403 two days straight; narrative signal degraded each run",
+        "variant": "muted"
+      }
+    },
+    "focus-item3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "focus-label3",
+        "focus-reason3"
+      ]
+    },
+    "focus-label3": {
+      "type": "Text",
+      "props": {
+        "text": "3. background: MEMORY.md Next Priorities",
+        "variant": "lead"
+      }
+    },
+    "focus-reason3": {
+      "type": "Text",
+      "props": {
+        "text": "7 months stale; all 3 items done, index needs reset",
+        "variant": "muted"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-yesterday": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-yesterday",
+        "yesterday-security",
+        "yesterday-narrative",
+        "yesterday-token"
+      ]
+    },
+    "heading-yesterday": {
+      "type": "Heading",
+      "props": {
+        "text": "Since yesterday",
+        "level": "h2"
+      }
+    },
+    "yesterday-security": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "sec-title",
+        "sec-status",
+        "sec-cve"
+      ]
+    },
+    "sec-title": {
+      "type": "Text",
+      "props": {
+        "text": "security-digest: recovered after Dec 10 failure",
+        "variant": "lead"
+      }
+    },
+    "sec-status": {
+      "type": "Badge",
+      "props": {
+        "text": "3 CVEs PATCH TODAY",
+        "variant": "destructive"
+      }
+    },
+    "sec-cve": {
+      "type": "Text",
+      "props": {
+        "text": "CVE-2026-142748 (.NET ransomware, EPSS 0.99) leads",
+        "variant": "muted"
+      }
+    },
+    "yesterday-narrative": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "narr-title",
+        "narr-ai-agents",
+        "narr-post-quantum"
+      ]
+    },
+    "narr-title": {
+      "type": "Text",
+      "props": {
+        "text": "narrative-tracker:",
+        "variant": "lead"
+      }
+    },
+    "narr-ai-agents": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "narr-ai-badge",
+        "narr-ai-desc"
+      ]
+    },
+    "narr-ai-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "AI Agents: FRONT-RUN → WATCH",
+        "variant": "outline"
+      }
+    },
+    "narr-ai-desc": {
+      "type": "Text",
+      "props": {
+        "text": "hype peak passed, sector rebuilding",
+        "variant": "caption"
+      }
+    },
+    "narr-post-quantum": {
+      "type": "Badge",
+      "props": {
+        "text": "Post-Quantum → RIDE",
+        "variant": "outline"
+      }
+    },
+    "yesterday-token": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "token-title",
+        "token-stat",
+        "token-context"
+      ]
+    },
+    "token-title": {
+      "type": "Text",
+      "props": {
+        "text": "token-pick: BTW 9/10",
+        "variant": "lead"
+      }
+    },
+    "token-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Internet Capital Gateway rebrand",
+        "value": "+51%",
+        "trend": "up"
+      }
+    },
+    "token-context": {
+      "type": "Text",
+      "props": {
+        "text": "highest this week; broad selloff BTC -4.5%",
+        "variant": "muted"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-watch": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-watch",
+        "alert-cve"
+      ]
+    },
+    "heading-watch": {
+      "type": "Heading",
+      "props": {
+        "text": "Watch",
+        "level": "h2"
+      }
+    },
+    "alert-cve": {
+      "type": "Alert",
+      "props": {
+        "title": "CVE-2026-142748 (.NET Framework RCE)",
+        "message": "Ransomware confirmed, EPSS 0.99; patch immediately if .NET in stack",
+        "type": "error"
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-running": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-running",
+        "running-items"
+      ]
+    },
+    "heading-running": {
+      "type": "Heading",
+      "props": {
+        "text": "Running today",
+        "level": "h2"
+      }
+    },
+    "running-items": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "running-item1",
+        "running-item2",
+        "running-item3",
+        "running-item4",
+        "running-item5"
+      ]
+    },
+    "running-item1": {
+      "type": "Text",
+      "props": {
+        "text": "github-monitor @ 09:00 UTC",
+        "variant": "body"
+      }
+    },
+    "running-item2": {
+      "type": "Text",
+      "props": {
+        "text": "token-movers @ 12:00 UTC ✓",
+        "variant": "body"
+      }
+    },
+    "running-item3": {
+      "type": "Text",
+      "props": {
+        "text": "token-pick @ 12:00 UTC ✓",
+        "variant": "body"
+      }
+    },
+    "running-item4": {
+      "type": "Text",
+      "props": {
+        "text": "narrative-tracker @ 13:30 UTC ✓",
+        "variant": "body"
+      }
+    },
+    "running-item5": {
+      "type": "Text",
+      "props": {
+        "text": "heartbeat @ 14:00, 20:00 UTC",
+        "variant": "body"
+      }
+    }
+  }
+}

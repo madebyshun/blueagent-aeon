@@ -1,18 +1,21 @@
-*Morning Brief — 2026-12-10*
+*Morning Brief — 2026-12-11*
 
 *Focus today*
-1. File + fix security-digest — why now: CVE-2026-64854 (CVSS 9.8+PoC) missed today's run
-2. File deal-flow root cause — why now: 59 days broken, no issue filed, no repair started
-3. Add xAI team credits — why now: narrative-tracker prefetch 403 today; fallback only
+1. deal-flow repair — why now: week 9 starts; still no issue filed, no repair started
+2. xAI credits — why now: 403 two days straight; narrative signal degraded each run
+3. background: MEMORY.md Next Priorities — 7 months stale; all 3 items done, index needs reset
 
 *Since yesterday*
-- ENA reversed -8.5% (was +23% Dec 9) — NO thesis on BTC<$35K Polymarket gaining; expiry Dec 31
-- token-pick: VVV score 8/10 — +7.7% 24h, +7.1% 7d vs BTC -15.5% weekly; trending #13 CoinGecko
-- security-digest: CVE-2026-64854 (CVSS 9.8+PoC) in PATCH TODAY — today's run failed
+- security-digest: recovered after Dec 10 failure; 3 CVEs PATCH TODAY — CVE-2026-142748 (.NET ransomware, EPSS 0.99) leads
+- narrative-tracker: AI Agents FRONT-RUN → WATCH (hype peak passed, sector rebuilding); Post-Quantum → RIDE
+- token-pick: BTW 9/10 (highest this week) — +51% Internet Capital Gateway rebrand; broad selloff BTC -4.5%
+
+*Watch*
+- CVE-2026-142748 (.NET Framework RCE) — ransomware confirmed, EPSS 0.99; patch immediately if .NET in stack
 
 *Running today*
 - github-monitor @ 09:00 UTC
 - token-movers @ 12:00 UTC ✓
 - token-pick @ 12:00 UTC ✓
 - narrative-tracker @ 13:30 UTC ✓
-- heartbeat @ 08:00, 14:00, 20:00 UTC
+- heartbeat @ 14:00, 20:00 UTC
