@@ -1,0 +1,76 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "Narrative Tracker — 2026-12-12"
+      },
+      "children": [
+        "stack-transitions"
+      ]
+    },
+    "stack-transitions": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "transition-1",
+        "transition-2"
+      ]
+    },
+    "transition-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-dead",
+        "text-dead"
+      ]
+    },
+    "badge-dead": {
+      "type": "Badge",
+      "props": {
+        "text": "DEAD",
+        "variant": "destructive"
+      }
+    },
+    "text-dead": {
+      "type": "Text",
+      "props": {
+        "text": "Quantum Crypto Scare — absent from all signals; BTC held $47K+ post-Fed; narrative exhausted",
+        "variant": "body"
+      }
+    },
+    "transition-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-demoted",
+        "text-demoted"
+      ]
+    },
+    "badge-demoted": {
+      "type": "Badge",
+      "props": {
+        "text": "DEMOTED",
+        "variant": "secondary"
+      }
+    },
+    "text-demoted": {
+      "type": "Text",
+      "props": {
+        "text": "AI Agents / Agentic Finance — Rising → Fading; CoinDesk Dec 11: x402 peaked at $238K/day, mostly",
+        "variant": "body"
+      }
+    }
+  }
+}
