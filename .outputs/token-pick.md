@@ -1,16 +1,17 @@
-*Daily Pick — 2026-12-11*
+*Daily Pick — 2026-12-12*
 
-*Token: BTW (Bitway)*  [HIGH]  signal 9/10
-Price: $3.48 (+52.1% 24h / +42.6% 7d) | mcap $2.5B | vol $34.8M (vol/mcap 0.014)
-Score breakdown: [trending+2, both>5%+2, RS vs BTC/ETH on 7d +2, 24h+1, 7d+1, dex gainers+1] = 9/10
-Catalyst: Post-Dec-2 unlock absorption — 101.6M BTW ($136M) dissolved without suppressing price, signaling strong bid from Internet Capital Gateway thesis; institutional momentum cycle now in new ATH territory ($3.48 vs $2.75 Oct ATH)
-Risk: No fresh named December catalyst beyond momentum; multiple contract addresses across chains (verify 0x601464 on BSC before trading); recurring monthly unlocks into 2027
+*Token: PONS*  [HIGH]  signal 10/10
+Price: $0.138 (+31.7% 24h / +77.4% 7d) | mcap $92M | vol $47M (vol/mcap 0.52)
+Score breakdown: [trending+2, 24h>0+1, 7d>0+1, both>5%+2, vol/mcap≥0.20+3, outperforms BTC&ETH on 7d+2] = 11 raw → 10/10
+Catalyst: Pons V3 launched Dec 2 — tokens now deploy into Uniswap V4 pools with locked liquidity instead of bonding curves; Uniswap Labs bought PONS in September 2026.
+Risk: Robinhood Chain revenue fell 88% from September peak — V3 hype may fade if on-chain activity doesn't recover.
+Vs recent picks: first time (not in prior 7-day log)
 
-*Market: "Will there be no change in Fed interest rates after the January 2027 meeting?"*  [MEDIUM]  edge 8.5pp
-Current: YES 31.5¢ / NO 68.5¢ | 24h vol $833k | resolves: 2027-01-28
-Fair YES: ~40% (inputs: [Dec 2026 hike was ~100% priced at FOMC], [Fed typically pauses to assess after a hike], [Dec jobs report weak enough to fuel cut speculation per CryptoBriefing])
-Thesis: Market underprices a January hold at 31.5¢; the Fed hiked December with near-certainty, weak jobs data reduces urgency for another immediate hike — buy YES (hold)
-Risk: Hot Jan CPI/PCE before meeting could confirm another hike; Fed's December dot plot projected more hikes in 2027
+*Market: "Will Avengers: Doomsday be the top grossing movie of 2026?"*  [HIGH]  edge ~13pp
+Current: YES 38¢ / NO 62¢ | 24h vol $307K | resolves: 2027-01-08
+Fair YES: ~25% (inputs: Spider-Man BND ~$2.5B already earned; Endgame earned ~$2B in its first 10 days; Doomsday gets ≤21 days of 2026 window)
+Thesis: YES overpriced — Spider-Man's $2.5B wall is too high for Doomsday in a compressed 13-21 day 2026 window even at Endgame-level pacing. Buy NO.
+Risk: Doomsday could match or exceed Endgame's $2.9B historic pace, clearing Spider-Man's total in its opening weeks.
 
-sources: cg=ok, dex=ok, poly=ok
+sources: cg=ok, dex=fail, poly=ok
 not financial advice — pattern-matching only

@@ -1,0 +1,312 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Daily Pick — 2026-12-12"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "section-pons",
+        "sep1",
+        "section-market",
+        "sep2",
+        "section-footer"
+      ]
+    },
+    "section-pons": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-pons",
+        "badges-pons",
+        "grid-pons-stats",
+        "text-score-breakdown",
+        "text-catalyst",
+        "alert-pons-risk",
+        "text-pons-vs"
+      ]
+    },
+    "heading-pons": {
+      "type": "Heading",
+      "props": {
+        "text": "PONS",
+        "level": "h2"
+      }
+    },
+    "badges-pons": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-high1",
+        "badge-signal"
+      ]
+    },
+    "badge-high1": {
+      "type": "Badge",
+      "props": {
+        "text": "HIGH",
+        "variant": "destructive"
+      }
+    },
+    "badge-signal": {
+      "type": "Badge",
+      "props": {
+        "text": "Signal 10/10",
+        "variant": "default"
+      }
+    },
+    "grid-pons-stats": {
+      "type": "Grid",
+      "props": {
+        "columns": 3,
+        "gap": "md"
+      },
+      "children": [
+        "stat-price",
+        "stat-24h",
+        "stat-7d",
+        "stat-mcap",
+        "stat-vol",
+        "stat-vol-mcap"
+      ]
+    },
+    "stat-price": {
+      "type": "Stat",
+      "props": {
+        "label": "Price",
+        "value": "$0.138"
+      }
+    },
+    "stat-24h": {
+      "type": "Stat",
+      "props": {
+        "label": "24h",
+        "value": "+31.7%",
+        "trend": "up"
+      }
+    },
+    "stat-7d": {
+      "type": "Stat",
+      "props": {
+        "label": "7d",
+        "value": "+77.4%",
+        "trend": "up"
+      }
+    },
+    "stat-mcap": {
+      "type": "Stat",
+      "props": {
+        "label": "Market Cap",
+        "value": "$92M"
+      }
+    },
+    "stat-vol": {
+      "type": "Stat",
+      "props": {
+        "label": "24h Volume",
+        "value": "$47M"
+      }
+    },
+    "stat-vol-mcap": {
+      "type": "Stat",
+      "props": {
+        "label": "Vol/Mcap Ratio",
+        "value": "0.52"
+      }
+    },
+    "text-score-breakdown": {
+      "type": "Text",
+      "props": {
+        "text": "Score breakdown: [trending+2, 24h>0+1, 7d>0+1, both>5%+2, vol/mcap≥0.20+3, outperforms BTC&ETH on 7d+2] = 11 raw → 10/10",
+        "variant": "caption"
+      }
+    },
+    "text-catalyst": {
+      "type": "Text",
+      "props": {
+        "text": "Catalyst: Pons V3 launched Dec 2 — tokens now deploy into Uniswap V4 pools with locked liquidity instead of bonding curves; Uniswap Labs bought PONS in September 2026.",
+        "variant": "body"
+      }
+    },
+    "alert-pons-risk": {
+      "type": "Alert",
+      "props": {
+        "title": "Risk",
+        "message": "Robinhood Chain revenue fell 88% from September peak — V3 hype may fade if on-chain activity doesn't recover.",
+        "type": "warning"
+      }
+    },
+    "text-pons-vs": {
+      "type": "Text",
+      "props": {
+        "text": "Vs recent picks: first time (not in prior 7-day log)",
+        "variant": "muted"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-market": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-market",
+        "badges-market",
+        "grid-market-stats",
+        "text-fair-yes",
+        "text-thesis",
+        "alert-market-risk"
+      ]
+    },
+    "heading-market": {
+      "type": "Heading",
+      "props": {
+        "text": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+        "level": "h2"
+      }
+    },
+    "badges-market": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-high2",
+        "badge-edge"
+      ]
+    },
+    "badge-high2": {
+      "type": "Badge",
+      "props": {
+        "text": "HIGH",
+        "variant": "destructive"
+      }
+    },
+    "badge-edge": {
+      "type": "Badge",
+      "props": {
+        "text": "Edge ~13pp",
+        "variant": "default"
+      }
+    },
+    "grid-market-stats": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "stat-yes",
+        "stat-no",
+        "stat-vol-market",
+        "stat-resolve"
+      ]
+    },
+    "stat-yes": {
+      "type": "Stat",
+      "props": {
+        "label": "YES",
+        "value": "38¢"
+      }
+    },
+    "stat-no": {
+      "type": "Stat",
+      "props": {
+        "label": "NO",
+        "value": "62¢"
+      }
+    },
+    "stat-vol-market": {
+      "type": "Stat",
+      "props": {
+        "label": "24h Volume",
+        "value": "$307K"
+      }
+    },
+    "stat-resolve": {
+      "type": "Stat",
+      "props": {
+        "label": "Resolves",
+        "value": "2027-01-08"
+      }
+    },
+    "text-fair-yes": {
+      "type": "Text",
+      "props": {
+        "text": "Fair YES: ~25% (inputs: Spider-Man BND ~$2.5B already earned; Endgame earned ~$2B in its first 10 days; Doomsday gets ≤21 days of 2026 window)",
+        "variant": "body"
+      }
+    },
+    "text-thesis": {
+      "type": "Text",
+      "props": {
+        "text": "Thesis: YES overpriced — Spider-Man's $2.5B wall is too high for Doomsday in a compressed 13-21 day 2026 window even at Endgame-level pacing. Buy NO.",
+        "variant": "body"
+      }
+    },
+    "alert-market-risk": {
+      "type": "Alert",
+      "props": {
+        "title": "Risk",
+        "message": "Doomsday could match or exceed Endgame's $2.9B historic pace, clearing Spider-Man's total in its opening weeks.",
+        "type": "warning"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-footer": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-sources",
+        "text-disclaimer"
+      ]
+    },
+    "text-sources": {
+      "type": "Text",
+      "props": {
+        "text": "Sources: cg=ok, dex=fail, poly=ok",
+        "variant": "caption"
+      }
+    },
+    "text-disclaimer": {
+      "type": "Text",
+      "props": {
+        "text": "Not financial advice — pattern-matching only",
+        "variant": "caption"
+      }
+    }
+  }
+}
