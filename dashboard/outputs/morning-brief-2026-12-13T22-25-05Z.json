@@ -1,0 +1,165 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Morning Brief — 2026-12-13"
+      },
+      "children": [
+        "heading-focus",
+        "stack-focus",
+        "separator-1",
+        "heading-yesterday",
+        "stack-yesterday",
+        "separator-2",
+        "heading-running",
+        "stack-running"
+      ]
+    },
+    "heading-focus": {
+      "type": "Heading",
+      "props": {
+        "text": "Focus today",
+        "level": "h2"
+      }
+    },
+    "stack-focus": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "alert-oauth",
+        "alert-dealflow",
+        "alert-xai"
+      ]
+    },
+    "alert-oauth": {
+      "type": "Alert",
+      "props": {
+        "title": "All skills 403-ing",
+        "message": "oauth_not_allowed_for_organization — every run today broken; fix BANKR_LLM_KEY OAuth",
+        "type": "error"
+      }
+    },
+    "alert-dealflow": {
+      "type": "Alert",
+      "props": {
+        "title": "deal-flow: 8 consecutive failures",
+        "message": "2 months silent; will miss next Monday without investigation",
+        "type": "warning"
+      }
+    },
+    "alert-xai": {
+      "type": "Alert",
+      "props": {
+        "title": "xAI API credits exhausted, day 3",
+        "message": "narrative-tracker running blind; top up or swap to WebSearch-only",
+        "type": "warning"
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-yesterday": {
+      "type": "Heading",
+      "props": {
+        "text": "Since yesterday",
+        "level": "h2"
+      }
+    },
+    "stack-yesterday": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "text-narrative",
+        "text-token-pick",
+        "text-security"
+      ]
+    },
+    "text-narrative": {
+      "type": "Text",
+      "props": {
+        "text": "narrative-tracker: 3 new narratives (Agentic Trading, Santa Rally, AI Token Compression); Quantum Crypto DEAD",
+        "variant": "body"
+      }
+    },
+    "text-token-pick": {
+      "type": "Text",
+      "props": {
+        "text": "token-pick: PONS HIGH tier +31.7% / +77.4% 7d (score 10/10)",
+        "variant": "body"
+      }
+    },
+    "text-security": {
+      "type": "Text",
+      "props": {
+        "text": "security-digest: CVE-2026-145693 Exchange OWA zero-day — EPSS 0.238, no permanent patch",
+        "variant": "body"
+      }
+    },
+    "separator-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-running": {
+      "type": "Heading",
+      "props": {
+        "text": "Running today",
+        "level": "h2"
+      }
+    },
+    "stack-running": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-github-monitor",
+        "text-token-movers",
+        "text-token-pick-run",
+        "text-narrative-run"
+      ]
+    },
+    "text-github-monitor": {
+      "type": "Text",
+      "props": {
+        "text": "github-monitor @ 09:00 UTC",
+        "variant": "body"
+      }
+    },
+    "text-token-movers": {
+      "type": "Text",
+      "props": {
+        "text": "token-movers @ 12:00 UTC",
+        "variant": "body"
+      }
+    },
+    "text-token-pick-run": {
+      "type": "Text",
+      "props": {
+        "text": "token-pick @ 12:00 UTC",
+        "variant": "body"
+      }
+    },
+    "text-narrative-run": {
+      "type": "Text",
+      "props": {
+        "text": "narrative-tracker @ 13:30 UTC",
+        "variant": "body"
+      }
+    }
+  }
+}

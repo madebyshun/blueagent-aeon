@@ -1,21 +1,17 @@
-*Morning Brief — 2026-12-11*
+*Morning Brief — 2026-12-13*
 
 *Focus today*
-1. deal-flow repair — why now: week 9 starts; still no issue filed, no repair started
-2. xAI credits — why now: 403 two days straight; narrative signal degraded each run
-3. background: MEMORY.md Next Priorities — 7 months stale; all 3 items done, index needs reset
+1. All skills 403-ing (oauth_not_allowed_for_organization) — every run today broken; fix BANKR_LLM_KEY OAuth
+2. deal-flow: 8 consecutive failures — 2 months silent; will miss next Monday without investigation
+3. xAI API credits exhausted, day 3 — narrative-tracker running blind; top up or swap to WebSearch-only
 
 *Since yesterday*
-- security-digest: recovered after Dec 10 failure; 3 CVEs PATCH TODAY — CVE-2026-142748 (.NET ransomware, EPSS 0.99) leads
-- narrative-tracker: AI Agents FRONT-RUN → WATCH (hype peak passed, sector rebuilding); Post-Quantum → RIDE
-- token-pick: BTW 9/10 (highest this week) — +51% Internet Capital Gateway rebrand; broad selloff BTC -4.5%
-
-*Watch*
-- CVE-2026-142748 (.NET Framework RCE) — ransomware confirmed, EPSS 0.99; patch immediately if .NET in stack
+- narrative-tracker: 3 new narratives (Agentic Trading, Santa Rally, AI Token Compression); Quantum Crypto DEAD
+- token-pick: PONS HIGH tier +31.7% / +77.4% 7d (score 10/10)
+- security-digest: CVE-2026-145693 Exchange OWA zero-day — EPSS 0.238, no permanent patch
 
 *Running today*
 - github-monitor @ 09:00 UTC
-- token-movers @ 12:00 UTC ✓
-- token-pick @ 12:00 UTC ✓
-- narrative-tracker @ 13:30 UTC ✓
-- heartbeat @ 14:00, 20:00 UTC
+- token-movers @ 12:00 UTC
+- token-pick @ 12:00 UTC
+- narrative-tracker @ 13:30 UTC
