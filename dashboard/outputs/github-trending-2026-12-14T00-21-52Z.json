@@ -1,0 +1,322 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "GitHub Trending — 2026-12-14"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "section-toppick",
+        "sep1",
+        "section-aiml",
+        "sep2",
+        "section-devtools",
+        "sep3",
+        "section-infra",
+        "sep4",
+        "footer"
+      ]
+    },
+    "section-toppick": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-toppick",
+        "item-toppick-1"
+      ]
+    },
+    "heading-toppick": {
+      "type": "Heading",
+      "props": {
+        "text": "Top pick",
+        "level": "h3"
+      }
+    },
+    "item-toppick-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-toppick-1",
+        "desc-toppick-1"
+      ]
+    },
+    "link-toppick-1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "koala73/worldmonitor",
+        "href": "https://github.com/koala73/worldmonitor"
+      }
+    },
+    "desc-toppick-1": {
+      "type": "Text",
+      "props": {
+        "text": "World intel as a queryable MCP server — the first realtime feed an agent can call directly for geopolitical and market context."
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-aiml": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-aiml",
+        "item-aiml-1"
+      ]
+    },
+    "heading-aiml": {
+      "type": "Heading",
+      "props": {
+        "text": "AI/ML",
+        "level": "h3"
+      }
+    },
+    "item-aiml-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-aiml-1",
+        "metadata-aiml-1",
+        "desc-aiml-1"
+      ]
+    },
+    "link-aiml-1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "NousResearch/hermes-agent",
+        "href": "https://github.com/NousResearch/hermes-agent"
+      }
+    },
+    "metadata-aiml-1": {
+      "type": "Text",
+      "props": {
+        "text": "★ 576 today (272k total) · Python · [ACCELERATING]",
+        "variant": "muted"
+      }
+    },
+    "desc-aiml-1": {
+      "type": "Text",
+      "props": {
+        "text": "272k-star NousResearch agent framework with fresh commit today — actively shipping while most agent repos stagnate."
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-devtools": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-devtools",
+        "item-devtools-1",
+        "item-devtools-2"
+      ]
+    },
+    "heading-devtools": {
+      "type": "Heading",
+      "props": {
+        "text": "Devtools",
+        "level": "h3"
+      }
+    },
+    "item-devtools-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-devtools-1",
+        "metadata-devtools-1",
+        "desc-devtools-1"
+      ]
+    },
+    "link-devtools-1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "AlexsJones/llmfit",
+        "href": "https://github.com/AlexsJones/llmfit"
+      }
+    },
+    "metadata-devtools-1": {
+      "type": "Text",
+      "props": {
+        "text": "★ 202 today (40k total) · Rust · [ACCELERATING]",
+        "variant": "muted"
+      }
+    },
+    "desc-devtools-1": {
+      "type": "Text",
+      "props": {
+        "text": "Rust CLI that cross-checks your hardware specs against the full model catalog — no more guessing which quantization fits."
+      }
+    },
+    "item-devtools-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-devtools-2",
+        "metadata-devtools-2",
+        "desc-devtools-2"
+      ]
+    },
+    "link-devtools-2": {
+      "type": "StoryLink",
+      "props": {
+        "title": "KeygraphHQ/shannon",
+        "href": "https://github.com/KeygraphHQ/shannon"
+      }
+    },
+    "metadata-devtools-2": {
+      "type": "Text",
+      "props": {
+        "text": "★ 83 today (53k total) · TypeScript · [ACCELERATING]",
+        "variant": "muted"
+      }
+    },
+    "desc-devtools-2": {
+      "type": "Text",
+      "props": {
+        "text": "AI pentester that reads source code and confirms exploits live — goes beyond static analysis by executing attack chains."
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-infra": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-infra",
+        "item-infra-1",
+        "item-infra-2"
+      ]
+    },
+    "heading-infra": {
+      "type": "Heading",
+      "props": {
+        "text": "Infra",
+        "level": "h3"
+      }
+    },
+    "item-infra-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-infra-1",
+        "metadata-infra-1",
+        "desc-infra-1"
+      ]
+    },
+    "link-infra-1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "koala73/worldmonitor",
+        "href": "https://github.com/koala73/worldmonitor"
+      }
+    },
+    "metadata-infra-1": {
+      "type": "Text",
+      "props": {
+        "text": "★ 604 today (94k total) · TypeScript · [RETURNING]",
+        "variant": "muted"
+      }
+    },
+    "desc-infra-1": {
+      "type": "Text",
+      "props": {
+        "text": "MCP server wrapping live geopolitics, markets, and risk signals — plug into any agent as a structured intelligence tool."
+      }
+    },
+    "item-infra-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-infra-2",
+        "metadata-infra-2",
+        "desc-infra-2"
+      ]
+    },
+    "link-infra-2": {
+      "type": "StoryLink",
+      "props": {
+        "title": "abhinavxd/libredesk",
+        "href": "https://github.com/abhinavxd/libredesk"
+      }
+    },
+    "metadata-infra-2": {
+      "type": "Text",
+      "props": {
+        "text": "★ 134 today (4k total) · Go · [RETURNING]",
+        "variant": "muted"
+      }
+    },
+    "desc-infra-2": {
+      "type": "Text",
+      "props": {
+        "text": "Single Go binary self-hosted support desk with agent-queue routing — Intercom-class features, zero license fees."
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "footer": {
+      "type": "Text",
+      "props": {
+        "text": "sources: trending=ok · gh_api=ok · kept 5/12",
+        "variant": "caption"
+      }
+    }
+  }
+}
