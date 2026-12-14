@@ -1,0 +1,424 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Token Movers — 2026-12-14",
+        "description": "Mixed-to-positive tape — 64% of top-50 non-stable names green, median +0.6%; PI and STRK lead outlier gains while MNT deepens its unwind."
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "separator-1",
+        "heading-winners",
+        "table-winners",
+        "separator-2",
+        "heading-losers",
+        "table-losers",
+        "separator-3",
+        "heading-trending",
+        "table-trending",
+        "separator-4",
+        "heading-notable",
+        "stack-notable"
+      ]
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "heading-winners": {
+      "type": "Heading",
+      "props": {
+        "text": "Top Winners (24h)",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "table-winners": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Token",
+          "Price",
+          "24h %",
+          "7d %",
+          "1h %",
+          "Volume / Rank",
+          "Tags"
+        ],
+        "rows": [
+          [
+            "PI (Pi Network)",
+            "$0.06255",
+            "+16.0%",
+            "+26.3%",
+            "−0.8%",
+            "$13.2M / #76",
+            "TRENDING+UP, BREAKOUT"
+          ],
+          [
+            "KAIA",
+            "$0.02738",
+            "+12.7%",
+            "+13.7%",
+            "−5.4%",
+            "$21.3M / #153",
+            ""
+          ],
+          [
+            "STRK (Starknet)",
+            "$0.04122",
+            "+12.2%",
+            "−29.1%",
+            "+0.6%",
+            "$76M / #111",
+            ""
+          ],
+          [
+            "PIEVERSE",
+            "$4.920",
+            "+8.8%",
+            "+40.1%",
+            "−1.6%",
+            "$6.2M / #54",
+            ""
+          ],
+          [
+            "KAS (Kaspa)",
+            "$0.02422",
+            "+7.2%",
+            "−6.2%",
+            "−0.9%",
+            "$10.0M / #80",
+            ""
+          ],
+          [
+            "ENS",
+            "$2.930",
+            "+6.3%",
+            "+0.6%",
+            "−0.6%",
+            "$20.5M / #197",
+            ""
+          ],
+          [
+            "SKY",
+            "$0.04403",
+            "+5.6%",
+            "−2.7%",
+            "−0.7%",
+            "$8.7M / #63",
+            ""
+          ],
+          [
+            "ETC (Ethereum Classic)",
+            "$4.960",
+            "+5.5%",
+            "+5.9%",
+            "−0.4%",
+            "$98.5M / #72",
+            ""
+          ],
+          [
+            "VVV (Venice Token)",
+            "$23.52",
+            "+5.5%",
+            "+0.1%",
+            "−0.4%",
+            "$31M / #60",
+            ""
+          ],
+          [
+            "LIT (Lighter)",
+            "$2.110",
+            "+3.1%",
+            "+2.9%",
+            "−0.3%",
+            "$28.2M / #92",
+            ""
+          ]
+        ]
+      },
+      "children": []
+    },
+    "separator-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "heading-losers": {
+      "type": "Heading",
+      "props": {
+        "text": "Top Losers (24h)",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "table-losers": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Token",
+          "Price",
+          "24h %",
+          "7d %",
+          "1h %",
+          "Volume / Rank",
+          "Tags"
+        ],
+        "rows": [
+          [
+            "PREDICT (Predict.fun)",
+            "$0.7567",
+            "−11.0%",
+            "n/a",
+            "−2.2%",
+            "$15.3M / #200",
+            ""
+          ],
+          [
+            "MNT (Mantle)",
+            "$0.2305",
+            "−10.1%",
+            "−17.5%",
+            "−1.0%",
+            "$36.7M / #73",
+            ""
+          ],
+          [
+            "UB (Unibase)",
+            "$0.07531",
+            "−4.9%",
+            "−13.6%",
+            "−1.1%",
+            "$7.6M / #147",
+            ""
+          ],
+          [
+            "FF (Falcon Finance)",
+            "$0.03920",
+            "−4.1%",
+            "−40.1%",
+            "+1.9%",
+            "$7.9M / #173",
+            ""
+          ],
+          [
+            "MON (Monad)",
+            "$0.006937",
+            "−3.7%",
+            "−7.0%",
+            "+0.8%",
+            "$27.4M / #152",
+            ""
+          ],
+          [
+            "BGB (Bitget)",
+            "$1.230",
+            "−3.7%",
+            "−7.2%",
+            "−0.5%",
+            "$7.6M / #69",
+            ""
+          ],
+          [
+            "OKB",
+            "$84.56",
+            "−3.5%",
+            "+14.0%",
+            "−2.2%",
+            "$18.1M / #42",
+            ""
+          ],
+          [
+            "APEPE (Ape & Pepe)",
+            "$0.00000145",
+            "−3.2%",
+            "+3.2%",
+            "−0.8%",
+            "$9.6M / #116",
+            ""
+          ],
+          [
+            "GRASS",
+            "$0.3132",
+            "−3.0%",
+            "+26.3%",
+            "−0.7%",
+            "$10.3M / #128",
+            ""
+          ],
+          [
+            "ZBCN (Zebec)",
+            "$0.001317",
+            "−2.7%",
+            "−4.7%",
+            "−0.1%",
+            "$7.1M / #189",
+            ""
+          ]
+        ]
+      },
+      "children": []
+    },
+    "separator-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "heading-trending": {
+      "type": "Heading",
+      "props": {
+        "text": "Trending",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "table-trending": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Token",
+          "Rank",
+          "Price",
+          "24h %",
+          "Tags"
+        ],
+        "rows": [
+          [
+            "Bitcoin (BTC)",
+            "#1",
+            "$47,762",
+            "−0.3%",
+            ""
+          ],
+          [
+            "Pons (PONS)",
+            "#231",
+            "$0.1394",
+            "−9.4%",
+            "TRENDING+DOWN"
+          ],
+          [
+            "Taiko (TAIKO)",
+            "#707",
+            "$0.07605",
+            "+78.4%",
+            "PUMP-RISK"
+          ],
+          [
+            "Pi Network (PI)",
+            "#76",
+            "$0.06225",
+            "+15.5%",
+            "TRENDING+UP"
+          ],
+          [
+            "Solana (SOL)",
+            "#7",
+            "$57.77",
+            "+0.3%",
+            ""
+          ],
+          [
+            "XRP",
+            "#6",
+            "$0.7898",
+            "+1.1%",
+            ""
+          ],
+          [
+            "Bitway (BTW)",
+            "#25",
+            "$4.330",
+            "−0.8%",
+            ""
+          ]
+        ]
+      },
+      "children": []
+    },
+    "separator-4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "heading-notable": {
+      "type": "Heading",
+      "props": {
+        "text": "Notable",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "stack-notable": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "notable-1",
+        "notable-2",
+        "notable-3",
+        "notable-4"
+      ]
+    },
+    "notable-1": {
+      "type": "Alert",
+      "props": {
+        "title": "PI: trending + sustained breakout",
+        "message": "+16% 24h with 7d +26%, volume-backed move [TRENDING+UP] [BREAKOUT]",
+        "type": "info"
+      },
+      "children": []
+    },
+    "notable-2": {
+      "type": "Alert",
+      "props": {
+        "title": "TAIKO: rank #707 trending with +78% 24h",
+        "message": "No market cap depth, high manipulation probability [PUMP-RISK]",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "notable-3": {
+      "type": "Alert",
+      "props": {
+        "title": "PONS: trending but −9.4% and declining",
+        "message": "Distribution signal [TRENDING+DOWN]",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "notable-4": {
+      "type": "Alert",
+      "props": {
+        "title": "MNT: accelerating unwind",
+        "message": "−10.1% today after −2.4% Dec 12; 7d now −17.5%",
+        "type": "warning"
+      },
+      "children": []
+    }
+  }
+}
