@@ -1,0 +1,528 @@
+{
+  "root": "card_main",
+  "state": {},
+  "elements": {
+    "card_main": {
+      "type": "Card",
+      "props": {
+        "title": "Security Digest — 2026-12-14"
+      },
+      "children": [
+        "stack_main"
+      ]
+    },
+    "stack_main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "text_verdict",
+        "sep_1",
+        "heading_patch_today",
+        "vuln_cve_142748",
+        "vuln_cve_105519",
+        "vuln_cve_140097",
+        "sep_2",
+        "heading_patch_week",
+        "vuln_ghsa_hmvv",
+        "vuln_ghsa_p8mc",
+        "vuln_cve_145693",
+        "vuln_cve_136858",
+        "vuln_cve_131530",
+        "sep_3",
+        "heading_monitor",
+        "vuln_ghsa_qw8j",
+        "vuln_cve_147577",
+        "vuln_cve_145717"
+      ]
+    },
+    "text_verdict": {
+      "type": "Text",
+      "props": {
+        "text": "Verdict: 3 actively exploited (KEV), 5 to schedule this week, 3 to monitor. Sources: CISA KEV, GH Advisory, EPSS",
+        "variant": "lead"
+      }
+    },
+    "sep_1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading_patch_today": {
+      "type": "Heading",
+      "props": {
+        "text": "PATCH TODAY",
+        "level": "h2"
+      }
+    },
+    "vuln_cve_142748": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link_142748",
+        "meta_142748",
+        "desc_142748",
+        "action_142748"
+      ]
+    },
+    "link_142748": {
+      "type": "Link",
+      "props": {
+        "label": "CVE-2026-142748",
+        "href": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
+    },
+    "meta_142748": {
+      "type": "Text",
+      "props": {
+        "text": ".NET Framework ASP.NET · KEV Dec 9 · EPSS 0.9999 · CVSS ~9.8",
+        "variant": "caption"
+      }
+    },
+    "desc_142748": {
+      "type": "Text",
+      "props": {
+        "text": "Unauth code injection via crafted HTTP path → RCE on ASP.NET apps using dynamic compilation."
+      }
+    },
+    "action_142748": {
+      "type": "Text",
+      "props": {
+        "text": "→ apply Microsoft security update; disable dynamic compilation as interim mitigation.",
+        "variant": "muted"
+      }
+    },
+    "vuln_cve_105519": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link_105519",
+        "meta_105519",
+        "desc_105519",
+        "action_105519"
+      ]
+    },
+    "link_105519": {
+      "type": "Link",
+      "props": {
+        "label": "CVE-2026-105519",
+        "href": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
+    },
+    "meta_105519": {
+      "type": "Text",
+      "props": {
+        "text": "Microsoft Windows IIS · KEV Dec 10 · EPSS 0.5547 · CVSS ~9.8",
+        "variant": "caption"
+      }
+    },
+    "desc_105519": {
+      "type": "Text",
+      "props": {
+        "text": "Path equivalence flaw → unauth RCE via IIS (requires ASP.NET Forms auth + access restriction config)."
+      }
+    },
+    "action_105519": {
+      "type": "Text",
+      "props": {
+        "text": "→ apply Windows/IIS patch; restrict internet-facing IIS endpoints.",
+        "variant": "muted"
+      }
+    },
+    "vuln_cve_140097": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link_140097",
+        "meta_140097",
+        "desc_140097",
+        "action_140097"
+      ]
+    },
+    "link_140097": {
+      "type": "Link",
+      "props": {
+        "label": "CVE-2026-140097",
+        "href": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
+    },
+    "meta_140097": {
+      "type": "Text",
+      "props": {
+        "text": "Vite (npm) · KEV Dec 11 · EPSS 0.04 · CVSS ~8.1",
+        "variant": "caption"
+      }
+    },
+    "desc_140097": {
+      "type": "Text",
+      "props": {
+        "text": "Improper output encoding → code injection via crafted Vite module identifiers → arbitrary exec."
+      }
+    },
+    "action_140097": {
+      "type": "Text",
+      "props": {
+        "text": "→ upgrade vite to latest patched version and redeploy.",
+        "variant": "muted"
+      }
+    },
+    "sep_2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading_patch_week": {
+      "type": "Heading",
+      "props": {
+        "text": "PATCH THIS WEEK",
+        "level": "h2"
+      }
+    },
+    "vuln_ghsa_hmvv": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link_ghsa_hmvv",
+        "meta_ghsa_hmvv",
+        "desc_ghsa_hmvv",
+        "action_ghsa_hmvv"
+      ]
+    },
+    "link_ghsa_hmvv": {
+      "type": "Link",
+      "props": {
+        "label": "GHSA-hmvv-g278-4x95",
+        "href": "https://github.com/advisories/GHSA-hmvv-g278-4x95"
+      }
+    },
+    "meta_ghsa_hmvv": {
+      "type": "Text",
+      "props": {
+        "text": "@convex-dev/auth (npm) · CVSS 9.3 · EPSS — · PoC withheld 30d",
+        "variant": "caption"
+      }
+    },
+    "desc_ghsa_hmvv": {
+      "type": "Text",
+      "props": {
+        "text": "OTP/verification-code brute force → full account takeover. Affects OTP sign-in and Password provider."
+      }
+    },
+    "action_ghsa_hmvv": {
+      "type": "Text",
+      "props": {
+        "text": "→ upgrade @convex-dev/auth to ≥0.0.98.",
+        "variant": "muted"
+      }
+    },
+    "vuln_ghsa_p8mc": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link_ghsa_p8mc",
+        "meta_ghsa_p8mc",
+        "desc_ghsa_p8mc",
+        "action_ghsa_p8mc"
+      ]
+    },
+    "link_ghsa_p8mc": {
+      "type": "Link",
+      "props": {
+        "label": "GHSA-p8mc-r577-q897",
+        "href": "https://github.com/advisories/GHSA-p8mc-r577-q897"
+      }
+    },
+    "meta_ghsa_p8mc": {
+      "type": "Text",
+      "props": {
+        "text": "convex (npm) · CVSS 8.7 · EPSS — · PoC in advisory",
+        "variant": "caption"
+      }
+    },
+    "desc_ghsa_p8mc": {
+      "type": "Text",
+      "props": {
+        "text": "Admin key leaked from local dev server to malicious page → dev machine code execution."
+      }
+    },
+    "action_ghsa_p8mc": {
+      "type": "Text",
+      "props": {
+        "text": "→ upgrade convex to ≥1.48.0 (also fixes GHSA-qw8j-4xj7-6f28 DNS rebinding).",
+        "variant": "muted"
+      }
+    },
+    "vuln_cve_145693": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link_145693",
+        "meta_145693",
+        "desc_145693",
+        "action_145693"
+      ]
+    },
+    "link_145693": {
+      "type": "Link",
+      "props": {
+        "label": "CVE-2026-145693",
+        "href": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
+    },
+    "meta_145693": {
+      "type": "Text",
+      "props": {
+        "text": "MS Exchange Server · KEV Dec 7 · EPSS 0.238 · CVSS ~7.6",
+        "variant": "caption"
+      }
+    },
+    "desc_145693": {
+      "type": "Text",
+      "props": {
+        "text": "Crafted email runs attacker script in OWA session → mail read/sent as victim."
+      }
+    },
+    "action_145693": {
+      "type": "Text",
+      "props": {
+        "text": "→ apply Exchange cumulative update; restrict OWA to VPN.",
+        "variant": "muted"
+      }
+    },
+    "vuln_cve_136858": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link_136858",
+        "meta_136858",
+        "desc_136858",
+        "action_136858"
+      ]
+    },
+    "link_136858": {
+      "type": "Link",
+      "props": {
+        "label": "CVE-2026-136858",
+        "href": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
+    },
+    "meta_136858": {
+      "type": "Text",
+      "props": {
+        "text": "JetBrains TeamCity · KEV Dec 10 · EPSS 0.108 · CVSS ~9.8",
+        "variant": "caption"
+      }
+    },
+    "desc_136858": {
+      "type": "Text",
+      "props": {
+        "text": "Unauth build agent impersonation → build secrets and artifact exposure."
+      }
+    },
+    "action_136858": {
+      "type": "Text",
+      "props": {
+        "text": "→ upgrade TeamCity; firewall build-agent port from internet.",
+        "variant": "muted"
+      }
+    },
+    "vuln_cve_131530": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link_131530",
+        "meta_131530",
+        "desc_131530",
+        "action_131530"
+      ]
+    },
+    "link_131530": {
+      "type": "Link",
+      "props": {
+        "label": "CVE-2026-131530",
+        "href": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
+    },
+    "meta_131530": {
+      "type": "Text",
+      "props": {
+        "text": "Cisco Secure Email Gateway · KEV Dec 9 · EPSS 0.100 · CVSS ~9.8",
+        "variant": "caption"
+      }
+    },
+    "desc_131530": {
+      "type": "Text",
+      "props": {
+        "text": "Crafted SMTP header triggers root-level code exec on mail gateway."
+      }
+    },
+    "action_131530": {
+      "type": "Text",
+      "props": {
+        "text": "→ apply Cisco patch; add interim SMTP header sanitization rules.",
+        "variant": "muted"
+      }
+    },
+    "sep_3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading_monitor": {
+      "type": "Heading",
+      "props": {
+        "text": "MONITOR",
+        "level": "h2"
+      }
+    },
+    "vuln_ghsa_qw8j": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link_ghsa_qw8j",
+        "meta_ghsa_qw8j",
+        "desc_ghsa_qw8j",
+        "action_ghsa_qw8j"
+      ]
+    },
+    "link_ghsa_qw8j": {
+      "type": "Link",
+      "props": {
+        "label": "GHSA-qw8j-4xj7-6f28",
+        "href": "https://github.com/advisories/GHSA-qw8j-4xj7-6f28"
+      }
+    },
+    "meta_ghsa_qw8j": {
+      "type": "Text",
+      "props": {
+        "text": "convex (npm) · CVSS 7.7 · fix: 1.48.0 · no EPSS",
+        "variant": "caption"
+      }
+    },
+    "desc_ghsa_qw8j": {
+      "type": "Text",
+      "props": {
+        "text": "DNS rebinding leaks dev deployment key; already bundled into convex ≥1.48.0."
+      }
+    },
+    "action_ghsa_qw8j": {
+      "type": "Text",
+      "props": {
+        "text": "→ no separate action if upgrading for GHSA-p8mc-r577-q897 above.",
+        "variant": "muted"
+      }
+    },
+    "vuln_cve_147577": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link_147577",
+        "meta_147577",
+        "desc_147577",
+        "action_147577"
+      ]
+    },
+    "link_147577": {
+      "type": "Link",
+      "props": {
+        "label": "CVE-2026-147577",
+        "href": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
+    },
+    "meta_147577": {
+      "type": "Text",
+      "props": {
+        "text": "Fortinet FortiAnalyzer/Manager · KEV Dec 10 · EPSS 0.040 · CVSS ~9.8",
+        "variant": "caption"
+      }
+    },
+    "desc_147577": {
+      "type": "Text",
+      "props": {
+        "text": "Unauth HTTP/HTTPS → arbitrary admin command execution."
+      }
+    },
+    "action_147577": {
+      "type": "Text",
+      "props": {
+        "text": "→ apply Fortinet update; isolate management interfaces from internet.",
+        "variant": "muted"
+      }
+    },
+    "vuln_cve_145717": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link_145717",
+        "meta_145717",
+        "desc_145717",
+        "action_145717"
+      ]
+    },
+    "link_145717": {
+      "type": "Link",
+      "props": {
+        "label": "CVE-2026-145717",
+        "href": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
+    },
+    "meta_145717": {
+      "type": "Text",
+      "props": {
+        "text": "F5 BIG-IP APM · KEV Dec 9 · EPSS 0.125 · CVSS ~9.0",
+        "variant": "caption"
+      }
+    },
+    "desc_145717": {
+      "type": "Text",
+      "props": {
+        "text": "Eval injection via VDI profile → unauth code exec on traffic processor."
+      }
+    },
+    "action_145717": {
+      "type": "Text",
+      "props": {
+        "text": "→ apply F5 patch; verify if VDI profile is provisioned.",
+        "variant": "muted"
+      }
+    }
+  }
+}

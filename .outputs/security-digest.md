@@ -1,19 +1,49 @@
-## Summary
+*Security Digest — 2026-12-14*
+Verdict: 3 actively exploited (KEV), 5 to schedule this week, 3 to monitor. _Sources: CISA KEV, GH Advisory, EPSS_
 
-**Security Digest — 2026-12-12** complete.
+*PATCH TODAY*
+• [CVE-2026-142748](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) — .NET Framework ASP.NET · KEV Dec 9 · EPSS 0.9999 · CVSS ~9.8
+  Unauth code injection via crafted HTTP path → RCE on ASP.NET apps using dynamic compilation.
+  → apply Microsoft security update; disable dynamic compilation as interim mitigation.
 
-**PATCH TODAY (3 — all KEV, sorted by EPSS):**
-1. **CVE-2026-145693** — Exchange Server OWA XSS zero-day · EPSS 0.238 · CVSS 9.3 · exploited in wild, no permanent patch → apply Microsoft emergency mitigation immediately
-2. **CVE-2026-105519** — Windows IIS RCE · EPSS 0.095 · unauthenticated code execution via path equivalence flaw → apply out-of-band update
-3. **CVE-2026-147577** — Fortinet FortiAnalyzer/FortiManager auth bypass · EPSS 0.040 · CVSS 9.6 → upgrade to ≥8.0.3 or ≥7.6.9
+• [CVE-2026-105519](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) — Microsoft Windows IIS · KEV Dec 10 · EPSS 0.5547 · CVSS ~9.8
+  Path equivalence flaw → unauth RCE via IIS (requires ASP.NET Forms auth + access restriction config).
+  → apply Windows/IIS patch; restrict internet-facing IIS endpoints.
 
-**PATCH THIS WEEK (5):**
-1. **CVE-2026-140097** — Vite (npm, KEV Dec 11) · CVSS 9.1 · dev server RCE via crafted module IDs → upgrade to 6.4.6 / 7.3.8 / 8.1.7 / 8.2.5 / 8.3.7
-2. **GHSA-738m-7888-jfv8** — ZITADEL (Go) account pre-hijack via forged IdP callback · CVSS 9.1 · EPSS 0.014
-3. **GHSA-m9x7-h9px-p447** — @circleci/mcp-server-circleci (npm) command injection RCE · CVSS 9.5 · EPSS 0.013 → ≥0.16.1
-4. **GHSA-45f2-5q3r-xgg6** — ZITADEL (Go) passkey enrollment account takeover · CVSS 9.3 · EPSS 0.012
-5. **GHSA-7h2h-f5h3-mjg5** — @enclave-vm/core (npm) sandbox escape · CVSS 10.0 → ≥2.19.0
+• [CVE-2026-140097](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) — Vite (npm) · KEV Dec 11 · EPSS 0.04 · CVSS ~8.1
+  Improper output encoding → code injection via crafted Vite module identifiers → arbitrary exec.
+  → upgrade vite to latest patched version and redeploy.
 
-**MONITOR:** 0 items (all critical/high in tracked ecosystems have available patches)
+*PATCH THIS WEEK*
+• [GHSA-hmvv-g278-4x95](https://github.com/advisories/GHSA-hmvv-g278-4x95) — @convex-dev/auth (npm) · CVSS 9.3 · EPSS — · PoC withheld 30d
+  OTP/verification-code brute force → full account takeover. Affects OTP sign-in and Password provider.
+  → upgrade @convex-dev/auth to ≥0.0.98.
 
-Notification queued in `.pending-notify/security-digest-2026-12-12.md` for post-run delivery. Log appended to `memory/logs/2026-12-12.md`.
+• [GHSA-p8mc-r577-q897](https://github.com/advisories/GHSA-p8mc-r577-q897) — convex (npm) · CVSS 8.7 · EPSS — · PoC in advisory
+  Admin key leaked from local dev server to malicious page → dev machine code execution.
+  → upgrade convex to ≥1.48.0 (also fixes GHSA-qw8j-4xj7-6f28 DNS rebinding).
+
+• [CVE-2026-145693](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) — MS Exchange Server · KEV Dec 7 · EPSS 0.238 · CVSS ~7.6
+  Crafted email runs attacker script in OWA session → mail read/sent as victim.
+  → apply Exchange cumulative update; restrict OWA to VPN.
+
+• [CVE-2026-136858](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) — JetBrains TeamCity · KEV Dec 10 · EPSS 0.108 · CVSS ~9.8
+  Unauth build agent impersonation → build secrets and artifact exposure.
+  → upgrade TeamCity; firewall build-agent port from internet.
+
+• [CVE-2026-131530](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) — Cisco Secure Email Gateway · KEV Dec 9 · EPSS 0.100 · CVSS ~9.8
+  Crafted SMTP header triggers root-level code exec on mail gateway.
+  → apply Cisco patch; add interim SMTP header sanitization rules.
+
+*MONITOR*
+• [GHSA-qw8j-4xj7-6f28](https://github.com/advisories/GHSA-qw8j-4xj7-6f28) — convex (npm) · CVSS 7.7 · fix: 1.48.0 · no EPSS
+  DNS rebinding leaks dev deployment key; already bundled into convex ≥1.48.0.
+  → no separate action if upgrading for GHSA-p8mc-r577-q897 above.
+
+• [CVE-2026-147577](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) — Fortinet FortiAnalyzer/Manager · KEV Dec 10 · EPSS 0.040 · CVSS ~9.8
+  Unauth HTTP/HTTPS → arbitrary admin command execution.
+  → apply Fortinet update; isolate management interfaces from internet.
+
+• [CVE-2026-145717](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) — F5 BIG-IP APM · KEV Dec 9 · EPSS 0.125 · CVSS ~9.0
+  Eval injection via VDI profile → unauth code exec on traffic processor.
+  → apply F5 patch; verify if VDI profile is provisioned.
