@@ -1,0 +1,116 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "Narrative Tracker",
+        "description": "2026-12-14"
+      },
+      "children": [
+        "heading",
+        "separator1",
+        "transitions-stack"
+      ]
+    },
+    "heading": {
+      "type": "Heading",
+      "props": {
+        "text": "TRANSITIONS",
+        "level": "h3"
+      }
+    },
+    "separator1": {
+      "type": "Separator",
+      "props": {}
+    },
+    "transitions-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "transition1",
+        "transition2",
+        "transition3"
+      ]
+    },
+    "transition1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge1",
+        "text1"
+      ]
+    },
+    "badge1": {
+      "type": "Badge",
+      "props": {
+        "text": "NEW",
+        "variant": "default"
+      }
+    },
+    "text1": {
+      "type": "Text",
+      "props": {
+        "text": "Bitcoin/Crypto Security — Ledger widened Taproot flaw warning to 7+ apps after confirmed BTC thefts; novel attack vector live",
+        "variant": "body"
+      }
+    },
+    "transition2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge2",
+        "text2"
+      ]
+    },
+    "badge2": {
+      "type": "Badge",
+      "props": {
+        "text": "RE-EMERGING",
+        "variant": "secondary"
+      }
+    },
+    "text2": {
+      "type": "Text",
+      "props": {
+        "text": "Quantum Scare — was DEAD Dec 12; BTC dipped to $50K on quantum+AI fears (StoneX Dec 14) before recovering; no new exploit — pure sentiment",
+        "variant": "body"
+      }
+    },
+    "transition3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge3",
+        "text3"
+      ]
+    },
+    "badge3": {
+      "type": "Badge",
+      "props": {
+        "text": "PROMOTED",
+        "variant": "outline"
+      }
+    },
+    "text3": {
+      "type": "Text",
+      "props": {
+        "text": "Agentic Trading Emerging → Rising — Musk 1000x",
+        "variant": "body"
+      }
+    }
+  }
+}
