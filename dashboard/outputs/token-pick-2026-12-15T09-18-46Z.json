@@ -1,0 +1,316 @@
+{
+  "root": "card_main",
+  "state": {},
+  "elements": {
+    "card_main": {
+      "type": "Card",
+      "props": {
+        "title": "Daily Pick — 2026-12-15"
+      },
+      "children": [
+        "stack_main"
+      ]
+    },
+    "stack_main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "section_trac",
+        "separator_1",
+        "section_market",
+        "separator_2",
+        "section_footer"
+      ]
+    },
+    "section_trac": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "trac_header_stack",
+        "trac_price",
+        "trac_metrics",
+        "trac_score",
+        "trac_catalyst_heading",
+        "trac_catalyst",
+        "trac_risk",
+        "trac_recent"
+      ]
+    },
+    "trac_header_stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "trac_heading",
+        "trac_badge",
+        "trac_signal"
+      ]
+    },
+    "trac_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "TRAC",
+        "level": "h2"
+      }
+    },
+    "trac_badge": {
+      "type": "Badge",
+      "props": {
+        "text": "HIGH",
+        "variant": "destructive"
+      }
+    },
+    "trac_signal": {
+      "type": "Text",
+      "props": {
+        "text": "signal 8/10",
+        "variant": "lead"
+      }
+    },
+    "trac_price": {
+      "type": "Stat",
+      "props": {
+        "value": "$0.2356",
+        "delta": "+14.6% 24h / +14.1% 7d",
+        "trend": "up"
+      }
+    },
+    "trac_metrics": {
+      "type": "Text",
+      "props": {
+        "text": "mcap $0.11B | vol $11.1M (vol/mcap 0.106)"
+      }
+    },
+    "trac_score": {
+      "type": "Text",
+      "props": {
+        "text": "Score breakdown: [24h>0+1, 7d>0+1, both>5%+2, vol/mc(0.10-0.20)+2, RS vs BTC/ETH+2] = 8/10",
+        "variant": "caption"
+      }
+    },
+    "trac_catalyst_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Catalyst",
+        "level": "h3"
+      }
+    },
+    "trac_catalyst": {
+      "type": "Text",
+      "props": {
+        "text": "Agentic Trading narrative RISING (Dec 2026 narrative-tracker) — OriginTrail DKG provides verifiable data rails for autonomous AI agents; Palantir-of-blockchain framing resurfacing as agent transaction volume scales"
+      }
+    },
+    "trac_risk": {
+      "type": "Alert",
+      "props": {
+        "title": "Risk",
+        "message": "No specific Dec 15 confirmed catalyst — narrative-driven; primarily CEX-traded (thin on-chain DEX liquidity); competition from newer decentralized AI data platforms (Ocean Protocol, etc.)",
+        "type": "warning"
+      }
+    },
+    "trac_recent": {
+      "type": "Text",
+      "props": {
+        "text": "Vs recent picks: First TRAC pick in 7-day window",
+        "variant": "caption"
+      }
+    },
+    "separator_1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section_market": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "market_header_stack",
+        "market_odds_grid",
+        "market_volume",
+        "market_resolution",
+        "market_fair_heading",
+        "market_fair_analysis",
+        "market_thesis",
+        "market_risk"
+      ]
+    },
+    "market_header_stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "market_heading",
+        "market_badge",
+        "market_edge"
+      ]
+    },
+    "market_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "P vs NP not solved by end of 2027?",
+        "level": "h2"
+      }
+    },
+    "market_badge": {
+      "type": "Badge",
+      "props": {
+        "text": "HIGH",
+        "variant": "destructive"
+      }
+    },
+    "market_edge": {
+      "type": "Text",
+      "props": {
+        "text": "edge ~32pp",
+        "variant": "lead"
+      }
+    },
+    "market_odds_grid": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "market_odds_yes",
+        "market_odds_no"
+      ]
+    },
+    "market_odds_yes": {
+      "type": "Stat",
+      "props": {
+        "label": "YES",
+        "value": "57.5¢"
+      }
+    },
+    "market_odds_no": {
+      "type": "Stat",
+      "props": {
+        "label": "NO",
+        "value": "42.5¢"
+      }
+    },
+    "market_volume": {
+      "type": "Stat",
+      "props": {
+        "label": "24h volume",
+        "value": "$63k"
+      }
+    },
+    "market_resolution": {
+      "type": "Text",
+      "props": {
+        "text": "Resolves: Jan 1 2028"
+      }
+    },
+    "market_fair_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Fair Value & Thesis",
+        "level": "h3"
+      }
+    },
+    "market_fair_analysis": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "market_fair_value",
+        "market_fair_detail"
+      ]
+    },
+    "market_fair_value": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "xs"
+      },
+      "children": [
+        "market_fair_label",
+        "market_fair_bar"
+      ]
+    },
+    "market_fair_label": {
+      "type": "Text",
+      "props": {
+        "text": "Fair YES: ~90%"
+      }
+    },
+    "market_fair_bar": {
+      "type": "Progress",
+      "props": {
+        "value": 90,
+        "max": 100
+      }
+    },
+    "market_fair_detail": {
+      "type": "Text",
+      "props": {
+        "text": "Clay Math Institute still unsolved Nov 2026; Anthropic/OpenAI VP!=VNP algebraic result != P vs NP; 55-year unsolved base rate",
+        "variant": "caption"
+      }
+    },
+    "market_thesis": {
+      "type": "Text",
+      "props": {
+        "text": "Thesis: Market at 57.5% wildly underprices non-solution probability — the VP!=VNP result (algebraic complexity) is a different framework than P vs NP (computational complexity); buy YES"
+      }
+    },
+    "market_risk": {
+      "type": "Alert",
+      "props": {
+        "title": "Risk",
+        "message": "AI-assisted P vs NP resolution (proof in either direction) before Dec 31 2027 — theoretically possible, historically implausible given distinct proof requirements",
+        "type": "warning"
+      }
+    },
+    "separator_2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section_footer": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "footer_sources",
+        "footer_disclaimer"
+      ]
+    },
+    "footer_sources": {
+      "type": "Text",
+      "props": {
+        "text": "sources: cg=ok, dex=fail, poly=ok",
+        "variant": "caption"
+      }
+    },
+    "footer_disclaimer": {
+      "type": "Text",
+      "props": {
+        "text": "not financial advice — pattern-matching only",
+        "variant": "muted"
+      }
+    }
+  }
+}
