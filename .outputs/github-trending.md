@@ -1,25 +1,25 @@
-*GitHub Trending — 2026-12-14*
+*GitHub Trending — 2026-12-15*
 
-*Top pick* — [koala73/worldmonitor](https://github.com/koala73/worldmonitor)
-World intel as a queryable MCP server — the first realtime feed an agent can call directly for geopolitical and market context.
+*Top pick* — [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
+Code-first AI video: write HTML, ship MP4 — an active push this morning explains the surge to #1 trending. Highest velocity of any non-noise repo today.
 
 *AI/ML*
-• [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — ★ 576 today (272k total) · Python · [ACCELERATING]
-272k-star NousResearch agent framework with fresh commit today — actively shipping while most agent repos stagnate.
+• [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — ★ 1,514 today (104.9k total) · TypeScript · [ACCELERATING]
+Define video layout in HTML, render it as MP4 — brings programmatic video into the same workflow as building a webpage.
+
+• [openai/skills](https://github.com/openai/skills) — ★ 95 today (30k total) · Python · [ACCELERATING]
+OpenAI's official skill pack for Codex agents — standardizes tool/skill patterns for agentic coding; watch as the API-side complement to MCP.
 
 *Devtools*
-• [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) — ★ 202 today (40k total) · Rust · [ACCELERATING]
-Rust CLI that cross-checks your hardware specs against the full model catalog — no more guessing which quantization fits.
+• [mksglu/context-mode](https://github.com/mksglu/context-mode) — ★ 1,527 today (40.5k total) · JavaScript · [ACCELERATING]
+Strips redundant tool output from coding agents mid-session — no prompt edits, works across any MCP-compatible harness.
 
-• [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) — ★ 83 today (53k total) · TypeScript · [ACCELERATING]
-AI pentester that reads source code and confirms exploits live — goes beyond static analysis by executing attack chains.
+• [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) — ★ 174 today (158k total) · C · [RETURNING]
+New push yesterday; zero-dependency Android mirror/control over USB or Wi-Fi — still the fastest no-cloud option for remote device access.
 
-*Infra*
-• [koala73/worldmonitor](https://github.com/koala73/worldmonitor) — ★ 604 today (94k total) · TypeScript · [RETURNING]
-MCP server wrapping live geopolitics, markets, and risk signals — plug into any agent as a structured intelligence tool.
-
-• [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) — ★ 134 today (4k total) · Go · [RETURNING]
-Single Go binary self-hosted support desk with agent-queue routing — Intercom-class features, zero license fees.
+*Other*
+• [horizon-rust/horizon](https://github.com/horizon-rust/horizon) — ★ 85 today (13.2k total) · Rust · [ACCELERATING]
+Full Minecraft 26.3 server rewrite in Rust — no JVM, single binary, active push today tracking upstream.
 
 ---
-sources: trending=ok · gh_api=ok · kept 5/12
+sources: trending=ok · gh_api=ok · kept 5/13

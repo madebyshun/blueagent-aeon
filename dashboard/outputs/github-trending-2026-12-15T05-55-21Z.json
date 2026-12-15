@@ -1,0 +1,536 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "GitHub Trending — 2026-12-15"
+      },
+      "children": [
+        "top-pick-section",
+        "sep1",
+        "ai-ml-section",
+        "sep2",
+        "devtools-section",
+        "sep3",
+        "other-section",
+        "sep4",
+        "sources"
+      ]
+    },
+    "top-pick-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "top-pick-label",
+        "top-pick-desc",
+        "hyperframes-entry-1"
+      ]
+    },
+    "top-pick-label": {
+      "type": "Heading",
+      "props": {
+        "text": "Top pick",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "top-pick-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Code-first AI video: write HTML, ship MP4 — an active push this morning explains the surge to #1 trending. Highest velocity of any non-noise repo today.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "hyperframes-entry-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "hf1-link",
+        "hf1-desc",
+        "hf1-meta"
+      ]
+    },
+    "hf1-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "heygen-com/hyperframes",
+        "href": "https://github.com/heygen-com/hyperframes"
+      },
+      "children": []
+    },
+    "hf1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Define video layout in HTML, render it as MP4 — brings programmatic video into the same workflow as building a webpage.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "hf1-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "hf1-stars",
+        "hf1-lang",
+        "hf1-status"
+      ]
+    },
+    "hf1-stars": {
+      "type": "Stat",
+      "props": {
+        "value": "1,514",
+        "label": "today",
+        "delta": "104.9k total"
+      },
+      "children": []
+    },
+    "hf1-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "TypeScript",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "hf1-status": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "ai-ml-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "aiml-heading",
+        "hyperframes-entry-2",
+        "openai-skills-entry"
+      ]
+    },
+    "aiml-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "AI/ML",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "hyperframes-entry-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "hf2-link",
+        "hf2-desc",
+        "hf2-meta"
+      ]
+    },
+    "hf2-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "heygen-com/hyperframes",
+        "href": "https://github.com/heygen-com/hyperframes"
+      },
+      "children": []
+    },
+    "hf2-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Define video layout in HTML, render it as MP4 — brings programmatic video into the same workflow as building a webpage.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "hf2-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "hf2-stars",
+        "hf2-lang",
+        "hf2-status"
+      ]
+    },
+    "hf2-stars": {
+      "type": "Stat",
+      "props": {
+        "value": "1,514",
+        "label": "today",
+        "delta": "104.9k total"
+      },
+      "children": []
+    },
+    "hf2-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "TypeScript",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "hf2-status": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "openai-skills-entry": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "oas-link",
+        "oas-desc",
+        "oas-meta"
+      ]
+    },
+    "oas-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "openai/skills",
+        "href": "https://github.com/openai/skills"
+      },
+      "children": []
+    },
+    "oas-desc": {
+      "type": "Text",
+      "props": {
+        "text": "OpenAI's official skill pack for Codex agents — standardizes tool/skill patterns for agentic coding; watch as the API-side complement to MCP.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "oas-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "oas-stars",
+        "oas-lang",
+        "oas-status"
+      ]
+    },
+    "oas-stars": {
+      "type": "Stat",
+      "props": {
+        "value": "95",
+        "label": "today",
+        "delta": "30k total"
+      },
+      "children": []
+    },
+    "oas-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "Python",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "oas-status": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "devtools-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "devtools-heading",
+        "context-mode-entry",
+        "scrcpy-entry"
+      ]
+    },
+    "devtools-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Devtools",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "context-mode-entry": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cm-link",
+        "cm-desc",
+        "cm-meta"
+      ]
+    },
+    "cm-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "mksglu/context-mode",
+        "href": "https://github.com/mksglu/context-mode"
+      },
+      "children": []
+    },
+    "cm-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Strips redundant tool output from coding agents mid-session — no prompt edits, works across any MCP-compatible harness.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "cm-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "cm-stars",
+        "cm-lang",
+        "cm-status"
+      ]
+    },
+    "cm-stars": {
+      "type": "Stat",
+      "props": {
+        "value": "1,527",
+        "label": "today",
+        "delta": "40.5k total"
+      },
+      "children": []
+    },
+    "cm-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "JavaScript",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "cm-status": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "scrcpy-entry": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "scrcpy-link",
+        "scrcpy-desc",
+        "scrcpy-meta"
+      ]
+    },
+    "scrcpy-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Genymobile/scrcpy",
+        "href": "https://github.com/Genymobile/scrcpy"
+      },
+      "children": []
+    },
+    "scrcpy-desc": {
+      "type": "Text",
+      "props": {
+        "text": "New push yesterday; zero-dependency Android mirror/control over USB or Wi-Fi — still the fastest no-cloud option for remote device access.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "scrcpy-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "scrcpy-stars",
+        "scrcpy-lang",
+        "scrcpy-status"
+      ]
+    },
+    "scrcpy-stars": {
+      "type": "Stat",
+      "props": {
+        "value": "174",
+        "label": "today",
+        "delta": "158k total"
+      },
+      "children": []
+    },
+    "scrcpy-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "C",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "scrcpy-status": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "other-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "other-heading",
+        "horizon-entry"
+      ]
+    },
+    "other-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Other",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "horizon-entry": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "hz-link",
+        "hz-desc",
+        "hz-meta"
+      ]
+    },
+    "hz-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "horizon-rust/horizon",
+        "href": "https://github.com/horizon-rust/horizon"
+      },
+      "children": []
+    },
+    "hz-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Full Minecraft 26.3 server rewrite in Rust — no JVM, single binary, active push today tracking upstream.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "hz-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "hz-stars",
+        "hz-lang",
+        "hz-status"
+      ]
+    },
+    "hz-stars": {
+      "type": "Stat",
+      "props": {
+        "value": "85",
+        "label": "today",
+        "delta": "13.2k total"
+      },
+      "children": []
+    },
+    "hz-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "Rust",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "hz-status": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "sources": {
+      "type": "Text",
+      "props": {
+        "text": "sources: trending=ok · gh_api=ok · kept 5/13",
+        "variant": "caption"
+      },
+      "children": []
+    }
+  }
+}
