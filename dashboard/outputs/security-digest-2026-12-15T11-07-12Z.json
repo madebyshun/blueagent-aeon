@@ -1,0 +1,769 @@
+{
+  "root": "main_card",
+  "state": {},
+  "elements": {
+    "main_card": {
+      "type": "Card",
+      "props": {
+        "title": "Security Digest — 2026-12-15",
+        "description": "3 actively exploited (KEV), 4 to schedule, 3 to monitor"
+      },
+      "children": [
+        "verdict_text",
+        "separator_1",
+        "patch_today_section",
+        "separator_2",
+        "patch_this_week_section",
+        "separator_3",
+        "monitor_section"
+      ]
+    },
+    "verdict_text": {
+      "type": "Text",
+      "props": {
+        "text": "Sources: KEV, GH Advisory, EPSS",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "separator_1": {
+      "type": "Separator",
+      "props": {},
+      "children": []
+    },
+    "patch_today_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "patch_today_heading",
+        "cve_144435",
+        "cve_0342",
+        "cve_52910"
+      ]
+    },
+    "patch_today_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "PATCH TODAY",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "cve_144435": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve_144435_link",
+        "cve_144435_badges",
+        "cve_144435_desc",
+        "cve_144435_action"
+      ]
+    },
+    "cve_144435_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-144435",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+        "source": "F5 AI Guardrails + Red Team"
+      },
+      "children": []
+    },
+    "cve_144435_badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve_144435_kev",
+        "cve_144435_epss"
+      ]
+    },
+    "cve_144435_kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV 2026-12-09",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "cve_144435_epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.025",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "cve_144435_desc": {
+      "type": "Text",
+      "props": {
+        "text": "SSRF via non-default admin setting; exploited per CISA.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "cve_144435_action": {
+      "type": "Alert",
+      "props": {
+        "title": "Action Required",
+        "message": "Apply F5 vendor patch; disable HTTP-forwarding non-default option.",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "cve_0342": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve_0342_link",
+        "cve_0342_badges",
+        "cve_0342_desc",
+        "cve_0342_action"
+      ]
+    },
+    "cve_0342_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-0342",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+        "source": "Palo Alto PAN-OS"
+      },
+      "children": []
+    },
+    "cve_0342_badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve_0342_kev",
+        "cve_0342_epss"
+      ]
+    },
+    "cve_0342_kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV 2026-12-10",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "cve_0342_epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.016",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "cve_0342_desc": {
+      "type": "Text",
+      "props": {
+        "text": "SAML sig-verification bypass: unauth'd DoS or pivot to internal services.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "cve_0342_action": {
+      "type": "Alert",
+      "props": {
+        "title": "Action Required",
+        "message": "Apply PAN-OS vendor patch today.",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "cve_52910": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve_52910_link",
+        "cve_52910_badges",
+        "cve_52910_desc",
+        "cve_52910_action"
+      ]
+    },
+    "cve_52910_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-52910",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
+        "source": "Linux Kernel BPF (reuseport)"
+      },
+      "children": []
+    },
+    "cve_52910_badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve_52910_kev",
+        "cve_52910_epss"
+      ]
+    },
+    "cve_52910_kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV 2026-12-09",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "cve_52910_epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.007",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "cve_52910_desc": {
+      "type": "Text",
+      "props": {
+        "text": "LPE via race condition / use-after-free in BPF reuseport detach.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "cve_52910_action": {
+      "type": "Alert",
+      "props": {
+        "title": "Action Required",
+        "message": "Patch kernel to latest stable; prioritise internet-exposed hosts.",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "separator_2": {
+      "type": "Separator",
+      "props": {},
+      "children": []
+    },
+    "patch_this_week_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "patch_this_week_heading",
+        "ghsa_v5f6",
+        "ghsa_8294",
+        "ghsa_x7w9",
+        "ghsa_2mw9"
+      ]
+    },
+    "patch_this_week_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "PATCH THIS WEEK",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "ghsa_v5f6": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa_v5f6_link",
+        "ghsa_v5f6_badges",
+        "ghsa_v5f6_desc",
+        "ghsa_v5f6_action"
+      ]
+    },
+    "ghsa_v5f6_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "GHSA-v5f6-vr9p-5pr6",
+        "href": "https://github.com/advisories/GHSA-v5f6-vr9p-5pr6",
+        "source": "@convex-dev/auth (npm)"
+      },
+      "children": []
+    },
+    "ghsa_v5f6_badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa_v5f6_cvss",
+        "ghsa_v5f6_poc"
+      ]
+    },
+    "ghsa_v5f6_cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 9.3",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "ghsa_v5f6_poc": {
+      "type": "Badge",
+      "props": {
+        "text": "No public PoC",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "ghsa_v5f6_desc": {
+      "type": "Text",
+      "props": {
+        "text": "Account takeover via phone sign-in.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "ghsa_v5f6_action": {
+      "type": "Alert",
+      "props": {
+        "title": "Action Required",
+        "message": "Upgrade @convex-dev/auth to ≥0.0.99.",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "ghsa_8294": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa_8294_link",
+        "ghsa_8294_badges",
+        "ghsa_8294_desc",
+        "ghsa_8294_action"
+      ]
+    },
+    "ghsa_8294_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "GHSA-8294-qrgq-r2pw",
+        "href": "https://github.com/advisories/GHSA-8294-qrgq-r2pw",
+        "source": "@convex-dev/auth (npm)"
+      },
+      "children": []
+    },
+    "ghsa_8294_badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa_8294_cvss",
+        "ghsa_8294_poc"
+      ]
+    },
+    "ghsa_8294_cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 9.3",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "ghsa_8294_poc": {
+      "type": "Badge",
+      "props": {
+        "text": "No public PoC",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "ghsa_8294_desc": {
+      "type": "Text",
+      "props": {
+        "text": "Rate-limit bypass enables password brute force.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "ghsa_8294_action": {
+      "type": "Alert",
+      "props": {
+        "title": "Action Required",
+        "message": "Upgrade @convex-dev/auth to ≥0.0.99 (same fix as above).",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "ghsa_x7w9": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa_x7w9_link",
+        "ghsa_x7w9_badges",
+        "ghsa_x7w9_desc",
+        "ghsa_x7w9_action"
+      ]
+    },
+    "ghsa_x7w9_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "GHSA-x7w9-v9f4-288p",
+        "href": "https://github.com/advisories/GHSA-x7w9-v9f4-288p",
+        "source": "convex (npm)"
+      },
+      "children": []
+    },
+    "ghsa_x7w9_badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa_x7w9_cvss",
+        "ghsa_x7w9_poc"
+      ]
+    },
+    "ghsa_x7w9_cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 8.7",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "ghsa_x7w9_poc": {
+      "type": "Badge",
+      "props": {
+        "text": "No public PoC",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "ghsa_x7w9_desc": {
+      "type": "Text",
+      "props": {
+        "text": "Hardcoded local deployment secret; malicious site can trigger code execution.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "ghsa_x7w9_action": {
+      "type": "Alert",
+      "props": {
+        "title": "Action Required",
+        "message": "Upgrade convex to ≥1.41.0.",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "ghsa_2mw9": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa_2mw9_link",
+        "ghsa_2mw9_badges",
+        "ghsa_2mw9_desc",
+        "ghsa_2mw9_action"
+      ]
+    },
+    "ghsa_2mw9_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "GHSA-2mw9-3rwf-qwcg",
+        "href": "https://github.com/advisories/GHSA-2mw9-3rwf-qwcg",
+        "source": "tedious (npm)"
+      },
+      "children": []
+    },
+    "ghsa_2mw9_badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa_2mw9_cvss",
+        "ghsa_2mw9_cve"
+      ]
+    },
+    "ghsa_2mw9_cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 8.2",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "ghsa_2mw9_cve": {
+      "type": "Badge",
+      "props": {
+        "text": "CVE-2026-150442",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "ghsa_2mw9_desc": {
+      "type": "Text",
+      "props": {
+        "text": "Infinite loop via crafted ENVCHANGE packet; can stall SQL Server connections.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "ghsa_2mw9_action": {
+      "type": "Alert",
+      "props": {
+        "title": "Action Required",
+        "message": "Upgrade tedious to ≥20.4.1.",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "separator_3": {
+      "type": "Separator",
+      "props": {},
+      "children": []
+    },
+    "monitor_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "monitor_heading",
+        "cve_23871",
+        "ghsa_579h",
+        "ghsa_27g4"
+      ]
+    },
+    "monitor_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "MONITOR",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "cve_23871": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve_23871_link",
+        "cve_23871_badges",
+        "cve_23871_desc",
+        "cve_23871_action"
+      ]
+    },
+    "cve_23871_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-23871",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+        "source": "Meta WhatsApp"
+      },
+      "children": []
+    },
+    "cve_23871_badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve_23871_kev",
+        "cve_23871_epss"
+      ]
+    },
+    "cve_23871_kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV 2026-12-09",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "cve_23871_epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.016",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "cve_23871_desc": {
+      "type": "Text",
+      "props": {
+        "text": "IP disclosure via crafted Click-to-WhatsApp ad reply.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "cve_23871_action": {
+      "type": "Alert",
+      "props": {
+        "title": "Action",
+        "message": "Update WhatsApp; restrict ad-reply flows in privacy-sensitive contexts.",
+        "type": "info"
+      },
+      "children": []
+    },
+    "ghsa_579h": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa_579h_link",
+        "ghsa_579h_badges",
+        "ghsa_579h_desc",
+        "ghsa_579h_action"
+      ]
+    },
+    "ghsa_579h_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "GHSA-579h-4cfp-fh53",
+        "href": "https://github.com/advisories/GHSA-579h-4cfp-fh53",
+        "source": "@convex-dev/auth (npm)"
+      },
+      "children": []
+    },
+    "ghsa_579h_badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa_579h_cvss",
+        "ghsa_579h_nocve"
+      ]
+    },
+    "ghsa_579h_cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 7.5",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "ghsa_579h_nocve": {
+      "type": "Badge",
+      "props": {
+        "text": "No CVE",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "ghsa_579h_desc": {
+      "type": "Text",
+      "props": {
+        "text": "Caller-controlled IDs allow cross-table document modification.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "ghsa_579h_action": {
+      "type": "Alert",
+      "props": {
+        "title": "Action",
+        "message": "Covered by upgrading @convex-dev/auth to ≥0.0.99.",
+        "type": "info"
+      },
+      "children": []
+    },
+    "ghsa_27g4": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa_27g4_link",
+        "ghsa_27g4_badges",
+        "ghsa_27g4_desc",
+        "ghsa_27g4_action"
+      ]
+    },
+    "ghsa_27g4_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "GHSA-27g4-8gfp-mm2j",
+        "href": "https://github.com/advisories/GHSA-27g4-8gfp-mm2j",
+        "source": "parse-nested-form-data (npm)"
+      },
+      "children": []
+    },
+    "ghsa_27g4_badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa_27g4_cvss",
+        "ghsa_27g4_cve"
+      ]
+    },
+    "ghsa_27g4_cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 7.5",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "ghsa_27g4_cve": {
+      "type": "Badge",
+      "props": {
+        "text": "CVE-2026-150447",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "ghsa_27g4_desc": {
+      "type": "Text",
+      "props": {
+        "text": "Large array indices cause DoS in form parsing.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "ghsa_27g4_action": {
+      "type": "Alert",
+      "props": {
+        "title": "Action",
+        "message": "Upgrade parse-nested-form-data to ≥1.1.0.",
+        "type": "info"
+      },
+      "children": []
+    }
+  }
+}
