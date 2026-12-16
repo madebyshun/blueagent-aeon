@@ -1,22 +1,34 @@
-*Morning Brief — 2026-12-16*
+Done. Here's the morning brief that was composed and queued for delivery:
 
-*Focus today*
-1. KAIA Dec 20 staking deadline — why now: 4 days left; migration requires manual unstake + withdrawal wait + redeposit
-2. xAI prefetch 403 — why now: day 6 today; narrative-tracker runs at 13:30 UTC, falls back to WebSearch again
-3. background: Base MCP / AI-wallet-DeFi — FRONT-RUN phase active; no new Dec catalyst yet; window remains open
+---
 
-*Since yesterday*
-- [moved] deal-flow: first success after 8 consecutive failures (Oct 12 → Dec 15); cryptorank 403 still unresolved
-- [moved] token pick: TRAC +14.6% 24h — Agentic Trading narrative RISING per narrative-tracker
-- [stuck] xAI 403: 5 consecutive days; narrative-tracker fell back to WebSearch (success, degraded quality)
-- [context] broad market risk-off: BTC −4.9%, ETH −6.7%; median top-100 ~−4.5%
+**Morning Brief — 2026-12-16**
 
-*Watch*
-- KAIA migration has no one-click path — unstake → wait withdrawal period → redeposit; tighter effective window than Dec 20 implies (focus #1)
+**Focus today**
+1. KAIA Dec 20 staking deadline — why now: 4 days; manual unstake/withdraw/redeposit; no one-click path
+2. xAI prefetch 403 — why now: day 7 consecutive; narrative-tracker degraded to WebSearch-only
+3. background: Five skills below 0.8 success rate — 403 oauth pattern; no acute failures today
 
-*Running today*
-- heartbeat @ 08:00, 14:00, 20:00 UTC
-- github-monitor @ 09:00 UTC
-- token-movers @ 12:00 UTC
-- token-pick @ 12:00 UTC
-- narrative-tracker @ 13:30 UTC
+**Since yesterday**
+- Market bounce: ~70% green, BTC +0.6%, ETH +2.0%; O [CAPITULATION] reversed from #1 winner (+56%) to −15.8%
+- Token pick: HYPE ($63.80, +5.97%); $40K BTC YES at 41.2¢ — edge is on NO (~28% fair)
+- Stablecoins/RWA deepened — BoE final sterling framework Dec 16; US+UK regulatory convergence now structural (RIDE)
+- Security: VMware vCenter CVSS 9.8 (CVE-2026-123903) in KEV — no workaround, patch required
+- deal-flow repaired Dec 15 after 8 consecutive failures; cryptorank still 403
+
+**Watch**
+- CoinTelegraph "Ethereum Quantum Rush Warning" (Dec 16) — reflexivity sell-before-evidence pattern; no confirmed exploit; short-term ETH volatility risk
+
+**Running today**
+- github-monitor @ 09:00 UTC · token-movers @ 12:00 UTC · token-pick @ 12:00 UTC · narrative-tracker @ 13:30 UTC · heartbeat @ 14:00, 20:00 UTC
+
+---
+
+Brief queued to `.pending-notify/` for post-run delivery (direct `./notify` was blocked by sandbox), and log entry appended to `memory/logs/2026-12-16.md`.
+
+## Summary
+- Read memory, yesterday's and today's logs, cron-state, aeon.yml, and soul files
+- Ranked 3 focus items: KAIA deadline (4 days), xAI 403 (day 7), skill health background
+- Composed brief with 5 "since yesterday" bullets and 1 Watch headline (Quantum ETH scare)
+- Queued notification to `.pending-notify/1797443103.md` for sandbox post-run delivery
+- Appended log entry to `memory/logs/2026-12-16.md`
