@@ -1,25 +1,22 @@
-*GitHub Trending — 2026-12-15*
+*GitHub Trending — 2026-12-16*
 
-*Top pick* — [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
-Code-first AI video: write HTML, ship MP4 — an active push this morning explains the surge to #1 trending. Highest velocity of any non-noise repo today.
+*Top pick* — [obra/superpowers](https://github.com/obra/superpowers)
+Two skills-paradigm repos in one day's trending signals the agentic skills convention has hit critical mass.
 
 *AI/ML*
-• [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — ★ 1,514 today (104.9k total) · TypeScript · [ACCELERATING]
-Define video layout in HTML, render it as MP4 — brings programmatic video into the same workflow as building a webpage.
-
-• [openai/skills](https://github.com/openai/skills) — ★ 95 today (30k total) · Python · [ACCELERATING]
-OpenAI's official skill pack for Codex agents — standardizes tool/skill patterns for agentic coding; watch as the API-side complement to MCP.
+• [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — ★ 1.7k today (16k total) · Python · [RETURNING]
+Full-loop red-team agent — recon through lateral movement without human handoffs; spike suggests a fresh release.
 
 *Devtools*
-• [mksglu/context-mode](https://github.com/mksglu/context-mode) — ★ 1,527 today (40.5k total) · JavaScript · [ACCELERATING]
-Strips redundant tool output from coding agents mid-session — no prompt edits, works across any MCP-compatible harness.
+• [obra/superpowers](https://github.com/obra/superpowers) — ★ 588 today (339k total) · Shell · [ACCELERATING]
+The 338K-star reference for composable agentic skills — defines the convention mattpocock and others are forking.
 
-• [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) — ★ 174 today (158k total) · C · [RETURNING]
-New push yesterday; zero-dependency Android mirror/control over USB or Wi-Fi — still the fastest no-cloud option for remote device access.
+• [mattpocock/skills](https://github.com/mattpocock/skills) — ★ 953 today (348k total) · Shell · [ACCELERATING]
+Matt Pocock's personal agent skill files open-sourced — most direct production example of the superpowers convention.
 
-*Other*
-• [horizon-rust/horizon](https://github.com/horizon-rust/horizon) — ★ 85 today (13.2k total) · Rust · [ACCELERATING]
-Full Minecraft 26.3 server rewrite in Rust — no JVM, single binary, active push today tracking upstream.
+*Web/Apps*
+• [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) — ★ 621 today (2k total) · Rust · [ACCELERATING]
+Native Rust Teams client under 10MB — replaces the 500MB Electron app with zero telemetry.
 
 ---
-sources: trending=ok · gh_api=ok · kept 5/13
+sources: trending=ok · gh_api=ok · kept 4/11

@@ -1,0 +1,461 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "GitHub Trending",
+        "description": "2026-12-16"
+      },
+      "children": [
+        "stack-root"
+      ]
+    },
+    "stack-root": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "top-pick-section",
+        "sep-1",
+        "ai-ml-section",
+        "sep-2",
+        "devtools-section",
+        "sep-3",
+        "web-apps-section",
+        "sep-4",
+        "footer-section"
+      ]
+    },
+    "top-pick-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "top-pick-heading",
+        "top-pick-repo",
+        "top-pick-comment"
+      ]
+    },
+    "top-pick-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Top pick",
+        "level": "h3"
+      }
+    },
+    "top-pick-repo": {
+      "type": "StoryLink",
+      "props": {
+        "title": "obra/superpowers",
+        "href": "https://github.com/obra/superpowers"
+      }
+    },
+    "top-pick-comment": {
+      "type": "Text",
+      "props": {
+        "text": "Two skills-paradigm repos in one day's trending signals the agentic skills convention has hit critical mass.",
+        "variant": "body"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "ai-ml-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "ai-ml-heading",
+        "ai-ml-repo-1"
+      ]
+    },
+    "ai-ml-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "AI/ML",
+        "level": "h2"
+      }
+    },
+    "ai-ml-repo-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ai-ml-repo-1-header",
+        "ai-ml-repo-1-meta",
+        "ai-ml-repo-1-desc"
+      ]
+    },
+    "ai-ml-repo-1-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "ai-ml-repo-1-link",
+        "ai-ml-repo-1-badge"
+      ]
+    },
+    "ai-ml-repo-1-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "BitterSecurity/Decepticon",
+        "href": "https://github.com/BitterSecurity/Decepticon"
+      }
+    },
+    "ai-ml-repo-1-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "outline"
+      }
+    },
+    "ai-ml-repo-1-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "ai-ml-repo-1-stars-today",
+        "ai-ml-repo-1-stars-total",
+        "ai-ml-repo-1-lang"
+      ]
+    },
+    "ai-ml-repo-1-stars-today": {
+      "type": "Stat",
+      "props": {
+        "label": "Today",
+        "value": "1.7k ★"
+      }
+    },
+    "ai-ml-repo-1-stars-total": {
+      "type": "Stat",
+      "props": {
+        "label": "Total",
+        "value": "16k ★"
+      }
+    },
+    "ai-ml-repo-1-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "Python",
+        "variant": "secondary"
+      }
+    },
+    "ai-ml-repo-1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Full-loop red-team agent — recon through lateral movement without human handoffs; spike suggests a fresh release.",
+        "variant": "body"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "devtools-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "devtools-heading",
+        "devtools-repo-1",
+        "devtools-repo-2"
+      ]
+    },
+    "devtools-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Devtools",
+        "level": "h2"
+      }
+    },
+    "devtools-repo-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "devtools-repo-1-header",
+        "devtools-repo-1-meta",
+        "devtools-repo-1-desc"
+      ]
+    },
+    "devtools-repo-1-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "devtools-repo-1-link",
+        "devtools-repo-1-badge"
+      ]
+    },
+    "devtools-repo-1-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "obra/superpowers",
+        "href": "https://github.com/obra/superpowers"
+      }
+    },
+    "devtools-repo-1-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "outline"
+      }
+    },
+    "devtools-repo-1-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "devtools-repo-1-stars-today",
+        "devtools-repo-1-stars-total",
+        "devtools-repo-1-lang"
+      ]
+    },
+    "devtools-repo-1-stars-today": {
+      "type": "Stat",
+      "props": {
+        "label": "Today",
+        "value": "588 ★"
+      }
+    },
+    "devtools-repo-1-stars-total": {
+      "type": "Stat",
+      "props": {
+        "label": "Total",
+        "value": "339k ★"
+      }
+    },
+    "devtools-repo-1-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "Shell",
+        "variant": "secondary"
+      }
+    },
+    "devtools-repo-1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "The 338K-star reference for composable agentic skills — defines the convention mattpocock and others are forking.",
+        "variant": "body"
+      }
+    },
+    "devtools-repo-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "devtools-repo-2-header",
+        "devtools-repo-2-meta",
+        "devtools-repo-2-desc"
+      ]
+    },
+    "devtools-repo-2-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "devtools-repo-2-link",
+        "devtools-repo-2-badge"
+      ]
+    },
+    "devtools-repo-2-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "mattpocock/skills",
+        "href": "https://github.com/mattpocock/skills"
+      }
+    },
+    "devtools-repo-2-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "outline"
+      }
+    },
+    "devtools-repo-2-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "devtools-repo-2-stars-today",
+        "devtools-repo-2-stars-total",
+        "devtools-repo-2-lang"
+      ]
+    },
+    "devtools-repo-2-stars-today": {
+      "type": "Stat",
+      "props": {
+        "label": "Today",
+        "value": "953 ★"
+      }
+    },
+    "devtools-repo-2-stars-total": {
+      "type": "Stat",
+      "props": {
+        "label": "Total",
+        "value": "348k ★"
+      }
+    },
+    "devtools-repo-2-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "Shell",
+        "variant": "secondary"
+      }
+    },
+    "devtools-repo-2-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Matt Pocock's personal agent skill files open-sourced — most direct production example of the superpowers convention.",
+        "variant": "body"
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "web-apps-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "web-apps-heading",
+        "web-apps-repo-1"
+      ]
+    },
+    "web-apps-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Web/Apps",
+        "level": "h2"
+      }
+    },
+    "web-apps-repo-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "web-apps-repo-1-header",
+        "web-apps-repo-1-meta",
+        "web-apps-repo-1-desc"
+      ]
+    },
+    "web-apps-repo-1-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "web-apps-repo-1-link",
+        "web-apps-repo-1-badge"
+      ]
+    },
+    "web-apps-repo-1-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "danieldaeschle/rusty-teams",
+        "href": "https://github.com/danieldaeschle/rusty-teams"
+      }
+    },
+    "web-apps-repo-1-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "outline"
+      }
+    },
+    "web-apps-repo-1-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "web-apps-repo-1-stars-today",
+        "web-apps-repo-1-stars-total",
+        "web-apps-repo-1-lang"
+      ]
+    },
+    "web-apps-repo-1-stars-today": {
+      "type": "Stat",
+      "props": {
+        "label": "Today",
+        "value": "621 ★"
+      }
+    },
+    "web-apps-repo-1-stars-total": {
+      "type": "Stat",
+      "props": {
+        "label": "Total",
+        "value": "2k ★"
+      }
+    },
+    "web-apps-repo-1-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "Rust",
+        "variant": "secondary"
+      }
+    },
+    "web-apps-repo-1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Native Rust Teams client under 10MB — replaces the 500MB Electron app with zero telemetry.",
+        "variant": "body"
+      }
+    },
+    "sep-4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "footer-section": {
+      "type": "Text",
+      "props": {
+        "text": "sources: trending=ok · gh_api=ok · kept 4/11",
+        "variant": "caption"
+      }
+    }
+  }
+}
