@@ -1,0 +1,271 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "Security Digest"
+      },
+      "children": [
+        "text-date-verdict",
+        "sep-1",
+        "heading-today",
+        "stack-cve1",
+        "stack-cve2",
+        "sep-2",
+        "heading-week",
+        "stack-cve3"
+      ]
+    },
+    "text-date-verdict": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-title",
+        "text-verdict"
+      ]
+    },
+    "text-title": {
+      "type": "Text",
+      "props": {
+        "text": "Security Digest — 2026-12-16",
+        "variant": "lead"
+      }
+    },
+    "text-verdict": {
+      "type": "Text",
+      "props": {
+        "text": "Verdict: 2 actively exploited (KEV), 1 to schedule. Sources: CISA KEV · GH Advisory · EPSS",
+        "variant": "caption"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-today": {
+      "type": "Heading",
+      "props": {
+        "text": "PATCH TODAY",
+        "level": "h2"
+      }
+    },
+    "stack-cve1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "cve1-title",
+        "cve1-meta",
+        "cve1-desc",
+        "cve1-action"
+      ]
+    },
+    "cve1-title": {
+      "type": "Heading",
+      "props": {
+        "text": "CVE-2026-123903 — VMware vCenter Server",
+        "level": "h3"
+      }
+    },
+    "cve1-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "cve1-kev",
+        "cve1-epss",
+        "cve1-cvss"
+      ]
+    },
+    "cve1-kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV Dec 15",
+        "variant": "destructive"
+      }
+    },
+    "cve1-epss": {
+      "type": "Stat",
+      "props": {
+        "label": "EPSS",
+        "value": "0.21 (97th %)"
+      }
+    },
+    "cve1-cvss": {
+      "type": "Stat",
+      "props": {
+        "label": "CVSS",
+        "value": "9.8"
+      }
+    },
+    "cve1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Auth bypass in vmdir; unauthenticated network attacker can create admin accounts and read SSO secrets. No workaround available.",
+        "variant": "body"
+      }
+    },
+    "cve1-action": {
+      "type": "Alert",
+      "props": {
+        "type": "error",
+        "message": "Patch vCenter to ≥9.1.2 / ≥9.0.2.0300 / ≥8.0U3m (VMSA-2026-0011) today."
+      }
+    },
+    "stack-cve2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "cve2-title",
+        "cve2-meta",
+        "cve2-desc",
+        "cve2-action"
+      ]
+    },
+    "cve2-title": {
+      "type": "Heading",
+      "props": {
+        "text": "CVE-2026-142119 — ONLYOFFICE Workspace (Linux/Mono)",
+        "level": "h3"
+      }
+    },
+    "cve2-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "cve2-kev",
+        "cve2-epss",
+        "cve2-cvss"
+      ]
+    },
+    "cve2-kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV Dec 15",
+        "variant": "destructive"
+      }
+    },
+    "cve2-epss": {
+      "type": "Stat",
+      "props": {
+        "label": "EPSS",
+        "value": "0.06 (94th %)"
+      }
+    },
+    "cve2-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS unscored"
+      }
+    },
+    "cve2-desc": {
+      "type": "Text",
+      "props": {
+        "text": "ViewState integrity check absent on Linux/Mono deployments; unauthenticated attacker gains RCE as the ONLYOFFICE service account.",
+        "variant": "body"
+      }
+    },
+    "cve2-action": {
+      "type": "Alert",
+      "props": {
+        "type": "error",
+        "message": "Apply ONLYOFFICE vendor patch; take off-network if patch unavailable (CISA BOD 26-04)."
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-week": {
+      "type": "Heading",
+      "props": {
+        "text": "PATCH THIS WEEK",
+        "level": "h2"
+      }
+    },
+    "stack-cve3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "cve3-title",
+        "cve3-meta",
+        "cve3-desc",
+        "cve3-action"
+      ]
+    },
+    "cve3-title": {
+      "type": "Heading",
+      "props": {
+        "text": "GHSA-3jf7-33vc-hgf4 — network-ai (npm)",
+        "level": "h3"
+      }
+    },
+    "cve3-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "cve3-cvss",
+        "cve3-cve",
+        "cve3-poc"
+      ]
+    },
+    "cve3-cvss": {
+      "type": "Stat",
+      "props": {
+        "label": "CVSS",
+        "value": "8.6"
+      }
+    },
+    "cve3-cve": {
+      "type": "Badge",
+      "props": {
+        "text": "no CVE"
+      }
+    },
+    "cve3-poc": {
+      "type": "Badge",
+      "props": {
+        "text": "no public PoC"
+      }
+    },
+    "cve3-desc": {
+      "type": "Text",
+      "props": {
+        "text": "APSAdapter fail-open signature verification — any caller can bypass auth and escalate privileges.",
+        "variant": "body"
+      }
+    },
+    "cve3-action": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "message": "Upgrade network-ai to ≥5.13.4."
+      }
+    }
+  }
+}
