@@ -1,16 +1,17 @@
-*Daily Pick — 2026-12-16*
+*Daily Pick — 2026-12-16* (second run)
 
-*Token: HYPE*  [HIGH]  signal 8/10
-Price: $63.80 (+5.97% 24h / +7.24% 7d) | mcap $15.15B | vol $1.06B (vol/mcap 0.070)
-Score breakdown: [trending+2, 24h>0+1, 7d>0+1, both>5%+2, RS vs BTC/ETH+2] = 8/10
-Catalyst: Hyperliquid crossed $1B in cumulative protocol fees; HIP-3 token standard driving DEX adoption with 97% of fees routed to HYPE buybacks
-Risk: 9.92M HYPE team unlock (~$630M at current price) scheduled Dec 29 — concentrated contributor sell pressure near year-end
+*Token: ENA*  [HIGH]  signal 9/10
+Price: $0.101 (+0.2% 24h / +0.3% 7d) | mcap $1.4B | vol $290M (vol/mcap 0.21)
+Score breakdown: [trending+2, vol/mcap≥20%+3, RS vs BTC/ETH 7d+2, 24h>0+1, 7d>0+1] = 9/10
+Catalyst: Tether announced strategic investment in Ethena Labs (Dec 8) — Tether holds option on 3% of ENA supply, expanding USDe distribution through Tether's global network
+Risk: USDe at $4.75B, well below $7.5B threshold needed to trigger 95%-revenue buybacks; Tether deal is an option, not a completed stake
+Vs recent picks: last picked several weeks ago — Tether deal is new named catalyst
 
-*Market: "Will Bitcoin dip to $40,000 by December 31, 2026?"*  [HIGH]  edge 13pp
-Current: YES 41.2¢ / NO 58.8¢ | 24h vol $386K | resolves: Jan 1, 2027
-Fair YES: ~28% (inputs: BTC at $44,977 needs 11% drop in 15 days; Dec 5 low was $40,740 showing buyers absorbing near $40-41K; 15-day vol sigma ~11.5%)
-Thesis: Market overprices downside — BTC bounced off $40,740 Dec 5 lows showing demand; NO side has 13pp edge
-Risk: Macro deterioration or ETF outflow surge could retest Dec 5 lows and push through $40K
+*Market: "Will David Lisnard win the 2027 French presidential election?"*  [MEDIUM]  edge 7pp
+Current: YES 35.4¢ / NO 64.6¢ | 24h vol $404K | resolves: 2027-04-18
+Fair YES: ~28% (inputs: Odoxa Dec 8 — beats Le Pen 53-47 in runoff; Ifop Dec 10 — 2nd in first round; first-round absolute % surged from 1.3% Oct to 2nd but ceiling unconfirmed)
+Thesis: market overcorrected on the Dec surge — 35% implies a runoff is near-certain, but Lisnard's first-round share is still unconfirmed at levels that guarantee top-2; NO has edge
+Risk: Jan 2027 poll confirming Lisnard at 20%+ first round invalidates the NO thesis fast
 
-sources: cg=ok, dex=ok, poly=ok
+sources: cg=ok, dex=skip, poly=ok
 not financial advice — pattern-matching only

@@ -1,0 +1,420 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Daily Pick — 2026-12-16 (second run)"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "section-token",
+        "sep-1",
+        "section-market",
+        "sep-2",
+        "section-sources"
+      ]
+    },
+    "section-token": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "token-header",
+        "token-price-row",
+        "score-row",
+        "catalyst-row",
+        "risk-token-row",
+        "comparison-row"
+      ]
+    },
+    "token-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "token-label",
+        "token-signal-badge"
+      ]
+    },
+    "token-label": {
+      "type": "Heading",
+      "props": {
+        "text": "Token: ENA",
+        "level": "h2"
+      }
+    },
+    "token-signal-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "HIGH | signal 9/10",
+        "variant": "default"
+      }
+    },
+    "token-price-row": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat-price",
+        "stat-24h-change",
+        "stat-7d-change",
+        "stat-mcap",
+        "stat-volume",
+        "stat-vol-mcap"
+      ]
+    },
+    "stat-price": {
+      "type": "Stat",
+      "props": {
+        "label": "Price",
+        "value": "$0.101"
+      }
+    },
+    "stat-24h-change": {
+      "type": "Stat",
+      "props": {
+        "label": "24h",
+        "value": "+0.2%",
+        "trend": "up"
+      }
+    },
+    "stat-7d-change": {
+      "type": "Stat",
+      "props": {
+        "label": "7d",
+        "value": "+0.3%",
+        "trend": "up"
+      }
+    },
+    "stat-mcap": {
+      "type": "Stat",
+      "props": {
+        "label": "mcap",
+        "value": "$1.4B"
+      }
+    },
+    "stat-volume": {
+      "type": "Stat",
+      "props": {
+        "label": "vol",
+        "value": "$290M"
+      }
+    },
+    "stat-vol-mcap": {
+      "type": "Stat",
+      "props": {
+        "label": "vol/mcap",
+        "value": "0.21"
+      }
+    },
+    "score-row": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "xs"
+      },
+      "children": [
+        "score-label",
+        "score-detail"
+      ]
+    },
+    "score-label": {
+      "type": "Text",
+      "props": {
+        "text": "Score breakdown:",
+        "variant": "lead"
+      }
+    },
+    "score-detail": {
+      "type": "Text",
+      "props": {
+        "text": "[trending+2, vol/mcap≥20%+3, RS vs BTC/ETH 7d+2, 24h>0+1, 7d>0+1] = 9/10"
+      }
+    },
+    "catalyst-row": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "xs"
+      },
+      "children": [
+        "catalyst-label",
+        "catalyst-text"
+      ]
+    },
+    "catalyst-label": {
+      "type": "Text",
+      "props": {
+        "text": "Catalyst:",
+        "variant": "lead"
+      }
+    },
+    "catalyst-text": {
+      "type": "Text",
+      "props": {
+        "text": "Tether announced strategic investment in Ethena Labs (Dec 8) — Tether holds option on 3% of ENA supply, expanding USDe distribution through Tether's global network"
+      }
+    },
+    "risk-token-row": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "xs"
+      },
+      "children": [
+        "risk-token-label",
+        "risk-token-text"
+      ]
+    },
+    "risk-token-label": {
+      "type": "Text",
+      "props": {
+        "text": "Risk:",
+        "variant": "lead"
+      }
+    },
+    "risk-token-text": {
+      "type": "Text",
+      "props": {
+        "text": "USDe at $4.75B, well below $7.5B threshold needed to trigger 95%-revenue buybacks; Tether deal is an option, not a completed stake"
+      }
+    },
+    "comparison-row": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "xs"
+      },
+      "children": [
+        "comparison-label",
+        "comparison-text"
+      ]
+    },
+    "comparison-label": {
+      "type": "Text",
+      "props": {
+        "text": "Vs recent picks:",
+        "variant": "lead"
+      }
+    },
+    "comparison-text": {
+      "type": "Text",
+      "props": {
+        "text": "last picked several weeks ago — Tether deal is new named catalyst"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-market": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "market-header",
+        "market-odds-row",
+        "market-fair-row",
+        "market-thesis-row",
+        "market-risk-row"
+      ]
+    },
+    "market-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "market-label",
+        "market-edge-badge"
+      ]
+    },
+    "market-label": {
+      "type": "Heading",
+      "props": {
+        "text": "Market: \"Will David Lisnard win the 2027 French presidential election?\"",
+        "level": "h2"
+      }
+    },
+    "market-edge-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "MEDIUM | edge 7pp",
+        "variant": "secondary"
+      }
+    },
+    "market-odds-row": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat-yes-odds",
+        "stat-no-odds",
+        "stat-24h-volume",
+        "stat-resolve-date"
+      ]
+    },
+    "stat-yes-odds": {
+      "type": "Stat",
+      "props": {
+        "label": "YES",
+        "value": "35.4¢"
+      }
+    },
+    "stat-no-odds": {
+      "type": "Stat",
+      "props": {
+        "label": "NO",
+        "value": "64.6¢"
+      }
+    },
+    "stat-24h-volume": {
+      "type": "Stat",
+      "props": {
+        "label": "24h vol",
+        "value": "$404K"
+      }
+    },
+    "stat-resolve-date": {
+      "type": "Stat",
+      "props": {
+        "label": "resolves",
+        "value": "2027-04-18"
+      }
+    },
+    "market-fair-row": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "xs"
+      },
+      "children": [
+        "fair-label",
+        "fair-text"
+      ]
+    },
+    "fair-label": {
+      "type": "Text",
+      "props": {
+        "text": "Fair YES:",
+        "variant": "lead"
+      }
+    },
+    "fair-text": {
+      "type": "Text",
+      "props": {
+        "text": "~28% (inputs: Odoxa Dec 8 — beats Le Pen 53-47 in runoff; Ifop Dec 10 — 2nd in first round; first-round absolute % surged from 1.3% Oct to 2nd but ceiling unconfirmed)"
+      }
+    },
+    "market-thesis-row": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "xs"
+      },
+      "children": [
+        "thesis-label",
+        "thesis-text"
+      ]
+    },
+    "thesis-label": {
+      "type": "Text",
+      "props": {
+        "text": "Thesis:",
+        "variant": "lead"
+      }
+    },
+    "thesis-text": {
+      "type": "Text",
+      "props": {
+        "text": "market overcorrected on the Dec surge — 35% implies a runoff is near-certain, but Lisnard's first-round share is still unconfirmed at levels that guarantee top-2; NO has edge"
+      }
+    },
+    "market-risk-row": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "xs"
+      },
+      "children": [
+        "market-risk-label",
+        "market-risk-text"
+      ]
+    },
+    "market-risk-label": {
+      "type": "Text",
+      "props": {
+        "text": "Risk:",
+        "variant": "lead"
+      }
+    },
+    "market-risk-text": {
+      "type": "Text",
+      "props": {
+        "text": "Jan 2027 poll confirming Lisnard at 20%+ first round invalidates the NO thesis fast"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-sources": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "xs"
+      },
+      "children": [
+        "sources-label",
+        "sources-text",
+        "disclaimer-text"
+      ]
+    },
+    "sources-label": {
+      "type": "Text",
+      "props": {
+        "text": "sources:",
+        "variant": "lead"
+      }
+    },
+    "sources-text": {
+      "type": "Text",
+      "props": {
+        "text": "cg=ok, dex=skip, poly=ok"
+      }
+    },
+    "disclaimer-text": {
+      "type": "Text",
+      "props": {
+        "text": "not financial advice — pattern-matching only",
+        "variant": "caption"
+      }
+    }
+  }
+}
