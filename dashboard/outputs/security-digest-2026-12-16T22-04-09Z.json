@@ -1,0 +1,663 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "Security Digest — 2026-12-16",
+        "description": "Verdict: 3 actively exploited (KEV), 5 to schedule, 1 to monitor. Sources: KEV, GH Advisory, EPSS"
+      },
+      "children": [
+        "section-patch-today",
+        "sep-a",
+        "section-patch-week",
+        "sep-b",
+        "section-monitor"
+      ]
+    },
+    "section-patch-today": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-patch-today",
+        "cve-2025-29927",
+        "cve-2025-4123",
+        "cve-2022-0342"
+      ]
+    },
+    "heading-patch-today": {
+      "type": "Heading",
+      "props": {
+        "text": "PATCH TODAY",
+        "level": "h2"
+      }
+    },
+    "cve-2025-29927": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-2025-29927-link",
+        "cve-2025-29927-badges",
+        "cve-2025-29927-desc",
+        "cve-2025-29927-rec"
+      ]
+    },
+    "cve-2025-29927-link": {
+      "type": "Link",
+      "props": {
+        "label": "CVE-2025-29927 — next (npm)",
+        "href": "https://github.com/advisories/GHSA-f82v-jwr5-mffw"
+      }
+    },
+    "cve-2025-29927-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-2025-29927-kev",
+        "cve-2025-29927-epss",
+        "cve-2025-29927-cvss"
+      ]
+    },
+    "cve-2025-29927-kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV Dec 16",
+        "variant": "destructive"
+      }
+    },
+    "cve-2025-29927-epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.99",
+        "variant": "default"
+      }
+    },
+    "cve-2025-29927-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 9.1",
+        "variant": "default"
+      }
+    },
+    "cve-2025-29927-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Middleware auth bypass — unauthenticated access to any protected route.",
+        "variant": "body"
+      }
+    },
+    "cve-2025-29927-rec": {
+      "type": "Text",
+      "props": {
+        "text": "→ upgrade next to ≥14.2.25 or ≥15.2.3 and redeploy.",
+        "variant": "caption"
+      }
+    },
+    "cve-2025-4123": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-2025-4123-link",
+        "cve-2025-4123-badges",
+        "cve-2025-4123-desc",
+        "cve-2025-4123-rec"
+      ]
+    },
+    "cve-2025-4123-link": {
+      "type": "Link",
+      "props": {
+        "label": "CVE-2025-4123 — Grafana (Go)",
+        "href": "https://github.com/advisories/GHSA-q53q-gxq9-mgrj"
+      }
+    },
+    "cve-2025-4123-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-2025-4123-kev",
+        "cve-2025-4123-epss",
+        "cve-2025-4123-cvss"
+      ]
+    },
+    "cve-2025-4123-kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV Dec 16",
+        "variant": "destructive"
+      }
+    },
+    "cve-2025-4123-epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.97",
+        "variant": "default"
+      }
+    },
+    "cve-2025-4123-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 7.6",
+        "variant": "default"
+      }
+    },
+    "cve-2025-4123-desc": {
+      "type": "Text",
+      "props": {
+        "text": "XSS + open redirect via custom frontend plugin; SSRF escalation possible.",
+        "variant": "body"
+      }
+    },
+    "cve-2025-4123-rec": {
+      "type": "Text",
+      "props": {
+        "text": "→ upgrade Grafana to vendor-patched release and redeploy.",
+        "variant": "caption"
+      }
+    },
+    "cve-2022-0342": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-2022-0342-link",
+        "cve-2022-0342-badges",
+        "cve-2022-0342-desc",
+        "cve-2022-0342-rec"
+      ]
+    },
+    "cve-2022-0342-link": {
+      "type": "Link",
+      "props": {
+        "label": "CVE-2022-0342 — Zyxel firewalls",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
+      }
+    },
+    "cve-2022-0342-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-2022-0342-kev",
+        "cve-2022-0342-epss",
+        "cve-2022-0342-cvss"
+      ]
+    },
+    "cve-2022-0342-kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV Dec 16",
+        "variant": "destructive"
+      }
+    },
+    "cve-2022-0342-epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.95",
+        "variant": "default"
+      }
+    },
+    "cve-2022-0342-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 9.8",
+        "variant": "default"
+      }
+    },
+    "cve-2022-0342-desc": {
+      "type": "Text",
+      "props": {
+        "text": "CGI auth bypass lets unauthenticated attackers reach admin panel. Exploited per CISA.",
+        "variant": "body"
+      }
+    },
+    "cve-2022-0342-rec": {
+      "type": "Text",
+      "props": {
+        "text": "→ apply Zyxel firmware patches today.",
+        "variant": "caption"
+      }
+    },
+    "sep-a": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-patch-week": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-patch-week",
+        "cve-2026-145705",
+        "cve-2026-131524",
+        "ghsa-v267",
+        "cve-2026-142383",
+        "cve-2024-37152"
+      ]
+    },
+    "heading-patch-week": {
+      "type": "Heading",
+      "props": {
+        "text": "PATCH THIS WEEK",
+        "level": "h2"
+      }
+    },
+    "cve-2026-145705": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-2026-145705-link",
+        "cve-2026-145705-badges",
+        "cve-2026-145705-desc",
+        "cve-2026-145705-rec"
+      ]
+    },
+    "cve-2026-145705-link": {
+      "type": "Link",
+      "props": {
+        "label": "CVE-2026-145705 — Windows HTTP.sys",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705"
+      }
+    },
+    "cve-2026-145705-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-2026-145705-kev",
+        "cve-2026-145705-epss",
+        "cve-2026-145705-cvss"
+      ]
+    },
+    "cve-2026-145705-kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV Dec 16",
+        "variant": "destructive"
+      }
+    },
+    "cve-2026-145705-epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.77",
+        "variant": "default"
+      }
+    },
+    "cve-2026-145705-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS ~7.5",
+        "variant": "default"
+      }
+    },
+    "cve-2026-145705-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Crafted HTTP requests disclose kernel memory; 99.6th-pct EPSS.",
+        "variant": "body"
+      }
+    },
+    "cve-2026-145705-rec": {
+      "type": "Text",
+      "props": {
+        "text": "→ install Dec 2026 Patch Tuesday Windows update.",
+        "variant": "caption"
+      }
+    },
+    "cve-2026-131524": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-2026-131524-link",
+        "cve-2026-131524-badges",
+        "cve-2026-131524-desc",
+        "cve-2026-131524-rec"
+      ]
+    },
+    "cve-2026-131524-link": {
+      "type": "Link",
+      "props": {
+        "label": "CVE-2026-131524 — Cisco ASA/FTD",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524"
+      }
+    },
+    "cve-2026-131524-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-2026-131524-kev",
+        "cve-2026-131524-cvss"
+      ]
+    },
+    "cve-2026-131524-kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV Dec 16",
+        "variant": "destructive"
+      }
+    },
+    "cve-2026-131524-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS ~9.8",
+        "variant": "default"
+      }
+    },
+    "cve-2026-131524-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Heap overflow enables unauthenticated RCE on firewall/VPN appliances.",
+        "variant": "body"
+      }
+    },
+    "cve-2026-131524-rec": {
+      "type": "Text",
+      "props": {
+        "text": "→ schedule upgrade to patched ASA/FTD software version.",
+        "variant": "caption"
+      }
+    },
+    "ghsa-v267": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa-v267-link",
+        "ghsa-v267-badges",
+        "ghsa-v267-desc",
+        "ghsa-v267-rec"
+      ]
+    },
+    "ghsa-v267-link": {
+      "type": "Link",
+      "props": {
+        "label": "GHSA-v267-gpq6-pvhv — vllm (pip)",
+        "href": "https://github.com/advisories/GHSA-v267-gpq6-pvhv"
+      }
+    },
+    "ghsa-v267-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa-v267-cvss",
+        "ghsa-v267-poc"
+      ]
+    },
+    "ghsa-v267-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 8.2",
+        "variant": "default"
+      }
+    },
+    "ghsa-v267-poc": {
+      "type": "Badge",
+      "props": {
+        "text": "no public PoC",
+        "variant": "outline"
+      }
+    },
+    "ghsa-v267-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Oversized image input exhausts inference-server memory — DoS in production LLM serving.",
+        "variant": "body"
+      }
+    },
+    "ghsa-v267-rec": {
+      "type": "Text",
+      "props": {
+        "text": "→ upgrade vllm to ≥0.25.0.",
+        "variant": "caption"
+      }
+    },
+    "cve-2026-142383": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-2026-142383-link",
+        "cve-2026-142383-badges",
+        "cve-2026-142383-desc",
+        "cve-2026-142383-rec"
+      ]
+    },
+    "cve-2026-142383-link": {
+      "type": "Link",
+      "props": {
+        "label": "CVE-2026-142383 — Fortinet FortiWeb",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383"
+      }
+    },
+    "cve-2026-142383-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-2026-142383-kev",
+        "cve-2026-142383-epss",
+        "cve-2026-142383-cvss"
+      ]
+    },
+    "cve-2026-142383-kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV Dec 16",
+        "variant": "destructive"
+      }
+    },
+    "cve-2026-142383-epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.025",
+        "variant": "default"
+      }
+    },
+    "cve-2026-142383-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS ~9.8",
+        "variant": "default"
+      }
+    },
+    "cve-2026-142383-desc": {
+      "type": "Text",
+      "props": {
+        "text": "GUI path traversal bypasses auth and grants unauthenticated admin access.",
+        "variant": "body"
+      }
+    },
+    "cve-2026-142383-rec": {
+      "type": "Text",
+      "props": {
+        "text": "→ schedule FortiWeb firmware update.",
+        "variant": "caption"
+      }
+    },
+    "cve-2024-37152": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-2024-37152-link",
+        "cve-2024-37152-badges",
+        "cve-2024-37152-desc",
+        "cve-2024-37152-rec"
+      ]
+    },
+    "cve-2024-37152-link": {
+      "type": "Link",
+      "props": {
+        "label": "CVE-2024-37152 — Argo CD (Go)",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152"
+      }
+    },
+    "cve-2024-37152-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-2024-37152-kev",
+        "cve-2024-37152-epss",
+        "cve-2024-37152-cvss"
+      ]
+    },
+    "cve-2024-37152-kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV Dec 16",
+        "variant": "destructive"
+      }
+    },
+    "cve-2024-37152-epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.023",
+        "variant": "default"
+      }
+    },
+    "cve-2024-37152-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 5.3",
+        "variant": "default"
+      }
+    },
+    "cve-2024-37152-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Unauthenticated API access exposes passwordPattern. Actively exploited per CISA.",
+        "variant": "body"
+      }
+    },
+    "cve-2024-37152-rec": {
+      "type": "Text",
+      "props": {
+        "text": "→ upgrade Argo CD to vendor-patched release; restrict network access to API server.",
+        "variant": "caption"
+      }
+    },
+    "sep-b": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-monitor": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-monitor",
+        "ghsa-9q2g"
+      ]
+    },
+    "heading-monitor": {
+      "type": "Heading",
+      "props": {
+        "text": "MONITOR",
+        "level": "h2"
+      }
+    },
+    "ghsa-9q2g": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa-9q2g-link",
+        "ghsa-9q2g-badges",
+        "ghsa-9q2g-desc",
+        "ghsa-9q2g-rec"
+      ]
+    },
+    "ghsa-9q2g-link": {
+      "type": "Link",
+      "props": {
+        "label": "GHSA-9q2g-22gh-hmgg — coder-remote (npm)",
+        "href": "https://github.com/advisories/GHSA-9q2g-22gh-hmgg"
+      }
+    },
+    "ghsa-9q2g-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa-9q2g-cvss"
+      ]
+    },
+    "ghsa-9q2g-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 7.8",
+        "variant": "default"
+      }
+    },
+    "ghsa-9q2g-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Coder VS Code extension: workspace settings trigger command execution.",
+        "variant": "body"
+      }
+    },
+    "ghsa-9q2g-rec": {
+      "type": "Text",
+      "props": {
+        "text": "→ upgrade to ≥1.14.6; audit workspace trust settings.",
+        "variant": "caption"
+      }
+    }
+  }
+}

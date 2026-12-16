@@ -1,18 +1,41 @@
 *Security Digest — 2026-12-16*
-Verdict: 2 actively exploited (KEV), 1 to schedule. _Sources: CISA KEV · GH Advisory · EPSS_
+Verdict: 3 actively exploited (KEV), 5 to schedule, 1 to monitor. _Sources: KEV, GH Advisory, EPSS_
 
 *PATCH TODAY*
+- [CVE-2025-29927](https://github.com/advisories/GHSA-f82v-jwr5-mffw) — next (npm) · KEV Dec 16 · EPSS 0.99 · CVSS 9.1
+  Middleware auth bypass — unauthenticated access to any protected route.
+  → upgrade next to ≥14.2.25 or ≥15.2.3 and redeploy.
 
-• CVE-2026-123903 — VMware vCenter Server · KEV Dec 15 · EPSS 0.21 (97th %) · CVSS 9.8
-Auth bypass in vmdir; unauthenticated network attacker can create admin accounts and read SSO secrets. No workaround available.
-→ patch vCenter to ≥9.1.2 / ≥9.0.2.0300 / ≥8.0U3m (VMSA-2026-0011) today.
+- [CVE-2025-4123](https://github.com/advisories/GHSA-q53q-gxq9-mgrj) — Grafana (Go) · KEV Dec 16 · EPSS 0.97 · CVSS 7.6
+  XSS + open redirect via custom frontend plugin; SSRF escalation possible.
+  → upgrade Grafana to vendor-patched release and redeploy.
 
-• CVE-2026-142119 — ONLYOFFICE Workspace (Linux/Mono) · KEV Dec 15 · EPSS 0.06 (94th %) · CVSS unscored
-ViewState integrity check absent on Linux/Mono deployments; unauthenticated attacker gains RCE as the ONLYOFFICE service account.
-→ apply ONLYOFFICE vendor patch; take off-network if patch unavailable (CISA BOD 26-04).
+- [CVE-2022-0342](https://nvd.nist.gov/vuln/detail/CVE-2022-0342) — Zyxel firewalls · KEV Dec 16 · EPSS 0.95 · CVSS 9.8
+  CGI auth bypass lets unauthenticated attackers reach admin panel. Exploited per CISA.
+  → apply Zyxel firmware patches today.
 
 *PATCH THIS WEEK*
+- [CVE-2026-145705](https://nvd.nist.gov/vuln/detail/CVE-2026-145705) — Windows HTTP.sys · KEV Dec 16 · EPSS 0.77 · CVSS ~7.5
+  Crafted HTTP requests disclose kernel memory; 99.6th-pct EPSS.
+  → install Dec 2026 Patch Tuesday Windows update.
 
-• GHSA-3jf7-33vc-hgf4 — network-ai (npm) · CVSS 8.6 · no CVE · no public PoC
-APSAdapter fail-open signature verification — any caller can bypass auth and escalate privileges.
-→ upgrade network-ai to ≥5.13.4.
+- [CVE-2026-131524](https://nvd.nist.gov/vuln/detail/CVE-2026-131524) — Cisco ASA/FTD · KEV Dec 16 · CVSS ~9.8
+  Heap overflow enables unauthenticated RCE on firewall/VPN appliances.
+  → schedule upgrade to patched ASA/FTD software version.
+
+- [GHSA-v267-gpq6-pvhv](https://github.com/advisories/GHSA-v267-gpq6-pvhv) — vllm (pip) · CVSS 8.2 · no public PoC
+  Oversized image input exhausts inference-server memory — DoS in production LLM serving.
+  → upgrade vllm to ≥0.25.0.
+
+- [CVE-2026-142383](https://nvd.nist.gov/vuln/detail/CVE-2026-142383) — Fortinet FortiWeb · KEV Dec 16 · EPSS 0.025 · CVSS ~9.8
+  GUI path traversal bypasses auth and grants unauthenticated admin access.
+  → schedule FortiWeb firmware update.
+
+- [CVE-2024-37152](https://nvd.nist.gov/vuln/detail/CVE-2024-37152) — Argo CD (Go) · KEV Dec 16 · EPSS 0.023 · CVSS 5.3
+  Unauthenticated API access exposes passwordPattern. Actively exploited per CISA.
+  → upgrade Argo CD to vendor-patched release; restrict network access to API server.
+
+*MONITOR*
+- [GHSA-9q2g-22gh-hmgg](https://github.com/advisories/GHSA-9q2g-22gh-hmgg) — coder-remote (npm) · CVSS 7.8 · EPSS n/a
+  Coder VS Code extension: workspace settings trigger command execution.
+  → upgrade to ≥1.14.6; audit workspace trust settings.
