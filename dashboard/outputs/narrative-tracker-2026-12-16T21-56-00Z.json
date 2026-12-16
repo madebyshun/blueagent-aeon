@@ -1,0 +1,425 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Narrative Tracker — 2026-12-16 (evening update)"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "heading-transitions",
+        "stack-transitions",
+        "sep-1",
+        "heading-reflexivity",
+        "stack-alerts",
+        "sep-2",
+        "heading-positions",
+        "stack-positions",
+        "sep-3",
+        "heading-map",
+        "stack-map"
+      ]
+    },
+    "heading-transitions": {
+      "type": "Heading",
+      "props": {
+        "text": "TRANSITIONS (since morning run)",
+        "level": "h2"
+      }
+    },
+    "stack-transitions": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "item-transition-1",
+        "item-transition-2"
+      ]
+    },
+    "item-transition-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-demoted",
+        "text-transition-1"
+      ]
+    },
+    "badge-demoted": {
+      "type": "Badge",
+      "props": {
+        "text": "DEMOTED",
+        "variant": "destructive"
+      }
+    },
+    "text-transition-1": {
+      "type": "Text",
+      "props": {
+        "text": "BTC Macro / Santa Rally — Peak Mixed → Fading — morning recovery (+0.6%) fully reversed by evening (BTC −3.5%, 72% coins red); \"BTC down 30% in a month\" framing gaining traction; Santa Rally thesis structurally failing",
+        "variant": "body"
+      }
+    },
+    "item-transition-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-new",
+        "text-transition-2"
+      ]
+    },
+    "badge-new": {
+      "type": "Badge",
+      "props": {
+        "text": "NEW",
+        "variant": "secondary"
+      }
+    },
+    "text-transition-2": {
+      "type": "Text",
+      "props": {
+        "text": "Crypto Hacks Record Year 2026 — CertiK: $9.6B total losses in 2026 (all-time record); year-end security audit framing entering rotation",
+        "variant": "body"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-reflexivity": {
+      "type": "Heading",
+      "props": {
+        "text": "REFLEXIVITY ALERT",
+        "level": "h2"
+      }
+    },
+    "stack-alerts": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "alert-1",
+        "alert-2"
+      ]
+    },
+    "alert-1": {
+      "type": "Alert",
+      "props": {
+        "title": "BTC Macro",
+        "message": "intra-day reversal from +0.6% to −3.5% suggests algorithmic stop-loss cascade triggered at the morning high; no new fundamental catalyst; pure price-on-narrative action",
+        "type": "warning"
+      }
+    },
+    "alert-2": {
+      "type": "Alert",
+      "props": {
+        "title": "AI Token Economics Compression",
+        "message": "a16z 203T agent token/week data cited as AI token bull thesis — actual narrative (per-token prices −90%) is structurally bearish for token holders; framing inversion driving reflexive pump",
+        "type": "warning"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-positions": {
+      "type": "Heading",
+      "props": {
+        "text": "POSITIONS (updates only — see morning run for full map)",
+        "level": "h2"
+      }
+    },
+    "stack-positions": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "position-1",
+        "position-2",
+        "position-3"
+      ]
+    },
+    "position-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos1-badges",
+        "pos1-title",
+        "pos1-stat",
+        "pos1-desc"
+      ]
+    },
+    "pos1-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-fade-1",
+        "badge-bear-1"
+      ]
+    },
+    "badge-fade-1": {
+      "type": "Badge",
+      "props": {
+        "text": "FADE",
+        "variant": "destructive"
+      }
+    },
+    "badge-bear-1": {
+      "type": "Badge",
+      "props": {
+        "text": "Bear",
+        "variant": "outline"
+      }
+    },
+    "pos1-title": {
+      "type": "Text",
+      "props": {
+        "text": "BTC Macro / Santa Rally",
+        "variant": "lead"
+      }
+    },
+    "pos1-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Mindshare",
+        "value": "4",
+        "delta": "↓↓",
+        "trend": "down"
+      }
+    },
+    "pos1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Bybit CEO @benbybit (AI stocks divert crypto 6mo), Glassnode DXY signal — bear case: dollar strength temporary; no short-term bounce catalyst visible",
+        "variant": "caption"
+      }
+    },
+    "position-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos2-badges",
+        "pos2-title",
+        "pos2-stat",
+        "pos2-desc"
+      ]
+    },
+    "pos2-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-watch",
+        "badge-bear-2"
+      ]
+    },
+    "badge-watch": {
+      "type": "Badge",
+      "props": {
+        "text": "WATCH",
+        "variant": "outline"
+      }
+    },
+    "badge-bear-2": {
+      "type": "Badge",
+      "props": {
+        "text": "Bear",
+        "variant": "outline"
+      }
+    },
+    "pos2-title": {
+      "type": "Text",
+      "props": {
+        "text": "Crypto Hacks Record Year 2026",
+        "variant": "lead"
+      }
+    },
+    "pos2-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Mindshare",
+        "value": "2",
+        "delta": "↑",
+        "trend": "up"
+      }
+    },
+    "pos2-desc": {
+      "type": "Text",
+      "props": {
+        "text": "CertiK $9.6B Dec 2026 — bear case: backward-looking; may lift insurance/security narratives in Q1 2027",
+        "variant": "caption"
+      }
+    },
+    "position-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos3-badges",
+        "pos3-title",
+        "pos3-stat",
+        "pos3-desc"
+      ]
+    },
+    "pos3-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-fade-confirmed",
+        "badge-cope"
+      ]
+    },
+    "badge-fade-confirmed": {
+      "type": "Badge",
+      "props": {
+        "text": "FADE confirmed",
+        "variant": "destructive"
+      }
+    },
+    "badge-cope": {
+      "type": "Badge",
+      "props": {
+        "text": "Cope",
+        "variant": "outline"
+      }
+    },
+    "pos3-title": {
+      "type": "Text",
+      "props": {
+        "text": "AI Agents / Agentic Finance",
+        "variant": "lead"
+      }
+    },
+    "pos3-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Aspect",
+        "value": "micropayments",
+        "delta": "↓↓",
+        "trend": "down"
+      }
+    },
+    "pos3-desc": {
+      "type": "Text",
+      "props": {
+        "text": "CryptoNews: \"might not change in 2027\"; x402 $238K/day flat; Walmart bypassed crypto",
+        "variant": "caption"
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-map": {
+      "type": "Heading",
+      "props": {
+        "text": "MAP (delta only — see morning for full map)",
+        "level": "h2"
+      }
+    },
+    "stack-map": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "map-item-1",
+        "map-item-2"
+      ]
+    },
+    "map-item-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-fading",
+        "text-map-1"
+      ]
+    },
+    "badge-fading": {
+      "type": "Badge",
+      "props": {
+        "text": "Fading added",
+        "variant": "destructive"
+      }
+    },
+    "text-map-1": {
+      "type": "Text",
+      "props": {
+        "text": "BTC Macro / Santa Rally",
+        "variant": "body"
+      }
+    },
+    "map-item-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-emerging",
+        "text-map-2"
+      ]
+    },
+    "badge-emerging": {
+      "type": "Badge",
+      "props": {
+        "text": "Emerging added",
+        "variant": "secondary"
+      }
+    },
+    "text-map-2": {
+      "type": "Text",
+      "props": {
+        "text": "Crypto Hacks Record Year 2026",
+        "variant": "body"
+      }
+    }
+  }
+}
