@@ -1,0 +1,492 @@
+{
+  "root": "card_main",
+  "state": {},
+  "elements": {
+    "card_main": {
+      "type": "Card",
+      "props": {
+        "title": "Token Movers — 2026-12-16 (evening)",
+        "description": "Market snapshot with winners, losers, trending, and notable moves"
+      },
+      "children": [
+        "heading_market",
+        "text_summary",
+        "sep_1",
+        "heading_winners",
+        "table_winners",
+        "sep_2",
+        "heading_losers",
+        "table_losers",
+        "sep_3",
+        "heading_trending",
+        "table_trending",
+        "sep_4",
+        "heading_notable",
+        "stack_notable"
+      ]
+    },
+    "heading_market": {
+      "type": "Heading",
+      "props": {
+        "text": "Market Overview",
+        "level": "h2"
+      }
+    },
+    "text_summary": {
+      "type": "Text",
+      "props": {
+        "text": "Broad risk-off — ~72% of top non-stable coins red; BTC −3.5%, ETH −3.8%; median ~−1.8% across top 50; morning's recovery reversed hard.",
+        "variant": "lead"
+      }
+    },
+    "sep_1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading_winners": {
+      "type": "Heading",
+      "props": {
+        "text": "Top Winners (24h)",
+        "level": "h3"
+      }
+    },
+    "table_winners": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Position",
+          "Token",
+          "Description",
+          "Price",
+          "24h %",
+          "7d %",
+          "1h %",
+          "Market Cap",
+          "Cap Rank",
+          "Status"
+        ],
+        "rows": [
+          [
+            "1",
+            "FF",
+            "Falcon Finance",
+            "$0.04206",
+            "+13.9%",
+            "−18.2%",
+            "−6.1%",
+            "$33M",
+            "#164",
+            ""
+          ],
+          [
+            "2",
+            "APEPE",
+            "Ape and Pepe",
+            "$0.0000017",
+            "+10.0%",
+            "+14.8%",
+            "+0.6%",
+            "$18M",
+            "#102",
+            ""
+          ],
+          [
+            "3",
+            "SENT",
+            "Sentient",
+            "$0.02513",
+            "+9.8%",
+            "+6.6%",
+            "+1.9%",
+            "$17M",
+            "#150",
+            ""
+          ],
+          [
+            "4",
+            "CARDS",
+            "Collector Crypt",
+            "$0.1465",
+            "+9.0%",
+            "+4.9%",
+            "−3.5%",
+            "$4.2M",
+            "#187",
+            "TRENDING+UP"
+          ],
+          [
+            "5",
+            "ZBCN",
+            "Zebec Network",
+            "$0.001454",
+            "+7.3%",
+            "+5.1%",
+            "−0.4%",
+            "$11M",
+            "#173",
+            ""
+          ],
+          [
+            "6",
+            "GENIUS",
+            "",
+            "$0.2568",
+            "+7.0%",
+            "−6.5%",
+            "+1.4%",
+            "$6.3M",
+            "#245",
+            ""
+          ],
+          [
+            "7",
+            "FLOKI",
+            "",
+            "$0.00001489",
+            "+6.9%",
+            "+3.6%",
+            "−2.0%",
+            "$27M",
+            "#174",
+            ""
+          ],
+          [
+            "8",
+            "WIF",
+            "dogwifhat",
+            "$0.1039",
+            "+5.2%",
+            "−10.6%",
+            "−0.9%",
+            "$37M",
+            "#220",
+            ""
+          ],
+          [
+            "9",
+            "AKT",
+            "Akash Network",
+            "$0.3624",
+            "+3.6%",
+            "−12.3%",
+            "−1.0%",
+            "$1.6M",
+            "#210",
+            ""
+          ],
+          [
+            "10",
+            "KCS",
+            "KuCoin",
+            "$2.80",
+            "+3.6%",
+            "−41.0%",
+            "−0.7%",
+            "$19M",
+            "#101",
+            ""
+          ]
+        ]
+      }
+    },
+    "sep_2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading_losers": {
+      "type": "Heading",
+      "props": {
+        "text": "Top Losers (24h)",
+        "level": "h3"
+      }
+    },
+    "table_losers": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Position",
+          "Token",
+          "Description",
+          "Price",
+          "24h %",
+          "7d %",
+          "1h %",
+          "Market Cap",
+          "Cap Rank",
+          "Status"
+        ],
+        "rows": [
+          [
+            "1",
+            "STRK",
+            "Starknet",
+            "$0.03906",
+            "−12.1%",
+            "−7.8%",
+            "+0.8%",
+            "$269M",
+            "#112",
+            "TRENDING+DOWN CAPITULATION"
+          ],
+          [
+            "2",
+            "STX",
+            "Stacks",
+            "$0.1673",
+            "−9.3%",
+            "−21.0%",
+            "−0.9%",
+            "$11M",
+            "#110",
+            ""
+          ],
+          [
+            "3",
+            "TRAC",
+            "OriginTrail",
+            "$0.2088",
+            "−8.9%",
+            "−3.0%",
+            "+0.6%",
+            "$1.5M",
+            "#232",
+            ""
+          ],
+          [
+            "4",
+            "S",
+            "Sonic",
+            "$0.02379",
+            "−7.4%",
+            "−5.1%",
+            "−2.1%",
+            "$23M",
+            "#219",
+            ""
+          ],
+          [
+            "5",
+            "NEAR",
+            "NEAR Protocol",
+            "$2.22",
+            "−6.6%",
+            "−22.5%",
+            "+0.5%",
+            "$361M",
+            "#25",
+            "TRENDING+DOWN"
+          ],
+          [
+            "6",
+            "BEAM",
+            "",
+            "$0.003461",
+            "−6.4%",
+            "−1.6%",
+            "+0.7%",
+            "$18M",
+            "#136",
+            ""
+          ],
+          [
+            "7",
+            "NIGHT",
+            "Midnight",
+            "$0.03234",
+            "−6.3%",
+            "−27.0%",
+            "−0.7%",
+            "$10M",
+            "#88",
+            ""
+          ],
+          [
+            "8",
+            "PENDLE",
+            "",
+            "$0.8148",
+            "−6.0%",
+            "−17.3%",
+            "−0.6%",
+            "$31M",
+            "#176",
+            "TRENDING+DOWN"
+          ],
+          [
+            "9",
+            "ICP",
+            "Internet Computer",
+            "$1.36",
+            "−5.8%",
+            "−13.3%",
+            "+0.0%",
+            "$34M",
+            "#71",
+            ""
+          ],
+          [
+            "10",
+            "CAP",
+            "",
+            "$0.1198",
+            "−5.5%",
+            "+29.4%",
+            "−0.2%",
+            "$9.7M",
+            "#142",
+            ""
+          ]
+        ]
+      }
+    },
+    "sep_3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading_trending": {
+      "type": "Heading",
+      "props": {
+        "text": "Trending",
+        "level": "h3"
+      }
+    },
+    "table_trending": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Rank",
+          "Token",
+          "Market Cap Rank",
+          "Price",
+          "24h Change",
+          "Status"
+        ],
+        "rows": [
+          [
+            "1",
+            "BTC",
+            "Bitcoin",
+            "#1",
+            "$43,799",
+            "−3.6%",
+            ""
+          ],
+          [
+            "2",
+            "SOL",
+            "Solana",
+            "#7",
+            "$53.87",
+            "−3.9%",
+            ""
+          ],
+          [
+            "3",
+            "NEAR",
+            "NEAR Protocol",
+            "#25",
+            "$2.22",
+            "−7.0%",
+            "TRENDING+DOWN"
+          ],
+          [
+            "4",
+            "HYPE",
+            "Hyperliquid",
+            "#10",
+            "$63.32",
+            "−0.9%",
+            ""
+          ],
+          [
+            "5",
+            "SUI",
+            "Sui",
+            "#37",
+            "$0.527",
+            "−3.3%",
+            ""
+          ],
+          [
+            "6",
+            "TAO",
+            "Bittensor",
+            "#42",
+            "$150.5",
+            "+2.9%",
+            ""
+          ],
+          [
+            "7",
+            "PENDLE",
+            "",
+            "#176",
+            "$0.815",
+            "−6.1%",
+            "TRENDING+DOWN"
+          ]
+        ]
+      }
+    },
+    "sep_4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading_notable": {
+      "type": "Heading",
+      "props": {
+        "text": "Notable",
+        "level": "h3"
+      }
+    },
+    "stack_notable": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "notable_1",
+        "notable_2",
+        "notable_3",
+        "notable_4"
+      ]
+    },
+    "notable_1": {
+      "type": "Text",
+      "props": {
+        "text": "STRK: trending + −12.1% on 85% vol/mcap ratio — [CAPITULATION]; reversed from Dec 15 winner (+7.2%) and this morning's +11.4%",
+        "variant": "body"
+      }
+    },
+    "notable_2": {
+      "type": "Text",
+      "props": {
+        "text": "CARDS: trending + up 9% — only coin with search signal aligned with a win in today's selloff",
+        "variant": "body"
+      }
+    },
+    "notable_3": {
+      "type": "Text",
+      "props": {
+        "text": "NEAR: trending but down 6.6% / 7d −22.5% — deepening sell into search interest; top-25 cap",
+        "variant": "body"
+      }
+    },
+    "notable_4": {
+      "type": "Text",
+      "props": {
+        "text": "TRAC: −8.9% continuing reversal from yesterday's Dec 15 token pick (+14.6%)",
+        "variant": "body"
+      }
+    }
+  }
+}
