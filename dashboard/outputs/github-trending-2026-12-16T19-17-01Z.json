@@ -1,0 +1,443 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "GitHub Trending — 2026-12-16"
+      },
+      "children": [
+        "top-pick-section",
+        "separator-1",
+        "ai-ml-section",
+        "separator-2",
+        "devtools-section",
+        "separator-3",
+        "web-apps-section",
+        "separator-4",
+        "sources"
+      ]
+    },
+    "top-pick-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "top-pick-label",
+        "top-pick-item"
+      ]
+    },
+    "top-pick-label": {
+      "type": "Text",
+      "props": {
+        "text": "Top pick",
+        "variant": "lead"
+      }
+    },
+    "top-pick-item": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "top-pick-link",
+        "top-pick-desc"
+      ]
+    },
+    "top-pick-link": {
+      "type": "Link",
+      "props": {
+        "label": "BitterSecurity/Decepticon",
+        "href": "https://github.com/BitterSecurity/Decepticon"
+      }
+    },
+    "top-pick-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Autonomous AI red-team agents are becoming real products — 2,615 stars in one day signals the security community is paying serious attention.",
+        "variant": "body"
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "ai-ml-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "ai-ml-heading",
+        "repo-decepticon",
+        "repo-openai-plugins"
+      ]
+    },
+    "ai-ml-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "AI/ML",
+        "level": "h3"
+      }
+    },
+    "repo-decepticon": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "decepticon-header",
+        "decepticon-desc"
+      ]
+    },
+    "decepticon-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "decepticon-link",
+        "stat-decepticon",
+        "badge-python",
+        "badge-returning"
+      ]
+    },
+    "decepticon-link": {
+      "type": "Link",
+      "props": {
+        "label": "BitterSecurity/Decepticon",
+        "href": "https://github.com/BitterSecurity/Decepticon"
+      }
+    },
+    "stat-decepticon": {
+      "type": "Stat",
+      "props": {
+        "value": "2,615",
+        "delta": "17k total"
+      }
+    },
+    "badge-python": {
+      "type": "Badge",
+      "props": {
+        "text": "Python"
+      }
+    },
+    "badge-returning": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "secondary"
+      }
+    },
+    "decepticon-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Chains recon, exploit selection, and post-exploit steps without human input — Claude/GPT-4o-backed end-to-end red team loop.",
+        "variant": "body"
+      }
+    },
+    "repo-openai-plugins": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "openai-plugins-header",
+        "openai-plugins-desc"
+      ]
+    },
+    "openai-plugins-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "openai-plugins-link",
+        "stat-openai-plugins",
+        "badge-javascript",
+        "badge-returning-2"
+      ]
+    },
+    "openai-plugins-link": {
+      "type": "Link",
+      "props": {
+        "label": "openai/plugins",
+        "href": "https://github.com/openai/plugins"
+      }
+    },
+    "stat-openai-plugins": {
+      "type": "Stat",
+      "props": {
+        "value": "621",
+        "delta": "9.9k total"
+      }
+    },
+    "badge-javascript": {
+      "type": "Badge",
+      "props": {
+        "text": "JavaScript"
+      }
+    },
+    "badge-returning-2": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "secondary"
+      }
+    },
+    "openai-plugins-desc": {
+      "type": "Text",
+      "props": {
+        "text": "OpenAI's growing agent-plugin marketplace — 450+ community PRs, Dec 14 added Daybreak security skills and Stack Overflow for Agents.",
+        "variant": "body"
+      }
+    },
+    "separator-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "devtools-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "devtools-heading",
+        "repo-skills",
+        "repo-passenger"
+      ]
+    },
+    "devtools-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Devtools",
+        "level": "h3"
+      }
+    },
+    "repo-skills": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "skills-header",
+        "skills-desc"
+      ]
+    },
+    "skills-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "skills-link",
+        "stat-skills",
+        "badge-shell",
+        "badge-accelerating"
+      ]
+    },
+    "skills-link": {
+      "type": "Link",
+      "props": {
+        "label": "mattpocock/skills",
+        "href": "https://github.com/mattpocock/skills"
+      }
+    },
+    "stat-skills": {
+      "type": "Stat",
+      "props": {
+        "value": "1,313",
+        "delta": "349k total"
+      }
+    },
+    "badge-shell": {
+      "type": "Badge",
+      "props": {
+        "text": "Shell"
+      }
+    },
+    "badge-accelerating": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "secondary"
+      }
+    },
+    "skills-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Matt Pocock's production-grade Claude Code slash-commands from his .agents dir — real prompts for real engineering workflows.",
+        "variant": "body"
+      }
+    },
+    "repo-passenger": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "passenger-header",
+        "passenger-desc"
+      ]
+    },
+    "passenger-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "passenger-link",
+        "stat-passenger",
+        "badge-csharp",
+        "badge-accelerating-2"
+      ]
+    },
+    "passenger-link": {
+      "type": "Link",
+      "props": {
+        "label": "Zaneris/passenger",
+        "href": "https://github.com/Zaneris/passenger"
+      }
+    },
+    "stat-passenger": {
+      "type": "Stat",
+      "props": {
+        "value": "521",
+        "delta": "1.8k total"
+      }
+    },
+    "badge-csharp": {
+      "type": "Badge",
+      "props": {
+        "text": "C#"
+      }
+    },
+    "badge-accelerating-2": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "secondary"
+      }
+    },
+    "passenger-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Open-source .NET IDE with a built-in MCP server — exposes live editor state to AI agents without needing an external extension.",
+        "variant": "body"
+      }
+    },
+    "separator-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "web-apps-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "web-apps-heading",
+        "repo-rusty-teams"
+      ]
+    },
+    "web-apps-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Web/Apps",
+        "level": "h3"
+      }
+    },
+    "repo-rusty-teams": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "rusty-teams-header",
+        "rusty-teams-desc"
+      ]
+    },
+    "rusty-teams-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "rusty-teams-link",
+        "stat-rusty-teams",
+        "badge-rust",
+        "badge-accelerating-3"
+      ]
+    },
+    "rusty-teams-link": {
+      "type": "Link",
+      "props": {
+        "label": "danieldaeschle/rusty-teams",
+        "href": "https://github.com/danieldaeschle/rusty-teams"
+      }
+    },
+    "stat-rusty-teams": {
+      "type": "Stat",
+      "props": {
+        "value": "830",
+        "delta": "2.5k total"
+      }
+    },
+    "badge-rust": {
+      "type": "Badge",
+      "props": {
+        "text": "Rust"
+      }
+    },
+    "badge-accelerating-3": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "secondary"
+      }
+    },
+    "rusty-teams-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Rust-native Microsoft Teams client built from scratch — no Electron, no Chromium, just the protocol and native UI.",
+        "variant": "body"
+      }
+    },
+    "separator-4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "sources": {
+      "type": "Text",
+      "props": {
+        "text": "sources: trending=ok · gh_api=ok · kept 5/12",
+        "variant": "caption"
+      }
+    }
+  }
+}
