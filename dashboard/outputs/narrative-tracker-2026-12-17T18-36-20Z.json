@@ -1,0 +1,799 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Narrative Tracker — 2026-12-17",
+        "description": "Crypto market narratives, transitions, reflexivity alerts, and position management"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "section-transitions",
+        "sep-1",
+        "section-reflexivity",
+        "sep-2",
+        "section-positions",
+        "sep-3",
+        "section-map"
+      ]
+    },
+    "section-transitions": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "h-transitions",
+        "item-btc-promoted",
+        "item-base-promoted",
+        "item-ai-agents-promoted",
+        "item-ai-infra-new",
+        "item-quantum-demoted"
+      ]
+    },
+    "h-transitions": {
+      "type": "Heading",
+      "props": {
+        "text": "TRANSITIONS",
+        "level": "h2"
+      }
+    },
+    "item-btc-promoted": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-promoted-1",
+        "text-btc-transition",
+        "stats-btc",
+        "text-btc-detail"
+      ]
+    },
+    "badge-promoted-1": {
+      "type": "Badge",
+      "props": {
+        "text": "PROMOTED",
+        "variant": "secondary"
+      }
+    },
+    "text-btc-transition": {
+      "type": "Text",
+      "props": {
+        "text": "BTC Macro / Santa Rally: Fading → Rising",
+        "variant": "lead"
+      }
+    },
+    "stats-btc": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat-btc",
+        "stat-eth",
+        "stat-green"
+      ]
+    },
+    "stat-btc": {
+      "type": "Stat",
+      "props": {
+        "label": "BTC",
+        "value": "+7.6%",
+        "trend": "up"
+      }
+    },
+    "stat-eth": {
+      "type": "Stat",
+      "props": {
+        "label": "ETH",
+        "value": "+14.1%",
+        "trend": "up"
+      }
+    },
+    "stat-green": {
+      "type": "Stat",
+      "props": {
+        "label": "Market",
+        "value": "~95% green"
+      }
+    },
+    "text-btc-detail": {
+      "type": "Text",
+      "props": {
+        "text": "Overnight reversal: PEPE meme flow leading; no new macro catalyst (pure reflexive flip from Fear & Greed = 6)",
+        "variant": "caption"
+      }
+    },
+    "item-base-promoted": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-promoted-2",
+        "text-base-transition",
+        "text-base-detail"
+      ]
+    },
+    "badge-promoted-2": {
+      "type": "Badge",
+      "props": {
+        "text": "PROMOTED",
+        "variant": "secondary"
+      }
+    },
+    "text-base-transition": {
+      "type": "Text",
+      "props": {
+        "text": "Base MCP / AI-wallet-DeFi: Emerging → Rising",
+        "variant": "lead"
+      }
+    },
+    "text-base-detail": {
+      "type": "Text",
+      "props": {
+        "text": "\"Base AI Tokens Outperform Altcoin Market\" (The Defiant); x402 agent payment rebound; direct $BLUEAGENT/$BLOCKY signal",
+        "variant": "caption"
+      }
+    },
+    "item-ai-agents-promoted": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-promoted-3",
+        "text-ai-agents-transition",
+        "stat-ai-agents",
+        "text-ai-agents-detail"
+      ]
+    },
+    "badge-promoted-3": {
+      "type": "Badge",
+      "props": {
+        "text": "PROMOTED",
+        "variant": "secondary"
+      }
+    },
+    "text-ai-agents-transition": {
+      "type": "Text",
+      "props": {
+        "text": "AI Agents micropayments: Fading → Emerging",
+        "variant": "lead"
+      }
+    },
+    "stat-ai-agents": {
+      "type": "Stat",
+      "props": {
+        "label": "Coinbase x402",
+        "value": "~500K txn/wk"
+      }
+    },
+    "text-ai-agents-detail": {
+      "type": "Text",
+      "props": {
+        "text": "\"Agent payment systems gain traction\" (The Defiant); FADE called too early",
+        "variant": "caption"
+      }
+    },
+    "item-ai-infra-new": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-new",
+        "text-ai-infra-title",
+        "text-ai-infra-detail"
+      ]
+    },
+    "badge-new": {
+      "type": "Badge",
+      "props": {
+        "text": "NEW",
+        "variant": "outline"
+      }
+    },
+    "text-ai-infra-title": {
+      "type": "Text",
+      "props": {
+        "text": "AI Infra > Agent Token Rotation",
+        "variant": "lead"
+      }
+    },
+    "text-ai-infra-detail": {
+      "type": "Text",
+      "props": {
+        "text": "Infrastructure outperforming pure agent tokens; FXStreet: AI booming but AI crypto tokens missing rally; The Defiant: infra > agents > memecoins",
+        "variant": "caption"
+      }
+    },
+    "item-quantum-demoted": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-demoted",
+        "text-quantum-transition",
+        "stat-quantum",
+        "text-quantum-detail"
+      ]
+    },
+    "badge-demoted": {
+      "type": "Badge",
+      "props": {
+        "text": "DEMOTED",
+        "variant": "destructive"
+      }
+    },
+    "text-quantum-transition": {
+      "type": "Text",
+      "props": {
+        "text": "Quantum Crypto Scare (ETH): Emerging → Fading",
+        "variant": "lead"
+      }
+    },
+    "stat-quantum": {
+      "type": "Stat",
+      "props": {
+        "label": "ETH",
+        "value": "+14.1%",
+        "trend": "up"
+      }
+    },
+    "text-quantum-detail": {
+      "type": "Text",
+      "props": {
+        "text": "No new exploit, market not pricing quantum risk",
+        "variant": "caption"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-reflexivity": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "h-reflexivity",
+        "alert-btc-santa",
+        "alert-base-mcp-reflex"
+      ]
+    },
+    "h-reflexivity": {
+      "type": "Heading",
+      "props": {
+        "text": "REFLEXIVITY ALERT",
+        "level": "h2"
+      }
+    },
+    "alert-btc-santa": {
+      "type": "Alert",
+      "props": {
+        "title": "BTC Santa Rally",
+        "message": "Extreme-fear → risk-on within 24h, no new fundamental catalyst; PEPE +9.33% meme activation = reflexive flows ahead of fundamentals",
+        "type": "warning"
+      }
+    },
+    "alert-base-mcp-reflex": {
+      "type": "Alert",
+      "props": {
+        "title": "Base MCP / AI-wallet-DeFi",
+        "message": "\"Base AI Tokens Outperform\" framing during broad recovery sets up pump for $BLUEAGENT/$BLOCKY ecosystem",
+        "type": "warning"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-positions": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "h-positions",
+        "pos-btc",
+        "pos-stable",
+        "pos-agentic",
+        "pos-base-mcp",
+        "pos-ai-infra",
+        "pos-quantum-fade"
+      ]
+    },
+    "h-positions": {
+      "type": "Heading",
+      "props": {
+        "text": "POSITIONS",
+        "level": "h2"
+      }
+    },
+    "pos-btc": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-ride-btc",
+        "text-pos-btc-title",
+        "text-pos-btc-bull",
+        "text-pos-btc-bear"
+      ]
+    },
+    "badge-ride-btc": {
+      "type": "Badge",
+      "props": {
+        "text": "RIDE",
+        "variant": "secondary"
+      }
+    },
+    "text-pos-btc-title": {
+      "type": "Text",
+      "props": {
+        "text": "BTC Macro/Santa Rally",
+        "variant": "lead"
+      }
+    },
+    "text-pos-btc-bull": {
+      "type": "Text",
+      "props": {
+        "text": "Bull (4 ↑↑) — Strategy institutional bid, ETF inflows",
+        "variant": "body"
+      }
+    },
+    "text-pos-btc-bear": {
+      "type": "Text",
+      "props": {
+        "text": "Bear: DXY at Mar 2025 high, Fed hiking cycle",
+        "variant": "caption"
+      }
+    },
+    "pos-stable": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-ride-stable",
+        "text-pos-stable-title",
+        "text-pos-stable-bull",
+        "text-pos-stable-bear"
+      ]
+    },
+    "badge-ride-stable": {
+      "type": "Badge",
+      "props": {
+        "text": "RIDE",
+        "variant": "secondary"
+      }
+    },
+    "text-pos-stable-title": {
+      "type": "Text",
+      "props": {
+        "text": "Stablecoins/RWA",
+        "variant": "lead"
+      }
+    },
+    "text-pos-stable-bull": {
+      "type": "Text",
+      "props": {
+        "text": "Bull (4 ↑) — Russia USDT VAT exemption, EU Qivalis euro stablecoin, OCC GENIUS Act",
+        "variant": "body"
+      }
+    },
+    "text-pos-stable-bear": {
+      "type": "Text",
+      "props": {
+        "text": "Bear: CLARITY delayed, yield disputes",
+        "variant": "caption"
+      }
+    },
+    "pos-agentic": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-ride-agentic",
+        "text-pos-agentic-title",
+        "text-pos-agentic-bull",
+        "text-pos-agentic-bear"
+      ]
+    },
+    "badge-ride-agentic": {
+      "type": "Badge",
+      "props": {
+        "text": "RIDE",
+        "variant": "secondary"
+      }
+    },
+    "text-pos-agentic-title": {
+      "type": "Text",
+      "props": {
+        "text": "Agentic Trading",
+        "variant": "lead"
+      }
+    },
+    "text-pos-agentic-bull": {
+      "type": "Text",
+      "props": {
+        "text": "Bull (3 ↑) — Coinbase x402 500K txn/wk rebound, Bitrue 17.1% adoption",
+        "variant": "body"
+      }
+    },
+    "text-pos-agentic-bear": {
+      "type": "Text",
+      "props": {
+        "text": "Bear: value capture migrating to infra layer",
+        "variant": "caption"
+      }
+    },
+    "pos-base-mcp": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-frontrun-base",
+        "text-pos-base-title",
+        "text-pos-base-bull",
+        "text-pos-base-bear"
+      ]
+    },
+    "badge-frontrun-base": {
+      "type": "Badge",
+      "props": {
+        "text": "FRONT-RUN",
+        "variant": "outline"
+      }
+    },
+    "text-pos-base-title": {
+      "type": "Text",
+      "props": {
+        "text": "Base MCP/AI-wallet-DeFi",
+        "variant": "lead"
+      }
+    },
+    "text-pos-base-bull": {
+      "type": "Text",
+      "props": {
+        "text": "Bull (3 ↑) — The Defiant \"Base AI Tokens Outperform,\" 7 DeFi protocols, Armstrong AI-currency",
+        "variant": "body"
+      }
+    },
+    "text-pos-base-bear": {
+      "type": "Text",
+      "props": {
+        "text": "Bear: narrative outrunning measurable TVL",
+        "variant": "caption"
+      }
+    },
+    "pos-ai-infra": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-watch-aiinfra",
+        "text-pos-aiinfra-title",
+        "text-pos-aiinfra-mixed",
+        "text-pos-aiinfra-bear"
+      ]
+    },
+    "badge-watch-aiinfra": {
+      "type": "Badge",
+      "props": {
+        "text": "WATCH",
+        "variant": "outline"
+      }
+    },
+    "text-pos-aiinfra-title": {
+      "type": "Text",
+      "props": {
+        "text": "AI Infra > Agent Rotation",
+        "variant": "lead"
+      }
+    },
+    "text-pos-aiinfra-mixed": {
+      "type": "Text",
+      "props": {
+        "text": "Mixed (2 ↑) — infra capturing value vs agent tokens",
+        "variant": "body"
+      }
+    },
+    "text-pos-aiinfra-bear": {
+      "type": "Text",
+      "props": {
+        "text": "Bear: not yet a clean crypto-native trade",
+        "variant": "caption"
+      }
+    },
+    "pos-quantum-fade": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-fade-quantum",
+        "text-pos-quantum-title",
+        "text-pos-quantum-bear"
+      ]
+    },
+    "badge-fade-quantum": {
+      "type": "Badge",
+      "props": {
+        "text": "FADE",
+        "variant": "destructive"
+      }
+    },
+    "text-pos-quantum-title": {
+      "type": "Text",
+      "props": {
+        "text": "Quantum Crypto Scare ETH",
+        "variant": "lead"
+      }
+    },
+    "text-pos-quantum-bear": {
+      "type": "Text",
+      "props": {
+        "text": "Bear (2 ↓) — ETH +14.1%, scare deflating",
+        "variant": "caption"
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-map": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "h-map",
+        "map-rising",
+        "map-peak",
+        "map-emerging",
+        "map-fading"
+      ]
+    },
+    "h-map": {
+      "type": "Heading",
+      "props": {
+        "text": "MAP",
+        "level": "h2"
+      }
+    },
+    "map-rising": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-rising-label",
+        "rising-badges"
+      ]
+    },
+    "text-rising-label": {
+      "type": "Text",
+      "props": {
+        "text": "Rising",
+        "variant": "lead"
+      }
+    },
+    "rising-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-btc-macro",
+        "badge-base-mcp-rise",
+        "badge-agentic-trade",
+        "badge-crypto-infra"
+      ]
+    },
+    "badge-btc-macro": {
+      "type": "Badge",
+      "props": {
+        "text": "BTC Macro/Santa Rally"
+      }
+    },
+    "badge-base-mcp-rise": {
+      "type": "Badge",
+      "props": {
+        "text": "Base MCP/AI-wallet-DeFi"
+      }
+    },
+    "badge-agentic-trade": {
+      "type": "Badge",
+      "props": {
+        "text": "Agentic Trading"
+      }
+    },
+    "badge-crypto-infra": {
+      "type": "Badge",
+      "props": {
+        "text": "Crypto Infra"
+      }
+    },
+    "map-peak": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-peak-label",
+        "peak-badges"
+      ]
+    },
+    "text-peak-label": {
+      "type": "Text",
+      "props": {
+        "text": "Peak",
+        "variant": "lead"
+      }
+    },
+    "peak-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-stablecoins-rwa",
+        "badge-postquantum"
+      ]
+    },
+    "badge-stablecoins-rwa": {
+      "type": "Badge",
+      "props": {
+        "text": "Stablecoins/RWA"
+      }
+    },
+    "badge-postquantum": {
+      "type": "Badge",
+      "props": {
+        "text": "Post-Quantum Crypto"
+      }
+    },
+    "map-emerging": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-emerging-label",
+        "emerging-badges"
+      ]
+    },
+    "text-emerging-label": {
+      "type": "Text",
+      "props": {
+        "text": "Emerging",
+        "variant": "lead"
+      }
+    },
+    "emerging-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-ai-token-econ",
+        "badge-tokenized-debt",
+        "badge-ai-infra-rot",
+        "badge-crypto-hacks",
+        "badge-ai-agents-recover"
+      ]
+    },
+    "badge-ai-token-econ": {
+      "type": "Badge",
+      "props": {
+        "text": "AI Token Econ Compression"
+      }
+    },
+    "badge-tokenized-debt": {
+      "type": "Badge",
+      "props": {
+        "text": "Tokenized Debt"
+      }
+    },
+    "badge-ai-infra-rot": {
+      "type": "Badge",
+      "props": {
+        "text": "AI Infra Rotation"
+      }
+    },
+    "badge-crypto-hacks": {
+      "type": "Badge",
+      "props": {
+        "text": "Crypto Hacks 2026"
+      }
+    },
+    "badge-ai-agents-recover": {
+      "type": "Badge",
+      "props": {
+        "text": "AI Agents micropayments (recovering)"
+      }
+    },
+    "map-fading": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-fading-label",
+        "fading-badges"
+      ]
+    },
+    "text-fading-label": {
+      "type": "Text",
+      "props": {
+        "text": "Fading",
+        "variant": "lead"
+      }
+    },
+    "fading-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-quantum-scare-fade"
+      ]
+    },
+    "badge-quantum-scare-fade": {
+      "type": "Badge",
+      "props": {
+        "text": "Quantum Crypto Scare ETH"
+      }
+    }
+  }
+}
