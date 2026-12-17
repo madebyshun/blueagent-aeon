@@ -1,42 +1,36 @@
-*Token Movers — 2026-12-16 (evening)*
+*Token Movers — 2026-12-17*
 
-_Broad risk-off — ~72% of top non-stable coins red; BTC −3.5%, ETH −3.8%; median ~−1.8% across top 50; morning's recovery reversed hard._
+_Extreme risk-on rally — ~95% of non-stable top-100 green; BTC +7.6%, ETH +14.1%; median ~+9%; only isolated low-cap names in the red._
 
 *Top Winners (24h)*
-1. FF (Falcon Finance) — $0.04206  +13.9% / 7d −18.2% / 1h −6.1%  •  $33M / #164
-2. APEPE (Ape and Pepe) — $0.0000017  +10.0% / 7d +14.8% / 1h +0.6%  •  $18M / #102
-3. SENT (Sentient) — $0.02513  +9.8% / 7d +6.6% / 1h +1.9%  •  $17M / #150
-4. CARDS (Collector Crypt) — $0.1465  +9.0% / 7d +4.9% / 1h −3.5%  •  $4.2M / #187  [TRENDING+UP]
-5. ZBCN (Zebec Network) — $0.001454  +7.3% / 7d +5.1% / 1h −0.4%  •  $11M / #173
-6. GENIUS — $0.2568  +7.0% / 7d −6.5% / 1h +1.4%  •  $6.3M / #245
-7. FLOKI — $0.00001489  +6.9% / 7d +3.6% / 1h −2.0%  •  $27M / #174
-8. WIF (dogwifhat) — $0.1039  +5.2% / 7d −10.6% / 1h −0.9%  •  $37M / #220
-9. AKT (Akash Network) — $0.3624  +3.6% / 7d −12.3% / 1h −1.0%  •  $1.6M / #210
-10. KCS (KuCoin) — $2.80  +3.6% / 7d −41.0% / 1h −0.7%  •  $19M / #101
+1. FIL (Filecoin) — $0.4758  +25.8% / 7d +15.2% / 1h +8.3%  •  $78.3M / #101
+2. ENA (Ethena) — $0.1173  +21.2% / 7d +18.4% / 1h +0.2%  •  $393M / #49  [TRENDING+UP]
+3. LIT (Lighter) — $2.52  +17.7% / 7d +24.3% / 1h −0.8%  •  $54M / #83
+4. LDO (Lido DAO) — $0.2116  +17.7% / 7d +9.6% / 1h +2.5%  •  $19.2M / #156
+5. WLD (Worldcoin) — $0.2299  +17.5% / 7d +9.2% / 1h −0.6%  •  $276M / #69
+6. USELESS (Useless Coin) — $0.09037  +16.2% / 7d +11.3% / 1h 0.0%  •  $8.8M / #246
+7. ZRO (LayerZero) — $0.6965  +16.0% / 7d −1.7% / 1h +1.3%  •  $38.3M / #99
+8. FET (ASI Alliance) — $0.09127  +15.7% / 7d +2.4% / 1h +3.8%  •  $57.6M / #137
+9. MORPHO (Morpho) — $1.47  +15.5% / 7d +13.4% / 1h +0.8%  •  $16.8M / #63
+10. APT (Aptos) — $0.3552  +14.3% / 7d −0.9% / 1h +1.4%  •  $21.4M / #115
 
 *Top Losers (24h)*
-1. STRK (Starknet) — $0.03906  −12.1% / 7d −7.8% / 1h +0.8%  •  $269M / #112  [TRENDING+DOWN][CAPITULATION]
-2. STX (Stacks) — $0.1673  −9.3% / 7d −21.0% / 1h −0.9%  •  $11M / #110
-3. TRAC (OriginTrail) — $0.2088  −8.9% / 7d −3.0% / 1h +0.6%  •  $1.5M / #232
-4. S (Sonic) — $0.02379  −7.4% / 7d −5.1% / 1h −2.1%  •  $23M / #219
-5. NEAR (NEAR Protocol) — $2.22  −6.6% / 7d −22.5% / 1h +0.5%  •  $361M / #25  [TRENDING+DOWN]
-6. BEAM — $0.003461  −6.4% / 7d −1.6% / 1h +0.7%  •  $18M / #136
-7. NIGHT (Midnight) — $0.03234  −6.3% / 7d −27.0% / 1h −0.7%  •  $10M / #88
-8. PENDLE — $0.8148  −6.0% / 7d −17.3% / 1h −0.6%  •  $31M / #176  [TRENDING+DOWN]
-9. ICP (Internet Computer) — $1.36  −5.8% / 7d −13.3% / 1h +0.0%  •  $34M / #71
-10. CAP — $0.1198  −5.5% / 7d +29.4% / 1h −0.2%  •  $9.7M / #142
+1. CAP (Cap) — $0.08367  −30.7% / 7d −15.6% / 1h −3.1%  •  $48.1M / #189  [CAPITULATION]
+2. O (o1.exchange) — $0.8021  −30.4% / 7d +10.5% / 1h +2.6%  •  $73M / #191  [CAPITULATION]
+3. ZBCN (Zebec Network) — $0.001407  −6.6% / 7d +0.1% / 1h +0.7%  •  $9.5M / #179
+4. DBR (deBridge) — $0.01395  −4.2% / 7d +3.4% / 1h +0.2%  •  $1.75M / #245
 
 *Trending*
-1. BTC (Bitcoin) — #1, $43,799, 24h −3.6%
-2. SOL (Solana) — #7, $53.87, 24h −3.9%
-3. NEAR (NEAR Protocol) — #25, $2.22, 24h −7.0%  [TRENDING+DOWN]
-4. HYPE (Hyperliquid) — #10, $63.32, 24h −0.9%
-5. SUI (Sui) — #37, $0.527, 24h −3.3%
-6. TAO (Bittensor) — #42, $150.5, 24h +2.9%
-7. PENDLE — #176, $0.815, 24h −6.1%  [TRENDING+DOWN]
+1. BTC (Bitcoin) — #1, $46,116, +7.3%
+2. ETH (Ethereum) — #2, $1,496, +13.8%
+3. ENA (Ethena) — #49, $0.1174, +21.0%  [TRENDING+UP]
+4. SOL (Solana) — #7, $58.19, +8.5%
+5. VVV (Venice Token) — #56, $26.01, +9.2%
+6. STRK (Starknet) — #109, $0.04321, +9.6%  [TRENDING+UP]
+7. EIGEN (EigenCloud) — #270, $0.07214, +16.4%
 
 *Notable*
-• STRK: trending + −12.1% on 85% vol/mcap ratio — [CAPITULATION]; reversed from Dec 15 winner (+7.2%) and this morning's +11.4%
-• CARDS: trending + up 9% — only coin with search signal aligned with a win in today's selloff
-• NEAR: trending but down 6.6% / 7d −22.5% — deepening sell into search interest; top-25 cap
-• TRAC: −8.9% continuing reversal from yesterday's Dec 15 token pick (+14.6%)
+• ENA [TRENDING+UP]: reversed from −3.3% (Dec 16) to +21.2% today; trending #3 — watch for follow-through
+• O [CAPITULATION]: was #1 winner Dec 15 (+56%); now −30.4% with 57% vol/mcap — full reversal in 48h
+• CAP [CAPITULATION]: −30.7% on 37% vol/mcap; 7d −15.6% confirms sustained dump
+• INIT (Initia, rank #365, in trending): +42.3% — [PUMP-RISK] outside top-250, low-cap spike
