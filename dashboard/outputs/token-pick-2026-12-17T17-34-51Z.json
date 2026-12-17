@@ -1,0 +1,472 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Daily Pick — 2026-12-17"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "section-pepe",
+        "separator-1",
+        "section-market",
+        "separator-2",
+        "section-footer"
+      ]
+    },
+    "section-pepe": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-pepe",
+        "header-pepe",
+        "price-line",
+        "score-breakdown",
+        "catalyst-block",
+        "risk-pepe",
+        "comparison-block"
+      ]
+    },
+    "heading-pepe": {
+      "type": "Heading",
+      "props": {
+        "text": "Token: PEPE",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "header-pepe": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "badge-high-pepe",
+        "text-signal-pepe"
+      ]
+    },
+    "badge-high-pepe": {
+      "type": "Badge",
+      "props": {
+        "text": "HIGH",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "text-signal-pepe": {
+      "type": "Text",
+      "props": {
+        "text": "signal 9/10",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "price-line": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stat-price",
+        "stat-24h-change",
+        "stat-7d-change",
+        "stat-mcap",
+        "stat-vol",
+        "stat-vol-mcap"
+      ]
+    },
+    "stat-price": {
+      "type": "Stat",
+      "props": {
+        "label": "Price",
+        "value": "$0.00000386"
+      },
+      "children": []
+    },
+    "stat-24h-change": {
+      "type": "Stat",
+      "props": {
+        "label": "24h Change",
+        "value": "+9.33%",
+        "trend": "up"
+      },
+      "children": []
+    },
+    "stat-7d-change": {
+      "type": "Stat",
+      "props": {
+        "label": "7d Change",
+        "value": "+5.66%",
+        "trend": "up"
+      },
+      "children": []
+    },
+    "stat-mcap": {
+      "type": "Stat",
+      "props": {
+        "label": "Market Cap",
+        "value": "$1.62B"
+      },
+      "children": []
+    },
+    "stat-vol": {
+      "type": "Stat",
+      "props": {
+        "label": "24h Volume",
+        "value": "$418M"
+      },
+      "children": []
+    },
+    "stat-vol-mcap": {
+      "type": "Stat",
+      "props": {
+        "label": "Vol/Mcap Ratio",
+        "value": "0.258"
+      },
+      "children": []
+    },
+    "score-breakdown": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-score",
+        "text-score-detail"
+      ]
+    },
+    "heading-score": {
+      "type": "Heading",
+      "props": {
+        "text": "Score Breakdown",
+        "level": "h4"
+      },
+      "children": []
+    },
+    "text-score-detail": {
+      "type": "Text",
+      "props": {
+        "text": "[24h>0+1, 7d>0+1, both>5%+2, vol/mcap>=0.20+3, RS vs BTC&ETH+2] = 9/10",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "catalyst-block": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-catalyst",
+        "text-catalyst"
+      ]
+    },
+    "heading-catalyst": {
+      "type": "Heading",
+      "props": {
+        "text": "Catalyst",
+        "level": "h4"
+      },
+      "children": []
+    },
+    "text-catalyst": {
+      "type": "Text",
+      "props": {
+        "text": "Sharp broad-market reversal from this morning's risk-off (BTC +7.64%, ETH +14.15%) pulling inflows into large-cap meme coins; PEPE capturing outsized risk-on flow with highest vol/mcap ratio of any top-50 token",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "risk-pepe": {
+      "type": "Alert",
+      "props": {
+        "title": "Risk",
+        "message": "Zero fundamental driver — entirely sentiment momentum; BTC stalling near $46-47k resistance could trigger 2-3x faster drawdown than BTC itself",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "comparison-block": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-comparison",
+        "text-comparison"
+      ]
+    },
+    "heading-comparison": {
+      "type": "Heading",
+      "props": {
+        "text": "Vs Recent Picks",
+        "level": "h4"
+      },
+      "children": []
+    },
+    "text-comparison": {
+      "type": "Text",
+      "props": {
+        "text": "First time (ENA excluded: dedup, picked Dec 16)",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "section-market": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-market",
+        "header-market",
+        "market-question",
+        "market-odds",
+        "market-volume",
+        "resolution-date",
+        "fair-section",
+        "thesis-block",
+        "risk-market"
+      ]
+    },
+    "heading-market": {
+      "type": "Heading",
+      "props": {
+        "text": "Market",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "header-market": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "badge-high-market",
+        "text-edge"
+      ]
+    },
+    "badge-high-market": {
+      "type": "Badge",
+      "props": {
+        "text": "HIGH",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "text-edge": {
+      "type": "Text",
+      "props": {
+        "text": "edge 37pp",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "market-question": {
+      "type": "Text",
+      "props": {
+        "text": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "market-odds": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat-yes",
+        "stat-no"
+      ]
+    },
+    "stat-yes": {
+      "type": "Stat",
+      "props": {
+        "label": "YES",
+        "value": "82.5¢"
+      },
+      "children": []
+    },
+    "stat-no": {
+      "type": "Stat",
+      "props": {
+        "label": "NO",
+        "value": "17.5¢"
+      },
+      "children": []
+    },
+    "market-volume": {
+      "type": "Stat",
+      "props": {
+        "label": "24h Volume",
+        "value": "$687k"
+      },
+      "children": []
+    },
+    "resolution-date": {
+      "type": "Stat",
+      "props": {
+        "label": "Resolves",
+        "value": "2027-01-28"
+      },
+      "children": []
+    },
+    "fair-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-fair",
+        "stat-fair-yes",
+        "text-fair-inputs"
+      ]
+    },
+    "heading-fair": {
+      "type": "Heading",
+      "props": {
+        "text": "Fair Probability",
+        "level": "h4"
+      },
+      "children": []
+    },
+    "stat-fair-yes": {
+      "type": "Stat",
+      "props": {
+        "label": "Fair YES",
+        "value": "~45%"
+      },
+      "children": []
+    },
+    "text-fair-inputs": {
+      "type": "Text",
+      "props": {
+        "text": "Inputs: [Sept hike → Oct pause precedent], [dot plot: ~2 total hikes in all 2027, not front-loaded], [two-thirds survey: hike \"by March\" splits Jan/March probability]",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "thesis-block": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-thesis",
+        "text-thesis"
+      ]
+    },
+    "heading-thesis": {
+      "type": "Heading",
+      "props": {
+        "text": "Thesis",
+        "level": "h4"
+      },
+      "children": []
+    },
+    "text-thesis": {
+      "type": "Text",
+      "props": {
+        "text": "Buy NO — market prices 82.5% chance of consecutive January hike right after Dec 9 move, but Fed paused in October after the September hike; median dot plot only projects ~2 more hikes across all 7-8 2027 meetings (~25-29% per meeting baseline); January front-loading not signaled explicitly",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "risk-market": {
+      "type": "Alert",
+      "props": {
+        "title": "Risk",
+        "message": "Kevin Warsh (new chair) may be more hawkish than the dot plot suggests; hot December CPI (released early Jan) could force immediate action",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "separator-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "section-footer": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "sources-block",
+        "disclaimer"
+      ]
+    },
+    "sources-block": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-sources",
+        "text-sources"
+      ]
+    },
+    "heading-sources": {
+      "type": "Heading",
+      "props": {
+        "text": "Sources",
+        "level": "h4"
+      },
+      "children": []
+    },
+    "text-sources": {
+      "type": "Text",
+      "props": {
+        "text": "cg=ok, dex=fail, poly=ok",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "disclaimer": {
+      "type": "Alert",
+      "props": {
+        "title": "Disclaimer",
+        "message": "not financial advice — pattern-matching only",
+        "type": "info"
+      },
+      "children": []
+    }
+  }
+}

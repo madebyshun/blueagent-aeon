@@ -1,17 +1,17 @@
-*Daily Pick — 2026-12-16* (second run)
+*Daily Pick — 2026-12-17*
 
-*Token: ENA*  [HIGH]  signal 9/10
-Price: $0.101 (+0.2% 24h / +0.3% 7d) | mcap $1.4B | vol $290M (vol/mcap 0.21)
-Score breakdown: [trending+2, vol/mcap≥20%+3, RS vs BTC/ETH 7d+2, 24h>0+1, 7d>0+1] = 9/10
-Catalyst: Tether announced strategic investment in Ethena Labs (Dec 8) — Tether holds option on 3% of ENA supply, expanding USDe distribution through Tether's global network
-Risk: USDe at $4.75B, well below $7.5B threshold needed to trigger 95%-revenue buybacks; Tether deal is an option, not a completed stake
-Vs recent picks: last picked several weeks ago — Tether deal is new named catalyst
+*Token: PEPE*  [HIGH]  signal 9/10
+Price: $0.00000386 (+9.33% 24h / +5.66% 7d) | mcap $1.62B | vol $418M (vol/mcap 0.258)
+Score breakdown: [24h>0+1, 7d>0+1, both>5%+2, vol/mcap>=0.20+3, RS vs BTC&ETH+2] = 9/10
+Catalyst: Sharp broad-market reversal from this morning's risk-off (BTC +7.64%, ETH +14.15%) pulling inflows into large-cap meme coins; PEPE capturing outsized risk-on flow with highest vol/mcap ratio of any top-50 token
+Risk: Zero fundamental driver — entirely sentiment momentum; BTC stalling near $46-47k resistance could trigger 2-3x faster drawdown than BTC itself
+Vs recent picks: First time (ENA excluded: dedup, picked Dec 16)
 
-*Market: "Will David Lisnard win the 2027 French presidential election?"*  [MEDIUM]  edge 7pp
-Current: YES 35.4¢ / NO 64.6¢ | 24h vol $404K | resolves: 2027-04-18
-Fair YES: ~28% (inputs: Odoxa Dec 8 — beats Le Pen 53-47 in runoff; Ifop Dec 10 — 2nd in first round; first-round absolute % surged from 1.3% Oct to 2nd but ceiling unconfirmed)
-Thesis: market overcorrected on the Dec surge — 35% implies a runoff is near-certain, but Lisnard's first-round share is still unconfirmed at levels that guarantee top-2; NO has edge
-Risk: Jan 2027 poll confirming Lisnard at 20%+ first round invalidates the NO thesis fast
+*Market: "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?"*  [HIGH]  edge 37pp
+Current: YES 82.5¢ / NO 17.5¢ | 24h vol $687k | resolves: 2027-01-28
+Fair YES: ~45% (inputs: [Sept hike → Oct pause precedent], [dot plot: ~2 total hikes in all 2027, not front-loaded], [two-thirds survey: hike "by March" splits Jan/March probability])
+Thesis: Buy NO — market prices 82.5% chance of consecutive January hike right after Dec 9 move, but Fed paused in October after the September hike; median dot plot only projects ~2 more hikes across all 7-8 2027 meetings (~25-29% per meeting baseline); January front-loading not signaled explicitly
+Risk: Kevin Warsh (new chair) may be more hawkish than the dot plot suggests; hot December CPI (released early Jan) could force immediate action
 
-sources: cg=ok, dex=skip, poly=ok
+sources: cg=ok, dex=fail, poly=ok
 not financial advice — pattern-matching only
