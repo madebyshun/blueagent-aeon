@@ -1,25 +1,19 @@
-*GitHub Trending — 2026-12-16*
+*GitHub Trending — 2026-12-17*
 
-*Top pick* — [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
-Autonomous AI red-team agents are becoming real products — 2,615 stars in one day signals the security community is paying serious attention.
+*Top pick* — [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
+Pushed today, 1,270 stars — the community's reference for structured agentic engineering with Claude; moves beyond vibe coding into real CLAUDE.md patterns and agent-loop architecture.
 
 *AI/ML*
-• [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — ★ 2,615 today (17k total) · Python · [RETURNING]
-Chains recon, exploit selection, and post-exploit steps without human input — Claude/GPT-4o-backed end-to-end red team loop.
-
-• [openai/plugins](https://github.com/openai/plugins) — ★ 621 today (9.9k total) · JavaScript · [RETURNING]
-OpenAI's growing agent-plugin marketplace — 450+ community PRs, Dec 14 added Daybreak security skills and Stack Overflow for Agents.
+• [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) — ★ 242 today (5.8k total) · Python · [RETURNING]
+Google's official skills collection pushed today — Gemini adopting the same convention that sent obra/superpowers and mattpocock/skills to 340K+ stars this week.
 
 *Devtools*
-• [mattpocock/skills](https://github.com/mattpocock/skills) — ★ 1,313 today (349k total) · Shell · [ACCELERATING]
-Matt Pocock's production-grade Claude Code slash-commands from his .agents dir — real prompts for real engineering workflows.
+• [aquasecurity/trivy](https://github.com/aquasecurity/trivy) — ★ 366 today (40.9k total) · Go · [RETURNING]
+One scanner for CVEs, secrets, misconfigs, and SBOMs — the unified approach now default in container CI compliance pipelines; pushed today.
 
-• [Zaneris/passenger](https://github.com/Zaneris/passenger) — ★ 521 today (1.8k total) · C# · [ACCELERATING]
-Open-source .NET IDE with a built-in MCP server — exposes live editor state to AI agents without needing an external extension.
-
-*Web/Apps*
-• [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) — ★ 830 today (2.5k total) · Rust · [ACCELERATING]
-Rust-native Microsoft Teams client built from scratch — no Electron, no Chromium, just the protocol and native UI.
+*Other*
+• [commaai/openpilot](https://github.com/commaai/openpilot) — ★ 264 today (65k total) · Python · [RETURNING]
+Reframed as a robotics OS for 300+ production vehicles — the open-source alternative to closed ADAS like Tesla FSD; active update today.
 
 ---
-sources: trending=ok · gh_api=ok · kept 5/12
+sources: trending=ok · gh_api=ok · kept 4/11

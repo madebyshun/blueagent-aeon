@@ -1,0 +1,326 @@
+{
+  "root": "card_main",
+  "state": {},
+  "elements": {
+    "card_main": {
+      "type": "Card",
+      "props": {
+        "title": "GitHub Trending — 2026-12-17"
+      },
+      "children": [
+        "stack_main"
+      ]
+    },
+    "stack_main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "top_pick_section",
+        "sep1",
+        "ai_ml_section",
+        "sep2",
+        "devtools_section",
+        "sep3",
+        "other_section",
+        "sep4",
+        "footer"
+      ]
+    },
+    "top_pick_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "top_pick_label",
+        "top_pick_link",
+        "top_pick_desc",
+        "top_pick_stat"
+      ]
+    },
+    "top_pick_label": {
+      "type": "Text",
+      "props": {
+        "text": "Top pick",
+        "variant": "lead"
+      }
+    },
+    "top_pick_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "shanraisshan/claude-code-best-practice",
+        "href": "https://github.com/shanraisshan/claude-code-best-practice"
+      }
+    },
+    "top_pick_desc": {
+      "type": "Text",
+      "props": {
+        "text": "Pushed today, the community's reference for structured agentic engineering with Claude; moves beyond vibe coding into real CLAUDE.md patterns and agent-loop architecture."
+      }
+    },
+    "top_pick_stat": {
+      "type": "Stat",
+      "props": {
+        "value": "1,270",
+        "label": "stars"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "ai_ml_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "ai_ml_heading",
+        "ai_ml_item"
+      ]
+    },
+    "ai_ml_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "AI/ML",
+        "level": "h3"
+      }
+    },
+    "ai_ml_item": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ai_ml_link",
+        "ai_ml_desc",
+        "ai_ml_badges"
+      ]
+    },
+    "ai_ml_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "google-gemini/gemini-skills",
+        "href": "https://github.com/google-gemini/gemini-skills"
+      }
+    },
+    "ai_ml_desc": {
+      "type": "Text",
+      "props": {
+        "text": "Google's official skills collection pushed today — Gemini adopting the same convention that sent obra/superpowers and mattpocock/skills to 340K+ stars this week."
+      }
+    },
+    "ai_ml_badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "ai_ml_badge1",
+        "ai_ml_badge2",
+        "ai_ml_badge3"
+      ]
+    },
+    "ai_ml_badge1": {
+      "type": "Badge",
+      "props": {
+        "text": "★ 242 today (5.8k total)"
+      }
+    },
+    "ai_ml_badge2": {
+      "type": "Badge",
+      "props": {
+        "text": "Python"
+      }
+    },
+    "ai_ml_badge3": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "secondary"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "devtools_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "devtools_heading",
+        "devtools_item"
+      ]
+    },
+    "devtools_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Devtools",
+        "level": "h3"
+      }
+    },
+    "devtools_item": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "devtools_link",
+        "devtools_desc",
+        "devtools_badges"
+      ]
+    },
+    "devtools_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "aquasecurity/trivy",
+        "href": "https://github.com/aquasecurity/trivy"
+      }
+    },
+    "devtools_desc": {
+      "type": "Text",
+      "props": {
+        "text": "One scanner for CVEs, secrets, misconfigs, and SBOMs — the unified approach now default in container CI compliance pipelines; pushed today."
+      }
+    },
+    "devtools_badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "devtools_badge1",
+        "devtools_badge2",
+        "devtools_badge3"
+      ]
+    },
+    "devtools_badge1": {
+      "type": "Badge",
+      "props": {
+        "text": "★ 366 today (40.9k total)"
+      }
+    },
+    "devtools_badge2": {
+      "type": "Badge",
+      "props": {
+        "text": "Go"
+      }
+    },
+    "devtools_badge3": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "secondary"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "other_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "other_heading",
+        "other_item"
+      ]
+    },
+    "other_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Other",
+        "level": "h3"
+      }
+    },
+    "other_item": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "other_link",
+        "other_desc",
+        "other_badges"
+      ]
+    },
+    "other_link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "commaai/openpilot",
+        "href": "https://github.com/commaai/openpilot"
+      }
+    },
+    "other_desc": {
+      "type": "Text",
+      "props": {
+        "text": "Reframed as a robotics OS for 300+ production vehicles — the open-source alternative to closed ADAS like Tesla FSD; active update today."
+      }
+    },
+    "other_badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "other_badge1",
+        "other_badge2",
+        "other_badge3"
+      ]
+    },
+    "other_badge1": {
+      "type": "Badge",
+      "props": {
+        "text": "★ 264 today (65k total)"
+      }
+    },
+    "other_badge2": {
+      "type": "Badge",
+      "props": {
+        "text": "Python"
+      }
+    },
+    "other_badge3": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "secondary"
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "footer": {
+      "type": "Text",
+      "props": {
+        "text": "sources: trending=ok · gh_api=ok · kept 4/11",
+        "variant": "caption"
+      }
+    }
+  }
+}
