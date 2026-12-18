@@ -1,0 +1,260 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Morning Brief — 2026-12-18",
+        "description": "Daily briefing"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "focus-section",
+        "sep1",
+        "yesterday-section",
+        "sep2",
+        "running-section"
+      ]
+    },
+    "focus-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "focus-heading",
+        "focus-items"
+      ]
+    },
+    "focus-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Focus today",
+        "level": "h2"
+      }
+    },
+    "focus-items": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "focus-1",
+        "focus-2",
+        "focus-3"
+      ]
+    },
+    "focus-1": {
+      "type": "Alert",
+      "props": {
+        "title": "CISA KEV Dec 20 patch deadline",
+        "message": "2 days remaining; Drupal JSON:API + Barracuda ESG RCE in KEV",
+        "type": "warning"
+      }
+    },
+    "focus-2": {
+      "type": "Alert",
+      "props": {
+        "title": "deal-flow skill degraded",
+        "message": "55% success rate — lowest skill; root cause unknown, losing signal daily",
+        "type": "error"
+      }
+    },
+    "focus-3": {
+      "type": "Alert",
+      "props": {
+        "title": "xAI 403 / narrative-tracker",
+        "message": "Day 9+ degraded; restore requires xAI credits purchase",
+        "type": "error"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "yesterday-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "yesterday-heading",
+        "yesterday-items"
+      ]
+    },
+    "yesterday-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Since yesterday",
+        "level": "h2"
+      }
+    },
+    "yesterday-items": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "yesterday-market",
+        "yesterday-security",
+        "yesterday-narrative"
+      ]
+    },
+    "yesterday-market": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-market",
+        "market-stats"
+      ]
+    },
+    "text-market": {
+      "type": "Text",
+      "props": {
+        "text": "Market: extreme risk-on rally — ~95% green",
+        "variant": "lead"
+      }
+    },
+    "market-stats": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "stat-btc",
+        "stat-eth",
+        "stat-pepe"
+      ]
+    },
+    "stat-btc": {
+      "type": "Stat",
+      "props": {
+        "label": "BTC",
+        "value": "+7.6%",
+        "trend": "up"
+      }
+    },
+    "stat-eth": {
+      "type": "Stat",
+      "props": {
+        "label": "ETH",
+        "value": "+14.1%",
+        "trend": "up"
+      }
+    },
+    "stat-pepe": {
+      "type": "Stat",
+      "props": {
+        "label": "PEPE top pick",
+        "value": "9/10"
+      }
+    },
+    "yesterday-security": {
+      "type": "Text",
+      "props": {
+        "text": "security-digest: notification queued to .pending-notify (./notify blocked in sandbox)",
+        "variant": "body"
+      }
+    },
+    "yesterday-narrative": {
+      "type": "Text",
+      "props": {
+        "text": "narrative-tracker: 5 transitions; BTC Santa Rally FADE→RIDE, Base MCP upgraded to Rising",
+        "variant": "body"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "running-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "running-heading",
+        "running-items"
+      ]
+    },
+    "running-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Running today",
+        "level": "h2"
+      }
+    },
+    "running-items": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "task-1",
+        "task-2",
+        "task-3",
+        "task-4",
+        "task-5"
+      ]
+    },
+    "task-1": {
+      "type": "Badge",
+      "props": {
+        "text": "github-monitor @ 09:00 UTC",
+        "variant": "outline"
+      }
+    },
+    "task-2": {
+      "type": "Badge",
+      "props": {
+        "text": "token-movers @ 12:00 UTC",
+        "variant": "outline"
+      }
+    },
+    "task-3": {
+      "type": "Badge",
+      "props": {
+        "text": "token-pick @ 12:00 UTC",
+        "variant": "outline"
+      }
+    },
+    "task-4": {
+      "type": "Badge",
+      "props": {
+        "text": "narrative-tracker @ 13:30 UTC",
+        "variant": "outline"
+      }
+    },
+    "task-5": {
+      "type": "Badge",
+      "props": {
+        "text": "heartbeat @ 08:00 / 14:00 / 20:00 UTC",
+        "variant": "outline"
+      }
+    }
+  }
+}
