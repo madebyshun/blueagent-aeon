@@ -1,0 +1,447 @@
+{
+  "root": "main-card",
+  "state": {},
+  "elements": {
+    "main-card": {
+      "type": "Card",
+      "props": {
+        "title": "Token Movers — 2026-12-18",
+        "description": "Post-rally cooling — 38% of top-100 non-stables green, median top-50 near flat (−0.3%); consolidating after yesterday's extreme risk-on surge."
+      },
+      "children": [
+        "summary-text",
+        "sep1",
+        "winners-section",
+        "sep2",
+        "losers-section",
+        "sep3",
+        "trending-section",
+        "sep4",
+        "notable-section"
+      ]
+    },
+    "summary-text": {
+      "type": "Text",
+      "props": {
+        "text": "Post-rally cooling — 38% of top-100 non-stables green, median top-50 near flat (−0.3%); consolidating after yesterday's extreme risk-on surge.",
+        "variant": "lead"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "winners-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "winners-heading",
+        "winners-table"
+      ]
+    },
+    "winners-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Top Winners (24h)",
+        "level": "h2"
+      }
+    },
+    "winners-table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Token",
+          "Price",
+          "24h",
+          "7d",
+          "1h",
+          "Volume/Rank",
+          "Tags"
+        ],
+        "rows": [
+          [
+            "ICNT (Impossible Cloud)",
+            "$0.5299",
+            "+19.4%",
+            "+114%",
+            "+1.1%",
+            "$18M / #184",
+            "BREAKOUT"
+          ],
+          [
+            "FF (Falcon Finance)",
+            "$0.05185",
+            "+13.6%",
+            "+12.0%",
+            "−4.4%",
+            "$27M / #148",
+            ""
+          ],
+          [
+            "MON (Monad)",
+            "$0.008681",
+            "+11.5%",
+            "+34.8%",
+            "+3.3%",
+            "$46M / #133",
+            "TRENDING+UP"
+          ],
+          [
+            "CAP (Cap)",
+            "$0.09186",
+            "+10.6%",
+            "−30.0%",
+            "−0.1%",
+            "$84M / #177",
+            ""
+          ],
+          [
+            "VVV (Venice Token)",
+            "$28.27",
+            "+8.8%",
+            "+27.0%",
+            "+1.6%",
+            "$46M / #54",
+            "TRENDING+UP"
+          ],
+          [
+            "SKY (Sky)",
+            "$0.04683",
+            "+7.2%",
+            "+18.3%",
+            "+0.5%",
+            "$28M / #62",
+            ""
+          ],
+          [
+            "ALGO (Algorand)",
+            "$0.1046",
+            "+4.2%",
+            "+0.9%",
+            "−0.6%",
+            "$75M / #67",
+            ""
+          ],
+          [
+            "PUMP (Pump.fun)",
+            "$0.002661",
+            "+4.1%",
+            "+14.9%",
+            "+1.1%",
+            "$70M / #68",
+            ""
+          ],
+          [
+            "LINK (Chainlink)",
+            "$7.79",
+            "+2.6%",
+            "+10.3%",
+            "+0.2%",
+            "$184M / #16",
+            "MAJOR"
+          ],
+          [
+            "AAVE",
+            "$95.71",
+            "+2.2%",
+            "+6.9%",
+            "+1.7%",
+            "$118M / #52",
+            ""
+          ]
+        ]
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "losers-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "losers-heading",
+        "losers-table"
+      ]
+    },
+    "losers-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Top Losers (24h)",
+        "level": "h2"
+      }
+    },
+    "losers-table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Token",
+          "Price",
+          "24h",
+          "7d",
+          "1h",
+          "Volume/Rank",
+          "Tags"
+        ],
+        "rows": [
+          [
+            "DCR (Decred)",
+            "$7.48",
+            "−13.2%",
+            "−20.2%",
+            "+3.9%",
+            "$1.8M / #185",
+            ""
+          ],
+          [
+            "BR (Bedrock)",
+            "$0.3468",
+            "−9.9%",
+            "+34.6%",
+            "−1.6%",
+            "$3.8M / #221",
+            ""
+          ],
+          [
+            "FIL (Filecoin)",
+            "$0.4345",
+            "−6.2%",
+            "+9.5%",
+            "+1.5%",
+            "$84M / #103",
+            ""
+          ],
+          [
+            "MNT (Mantle)",
+            "$0.1947",
+            "−4.4%",
+            "−21.7%",
+            "+0.6%",
+            "$52M / #81",
+            ""
+          ],
+          [
+            "BCH (Bitcoin Cash)",
+            "$178.0",
+            "−3.6%",
+            "−3.4%",
+            "+0.5%",
+            "$89M / #22",
+            ""
+          ],
+          [
+            "FIGR (Figure Heloc)",
+            "$1.011",
+            "−3.6%",
+            "+0.9%",
+            "−0.3%",
+            "$378M / #8",
+            "MAJOR"
+          ],
+          [
+            "KCS (KuCoin)",
+            "$2.86",
+            "−3.3%",
+            "−35.4%",
+            "+0.3%",
+            "$2.0M / #101",
+            ""
+          ],
+          [
+            "XDC (XDC Network)",
+            "$0.02495",
+            "−3.1%",
+            "+4.2%",
+            "+0.1%",
+            "$3.3M / #94",
+            ""
+          ],
+          [
+            "INJ (Injective)",
+            "$4.87",
+            "−2.9%",
+            "−0.3%",
+            "+0.8%",
+            "$52M / #96",
+            ""
+          ],
+          [
+            "KAS (Kaspa)",
+            "$0.02193",
+            "−2.8%",
+            "−9.6%",
+            "+0.8%",
+            "$6.7M / #85",
+            ""
+          ]
+        ]
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "trending-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "trending-heading",
+        "trending-table"
+      ]
+    },
+    "trending-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Trending",
+        "level": "h2"
+      }
+    },
+    "trending-table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Token",
+          "Rank",
+          "Price",
+          "24h",
+          "Tags"
+        ],
+        "rows": [
+          [
+            "NATIX (NATIX Network)",
+            "#817",
+            "$0.000247",
+            "−5.5%",
+            ""
+          ],
+          [
+            "BTC (Bitcoin)",
+            "#1",
+            "$45,499",
+            "−0.5%",
+            ""
+          ],
+          [
+            "SOL (Solana)",
+            "#7",
+            "$56.94",
+            "−1.1%",
+            ""
+          ],
+          [
+            "TAO (Bittensor)",
+            "#41",
+            "$162.77",
+            "+1.3%",
+            ""
+          ],
+          [
+            "MON (Monad)",
+            "#133",
+            "$0.008722",
+            "+11.5%",
+            "TRENDING+UP"
+          ],
+          [
+            "PEAQ (peaq)",
+            "#402",
+            "$0.01714",
+            "−7.2%",
+            ""
+          ],
+          [
+            "VVV (Venice Token)",
+            "#54",
+            "$28.12",
+            "+8.1%",
+            "TRENDING+UP"
+          ]
+        ]
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "notable-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "notable-heading",
+        "notable-items"
+      ]
+    },
+    "notable-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Notable",
+        "level": "h2"
+      }
+    },
+    "notable-items": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "note1",
+        "note2",
+        "note3",
+        "note4"
+      ]
+    },
+    "note1": {
+      "type": "Alert",
+      "props": {
+        "title": "ICNT: +19% 24h on +114% 7d momentum",
+        "message": "[BREAKOUT] — sustained structural move not a flash pump",
+        "type": "success"
+      }
+    },
+    "note2": {
+      "type": "Alert",
+      "props": {
+        "title": "MON: trending #5 + +11.5% 24h + +34.8% 7d",
+        "message": "[TRENDING+UP] — strong ongoing momentum",
+        "type": "success"
+      }
+    },
+    "note3": {
+      "type": "Alert",
+      "props": {
+        "title": "FIL: #1 winner Dec 17 (+25.8%), now −6.2%",
+        "message": "Post-pump fade in progress",
+        "type": "warning"
+      }
+    },
+    "note4": {
+      "type": "Alert",
+      "props": {
+        "title": "CAP: bouncing +10.6% after −30.7% Dec 17 / −5.5% Dec 16",
+        "message": "Relief bounce, 7d still −30%",
+        "type": "info"
+      }
+    }
+  }
+}
