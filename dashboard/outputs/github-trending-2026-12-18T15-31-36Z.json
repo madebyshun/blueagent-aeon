@@ -1,0 +1,301 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "GitHub Trending — 2026-12-18"
+      },
+      "children": [
+        "top-pick-section",
+        "sep1",
+        "ai-section",
+        "sep2",
+        "infra-section",
+        "sep3",
+        "footer"
+      ]
+    },
+    "top-pick-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "top-pick-heading",
+        "top-pick-content"
+      ]
+    },
+    "top-pick-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Top pick",
+        "level": "h3"
+      }
+    },
+    "top-pick-content": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cinetic-link",
+        "cinetic-top-desc"
+      ]
+    },
+    "cinetic-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Leonxlnx/cinetic",
+        "href": "https://github.com/Leonxlnx/cinetic",
+        "source": "GitHub"
+      }
+    },
+    "cinetic-top-desc": {
+      "type": "Text",
+      "props": {
+        "text": "AI-guided cinematic video generation from code — a new creative surface area shipping out of nowhere, 768 stars in one day.",
+        "variant": "body"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "ai-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "ai-heading",
+        "ai-item-1"
+      ]
+    },
+    "ai-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "AI/ML",
+        "level": "h3"
+      }
+    },
+    "ai-item-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ai-item-1-header",
+        "ai-item-1-meta",
+        "ai-item-1-desc"
+      ]
+    },
+    "ai-item-1-header": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Leonxlnx/cinetic",
+        "href": "https://github.com/Leonxlnx/cinetic",
+        "source": "GitHub"
+      }
+    },
+    "ai-item-1-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "ai-stars-badge",
+        "ai-lang-badge",
+        "ai-status-badge"
+      ]
+    },
+    "ai-stars-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "★ 768 today (3.5k total)"
+      }
+    },
+    "ai-lang-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "TypeScript"
+      }
+    },
+    "ai-status-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "[ACCELERATING]",
+        "variant": "secondary"
+      }
+    },
+    "ai-item-1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Turns code into launch-ready cinematic videos via agent guidance — no design handoff, no Figma, just ship.",
+        "variant": "body"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "infra-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "infra-heading",
+        "infra-item-1",
+        "infra-item-2"
+      ]
+    },
+    "infra-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Infra",
+        "level": "h3"
+      }
+    },
+    "infra-item-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "infra-item-1-header",
+        "infra-item-1-meta",
+        "infra-item-1-desc"
+      ]
+    },
+    "infra-item-1-header": {
+      "type": "StoryLink",
+      "props": {
+        "title": "unitycatalog/unitycatalog",
+        "href": "https://github.com/unitycatalog/unitycatalog",
+        "source": "GitHub"
+      }
+    },
+    "infra-item-1-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "infra-stars-1",
+        "infra-lang-1",
+        "infra-status-1"
+      ]
+    },
+    "infra-stars-1": {
+      "type": "Badge",
+      "props": {
+        "text": "★ 137 today (3.8k total)"
+      }
+    },
+    "infra-lang-1": {
+      "type": "Badge",
+      "props": {
+        "text": "Java"
+      }
+    },
+    "infra-status-1": {
+      "type": "Badge",
+      "props": {
+        "text": "[RETURNING]",
+        "variant": "secondary"
+      }
+    },
+    "infra-item-1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Only open catalog spanning data + AI assets across Databricks, AWS, GCP, and Azure; pushed today suggesting a new release.",
+        "variant": "body"
+      }
+    },
+    "infra-item-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "infra-item-2-header",
+        "infra-item-2-meta",
+        "infra-item-2-desc"
+      ]
+    },
+    "infra-item-2-header": {
+      "type": "StoryLink",
+      "props": {
+        "title": "vllm-project/vllm-ascend",
+        "href": "https://github.com/vllm-project/vllm-ascend",
+        "source": "GitHub"
+      }
+    },
+    "infra-item-2-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "infra-stars-2",
+        "infra-lang-2",
+        "infra-status-2"
+      ]
+    },
+    "infra-stars-2": {
+      "type": "Badge",
+      "props": {
+        "text": "★ 136 today (3.5k total)"
+      }
+    },
+    "infra-lang-2": {
+      "type": "Badge",
+      "props": {
+        "text": "Python"
+      }
+    },
+    "infra-status-2": {
+      "type": "Badge",
+      "props": {
+        "text": "[RETURNING]",
+        "variant": "secondary"
+      }
+    },
+    "infra-item-2-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Brings vLLM's production inference stack to Huawei Ascend NPUs — open inference beyond the NVIDIA monoculture.",
+        "variant": "body"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "footer": {
+      "type": "Text",
+      "props": {
+        "text": "sources: trending=ok · gh_api=ok · kept 3/13",
+        "variant": "caption"
+      }
+    }
+  }
+}

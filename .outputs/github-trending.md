@@ -1,19 +1,18 @@
-*GitHub Trending — 2026-12-17*
+*GitHub Trending — 2026-12-18*
 
-*Top pick* — [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
-Pushed today, 1,270 stars — the community's reference for structured agentic engineering with Claude; moves beyond vibe coding into real CLAUDE.md patterns and agent-loop architecture.
+*Top pick* — [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
+AI-guided cinematic video generation from code — a new creative surface area shipping out of nowhere, 768 stars in one day.
 
 *AI/ML*
-• [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) — ★ 242 today (5.8k total) · Python · [RETURNING]
-Google's official skills collection pushed today — Gemini adopting the same convention that sent obra/superpowers and mattpocock/skills to 340K+ stars this week.
+• [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) — ★ 768 today (3.5k total) · TypeScript · [ACCELERATING]
+Turns code into launch-ready cinematic videos via agent guidance — no design handoff, no Figma, just ship.
 
-*Devtools*
-• [aquasecurity/trivy](https://github.com/aquasecurity/trivy) — ★ 366 today (40.9k total) · Go · [RETURNING]
-One scanner for CVEs, secrets, misconfigs, and SBOMs — the unified approach now default in container CI compliance pipelines; pushed today.
+*Infra*
+• [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog) — ★ 137 today (3.8k total) · Java · [RETURNING]
+Only open catalog spanning data + AI assets across Databricks, AWS, GCP, and Azure; pushed today suggesting a new release.
 
-*Other*
-• [commaai/openpilot](https://github.com/commaai/openpilot) — ★ 264 today (65k total) · Python · [RETURNING]
-Reframed as a robotics OS for 300+ production vehicles — the open-source alternative to closed ADAS like Tesla FSD; active update today.
+• [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) — ★ 136 today (3.5k total) · Python · [RETURNING]
+Brings vLLM's production inference stack to Huawei Ascend NPUs — open inference beyond the NVIDIA monoculture.
 
 ---
-sources: trending=ok · gh_api=ok · kept 4/11
+sources: trending=ok · gh_api=ok · kept 3/13
