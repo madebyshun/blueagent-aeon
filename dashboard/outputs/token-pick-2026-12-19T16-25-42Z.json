@@ -1,0 +1,287 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Daily Pick — 2026-12-19"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "section-strk",
+        "separator-1",
+        "section-xrp"
+      ]
+    },
+    "section-strk": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "header-strk",
+        "stat-signal",
+        "stat-price",
+        "text-price-change",
+        "row-mcap-vol",
+        "text-score-breakdown",
+        "text-catalyst",
+        "link-catalyst",
+        "alert-risk-strk",
+        "text-vs-recent"
+      ]
+    },
+    "header-strk": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "text-token-strk",
+        "badge-high"
+      ]
+    },
+    "text-token-strk": {
+      "type": "Text",
+      "props": {
+        "text": "Token: STRK",
+        "variant": "lead"
+      }
+    },
+    "badge-high": {
+      "type": "Badge",
+      "props": {
+        "text": "HIGH",
+        "variant": "destructive"
+      }
+    },
+    "stat-signal": {
+      "type": "Stat",
+      "props": {
+        "label": "Signal",
+        "value": "11/10",
+        "trend": "up"
+      }
+    },
+    "stat-price": {
+      "type": "Stat",
+      "props": {
+        "label": "Price",
+        "value": "$0.0455"
+      }
+    },
+    "text-price-change": {
+      "type": "Text",
+      "props": {
+        "text": "+9.6% 24h / +21.7% 7d",
+        "variant": "caption"
+      }
+    },
+    "row-mcap-vol": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "stat-mcap",
+        "stat-vol",
+        "stat-vol-ratio"
+      ]
+    },
+    "stat-mcap": {
+      "type": "Stat",
+      "props": {
+        "label": "Market Cap",
+        "value": "$368M"
+      }
+    },
+    "stat-vol": {
+      "type": "Stat",
+      "props": {
+        "label": "Volume",
+        "value": "$135M"
+      }
+    },
+    "stat-vol-ratio": {
+      "type": "Stat",
+      "props": {
+        "label": "Vol/Mcap",
+        "value": "0.37"
+      }
+    },
+    "text-score-breakdown": {
+      "type": "Text",
+      "props": {
+        "text": "Score breakdown: [24h>0 +1, 7d>0 +1, both>5% +2, trending +2, vol/mcap≥0.20 +3, RS vs BTC/ETH +2] = 11/10",
+        "variant": "caption"
+      }
+    },
+    "text-catalyst": {
+      "type": "Text",
+      "props": {
+        "text": "Catalyst: AI×quantum-resistance narrative rotating into ZK infrastructure — Starknet on-chain activity at multi-month highs following Layer 1 migration proposal discussion",
+        "variant": "body"
+      }
+    },
+    "link-catalyst": {
+      "type": "Link",
+      "props": {
+        "label": "The Defiant, Dec 2026",
+        "href": "https://thedefiant.io"
+      }
+    },
+    "alert-risk-strk": {
+      "type": "Alert",
+      "props": {
+        "title": "Risk",
+        "message": "Team and investor unlock overhang could suppress price if large holders sell into strength",
+        "type": "warning"
+      }
+    },
+    "text-vs-recent": {
+      "type": "Text",
+      "props": {
+        "text": "Vs recent picks: first time",
+        "variant": "muted"
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-xrp": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "header-xrp",
+        "row-odds",
+        "text-volume-resolve",
+        "text-fair-analysis",
+        "alert-thesis",
+        "text-recommendation",
+        "alert-risk-xrp",
+        "text-sources",
+        "text-disclaimer"
+      ]
+    },
+    "header-xrp": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "text-market-question",
+        "badge-medium"
+      ]
+    },
+    "text-market-question": {
+      "type": "Heading",
+      "props": {
+        "text": "Market: \"Will XRP reach $1.00 in December 2026?\"",
+        "level": "h3"
+      }
+    },
+    "badge-medium": {
+      "type": "Badge",
+      "props": {
+        "text": "MEDIUM edge 5pp",
+        "variant": "secondary"
+      }
+    },
+    "row-odds": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "stat-odds-yes",
+        "stat-odds-no"
+      ]
+    },
+    "stat-odds-yes": {
+      "type": "Stat",
+      "props": {
+        "label": "Current YES",
+        "value": "~17¢"
+      }
+    },
+    "stat-odds-no": {
+      "type": "Stat",
+      "props": {
+        "label": "Current NO",
+        "value": "~83¢"
+      }
+    },
+    "text-volume-resolve": {
+      "type": "Text",
+      "props": {
+        "text": "24h vol ~$74K | resolves: 2026-12-31",
+        "variant": "caption"
+      }
+    },
+    "text-fair-analysis": {
+      "type": "Text",
+      "props": {
+        "text": "Fair YES: ~12% | Inputs: XRP at $0.797 needs +25.5% gain; Fed Dec 2026 25bps hike confirmed (bearish macro); recovery from $0.657 low stalling vs BTC at $47K",
+        "variant": "body"
+      }
+    },
+    "alert-thesis": {
+      "type": "Alert",
+      "props": {
+        "title": "Thesis",
+        "message": "YES overpriced at 17% — insufficient runway for 25%+ XRP rally in 12 days under active Fed tightening",
+        "type": "info"
+      }
+    },
+    "text-recommendation": {
+      "type": "Badge",
+      "props": {
+        "text": "BUY NO",
+        "variant": "outline"
+      }
+    },
+    "alert-risk-xrp": {
+      "type": "Alert",
+      "props": {
+        "title": "Risk",
+        "message": "Year-end BTC relief rally could drag XRP above $1 via correlation",
+        "type": "warning"
+      }
+    },
+    "text-sources": {
+      "type": "Text",
+      "props": {
+        "text": "Sources: cg=ok, dex=fail, poly=ok",
+        "variant": "caption"
+      }
+    },
+    "text-disclaimer": {
+      "type": "Text",
+      "props": {
+        "text": "not financial advice — pattern-matching only",
+        "variant": "muted"
+      }
+    }
+  }
+}
