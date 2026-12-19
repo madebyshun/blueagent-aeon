@@ -1,0 +1,458 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "GitHub Trending — 2026-12-19"
+      },
+      "children": [
+        "top-pick-section",
+        "sep-1",
+        "ai-ml-section",
+        "sep-2",
+        "devtools-section",
+        "sep-3",
+        "infra-section",
+        "sep-4",
+        "web-section",
+        "sep-5",
+        "sources-text"
+      ]
+    },
+    "top-pick-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "top-pick-h",
+        "ds4-repo-top"
+      ]
+    },
+    "top-pick-h": {
+      "type": "Heading",
+      "props": {
+        "text": "Top pick",
+        "level": "h3"
+      }
+    },
+    "ds4-repo-top": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ds4-top-link",
+        "ds4-top-desc"
+      ]
+    },
+    "ds4-top-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "antirez/ds4",
+        "href": "https://github.com/antirez/ds4"
+      }
+    },
+    "ds4-top-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Redis creator Salvatore Sanfilippo is personally writing a pure-C inference engine for DeepSeek 4 — no Python, no bloat.",
+        "variant": "body"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "ai-ml-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "ai-ml-h",
+        "ai-ml-repos"
+      ]
+    },
+    "ai-ml-h": {
+      "type": "Heading",
+      "props": {
+        "text": "AI/ML",
+        "level": "h3"
+      }
+    },
+    "ai-ml-repos": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "gnm-repo",
+        "physicsnemo-repo"
+      ]
+    },
+    "gnm-repo": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "gnm-link",
+        "gnm-desc",
+        "gnm-badge"
+      ]
+    },
+    "gnm-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "google/GNM",
+        "href": "https://github.com/google/GNM",
+        "score": "★ 329 today (2.5K total) · Python"
+      }
+    },
+    "gnm-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Google's first parametric head model: adjustable shape, expression, and appearance via neural weights.",
+        "variant": "body"
+      }
+    },
+    "gnm-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "secondary"
+      }
+    },
+    "physicsnemo-repo": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "physicsnemo-link",
+        "physicsnemo-desc",
+        "physicsnemo-badge"
+      ]
+    },
+    "physicsnemo-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "NVIDIA/physicsnemo",
+        "href": "https://github.com/NVIDIA/physicsnemo",
+        "score": "★ 305 today (4K total) · Python"
+      }
+    },
+    "physicsnemo-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Trains ML models with PDE constraints — outputs obey conservation laws instead of overfitting to noisy sensor data.",
+        "variant": "body"
+      }
+    },
+    "physicsnemo-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "secondary"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "devtools-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "devtools-h",
+        "devtools-repos"
+      ]
+    },
+    "devtools-h": {
+      "type": "Heading",
+      "props": {
+        "text": "Devtools",
+        "level": "h3"
+      }
+    },
+    "devtools-repos": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "ds4-devtools-repo",
+        "hexstrike-repo"
+      ]
+    },
+    "ds4-devtools-repo": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ds4-devtools-link",
+        "ds4-devtools-desc",
+        "ds4-devtools-badge"
+      ]
+    },
+    "ds4-devtools-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "antirez/ds4",
+        "href": "https://github.com/antirez/ds4",
+        "score": "★ 75 today (24.8K total) · C"
+      }
+    },
+    "ds4-devtools-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Redis author's C inference engine for DeepSeek 4 Flash/Pro — Metal, CUDA, ROCm backends, no Python stack.",
+        "variant": "body"
+      }
+    },
+    "ds4-devtools-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "secondary"
+      }
+    },
+    "hexstrike-repo": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "hexstrike-link",
+        "hexstrike-desc",
+        "hexstrike-badge"
+      ]
+    },
+    "hexstrike-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "0x4m4/hexstrike-ai",
+        "href": "https://github.com/0x4m4/hexstrike-ai",
+        "score": "★ 654 today (15.5K total) · Python"
+      }
+    },
+    "hexstrike-desc": {
+      "type": "Text",
+      "props": {
+        "text": "MCP server wires 150+ pentesting tools into any LLM agent — Nmap, Burp, SQLmap via a single tool call.",
+        "variant": "body"
+      }
+    },
+    "hexstrike-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "secondary"
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "infra-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "infra-h",
+        "infra-repos"
+      ]
+    },
+    "infra-h": {
+      "type": "Heading",
+      "props": {
+        "text": "Infra",
+        "level": "h3"
+      }
+    },
+    "infra-repos": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "openhaystack-repo"
+      ]
+    },
+    "openhaystack-repo": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "openhaystack-link",
+        "openhaystack-desc",
+        "openhaystack-badge"
+      ]
+    },
+    "openhaystack-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "seemoo-lab/openhaystack",
+        "href": "https://github.com/seemoo-lab/openhaystack",
+        "score": "★ 245 today (14.8K total) · Swift"
+      }
+    },
+    "openhaystack-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Build AirTag-like trackers on any cheap BLE chip — no Apple hardware needed, works inside Find My's encrypted relay.",
+        "variant": "body"
+      }
+    },
+    "openhaystack-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "secondary"
+      }
+    },
+    "sep-4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "web-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "web-h",
+        "web-repos"
+      ]
+    },
+    "web-h": {
+      "type": "Heading",
+      "props": {
+        "text": "Web/Apps",
+        "level": "h3"
+      }
+    },
+    "web-repos": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "anarlog-repo",
+        "immich-repo"
+      ]
+    },
+    "anarlog-repo": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "anarlog-link",
+        "anarlog-desc",
+        "anarlog-badge"
+      ]
+    },
+    "anarlog-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "fastrepl/anarlog",
+        "href": "https://github.com/fastrepl/anarlog",
+        "score": "★ 598 today (10.9K total) · Rust"
+      }
+    },
+    "anarlog-desc": {
+      "type": "Text",
+      "props": {
+        "text": "BYOK Rust meeting notepad stores everything locally — no cloud upload, no subscription, zero ongoing cost.",
+        "variant": "body"
+      }
+    },
+    "anarlog-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "secondary"
+      }
+    },
+    "immich-repo": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "immich-link",
+        "immich-desc",
+        "immich-badge"
+      ]
+    },
+    "immich-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "immich-app/immich",
+        "href": "https://github.com/immich-app/immich",
+        "score": "★ 197 today (122K total) · TypeScript"
+      }
+    },
+    "immich-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Active Dec 19 release on the leading self-hosted Google Photos alternative — mobile sync, face recognition, full-text search.",
+        "variant": "body"
+      }
+    },
+    "immich-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "secondary"
+      }
+    },
+    "sep-5": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "sources-text": {
+      "type": "Text",
+      "props": {
+        "text": "sources: trending=ok · gh_api=ok · kept 7/14",
+        "variant": "caption"
+      }
+    }
+  }
+}
