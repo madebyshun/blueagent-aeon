@@ -1,0 +1,429 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "Token Movers",
+        "description": "Market snapshot for 2026-12-19"
+      },
+      "children": [
+        "summary-alert",
+        "sep1",
+        "winners-heading",
+        "winners-table",
+        "sep2",
+        "losers-heading",
+        "losers-table",
+        "sep3",
+        "trending-heading",
+        "trending-table",
+        "sep4",
+        "notable-heading",
+        "notable-stack"
+      ]
+    },
+    "summary-alert": {
+      "type": "Alert",
+      "props": {
+        "type": "info",
+        "message": "Broad risk-on — ~85% of top-100 non-stables green, BTC +4.6%, ETH +5.0%; median top-50 near +4–5%."
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "winners-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Top Winners (24h)",
+        "level": "h2"
+      }
+    },
+    "winners-table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Rank",
+          "Token",
+          "Price",
+          "24h%",
+          "7d%",
+          "1h%",
+          "Vol/Rank",
+          "Tags"
+        ],
+        "rows": [
+          [
+            "1",
+            "GNO (Gnosis)",
+            "$82.54",
+            "+24.4%",
+            "+12.7%",
+            "+20.9%",
+            "$4.3M/#135",
+            "TRENDING+UP"
+          ],
+          [
+            "2",
+            "MORPHO",
+            "$1.73",
+            "+17.7%",
+            "+34.5%",
+            "+1.8%",
+            "$28M/#58",
+            "BREAKOUT"
+          ],
+          [
+            "3",
+            "WLD (Worldcoin)",
+            "$0.259",
+            "+16.8%",
+            "+28.8%",
+            "+1.3%",
+            "$237M/#68",
+            "BREAKOUT"
+          ],
+          [
+            "4",
+            "USELESS",
+            "$0.102",
+            "+14.8%",
+            "+33.7%",
+            "−0.3%",
+            "$9.6M/#224",
+            ""
+          ],
+          [
+            "5",
+            "VIRTUAL (Virtuals Protocol)",
+            "$0.319",
+            "+14.8%",
+            "+22.6%",
+            "+0.4%",
+            "$60M/#142",
+            ""
+          ],
+          [
+            "6",
+            "AR (Arweave)",
+            "$2.18",
+            "+14.7%",
+            "+13.1%",
+            "+1.5%",
+            "$10M/#179",
+            ""
+          ],
+          [
+            "7",
+            "NIGHT (Midnight)",
+            "$0.0385",
+            "+13.5%",
+            "−1.6%",
+            "−0.3%",
+            "$18.6M/#83",
+            ""
+          ],
+          [
+            "8",
+            "TAO (Bittensor)",
+            "$181.64",
+            "+12.9%",
+            "",
+            "",
+            "#40",
+            "TRENDING+UP"
+          ],
+          [
+            "9",
+            "WLFI (World Liberty Fin.)",
+            "$0.007482",
+            "+12.0%",
+            "+13.1%",
+            "+3.5%",
+            "$31M/#152",
+            ""
+          ],
+          [
+            "10",
+            "VET (VeChain)",
+            "$0.004436",
+            "+11.8%",
+            "+12.6%",
+            "+1.1%",
+            "$8.9M/#104",
+            ""
+          ]
+        ]
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "losers-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Top Losers (24h)",
+        "level": "h2"
+      }
+    },
+    "losers-table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Rank",
+          "Token",
+          "Price",
+          "24h%",
+          "7d%",
+          "1h%",
+          "Vol/Rank",
+          "Tags"
+        ],
+        "rows": [
+          [
+            "1",
+            "O (o1.exchange)",
+            "$0.619",
+            "−22.7%",
+            "−11.7%",
+            "−0.1%",
+            "$108M/#233",
+            "CAPITULATION"
+          ],
+          [
+            "2",
+            "PIEVERSE",
+            "$3.66",
+            "−10.2%",
+            "−17.5%",
+            "+0.7%",
+            "$25M/#66",
+            ""
+          ],
+          [
+            "3",
+            "DGAI (DGrid AI)",
+            "$0.748",
+            "−5.5%",
+            "−11.7%",
+            "+1.0%",
+            "$20M/#195",
+            ""
+          ],
+          [
+            "4",
+            "PEARL",
+            "$1.53",
+            "−4.1%",
+            "−6.6%",
+            "−1.7%",
+            "$6M/#85",
+            ""
+          ],
+          [
+            "5",
+            "BR (Bedrock)",
+            "$0.338",
+            "−3.8%",
+            "+27.2%",
+            "+0.4%",
+            "$2.2M/#228",
+            ""
+          ],
+          [
+            "6",
+            "SOSO (SoSoValue)",
+            "$0.242",
+            "−2.7%",
+            "−10.0%",
+            "+0.2%",
+            "$5.9M/#247",
+            ""
+          ],
+          [
+            "7",
+            "PI (Pi Network)",
+            "$0.0521",
+            "−2.2%",
+            "−3.6%",
+            "+0.8%",
+            "$4.7M/#88",
+            ""
+          ],
+          [
+            "8",
+            "ICNT (Impossible Cloud)",
+            "$0.514",
+            "−1.8%",
+            "+109.7%",
+            "−0.8%",
+            "$14M/#189",
+            ""
+          ],
+          [
+            "9",
+            "BEAM",
+            "$0.003584",
+            "−1.8%",
+            "−0.3%",
+            "+0.4%",
+            "$5.4M/#145",
+            ""
+          ],
+          [
+            "10",
+            "NEXO",
+            "$0.517",
+            "−1.6%",
+            "−4.8%",
+            "",
+            "$2.2M/#92",
+            ""
+          ]
+        ]
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "trending-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Trending",
+        "level": "h2"
+      }
+    },
+    "trending-table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Rank",
+          "Token",
+          "Price",
+          "24h Change",
+          "Tags"
+        ],
+        "rows": [
+          [
+            "#824",
+            "NATIX (NATIX Network)",
+            "$0.000248",
+            "+0.4%",
+            ""
+          ],
+          [
+            "#7",
+            "SOL (Solana)",
+            "$60.20",
+            "+7.5%",
+            ""
+          ],
+          [
+            "#40",
+            "TAO (Bittensor)",
+            "$181.64",
+            "+12.9%",
+            "TRENDING+UP"
+          ],
+          [
+            "#1",
+            "BTC (Bitcoin)",
+            "$47,185",
+            "+4.6%",
+            "MAJOR"
+          ],
+          [
+            "#139",
+            "GNO (Gnosis)",
+            "$80.95",
+            "+21.9%",
+            "TRENDING+UP"
+          ],
+          [
+            "#34",
+            "SUI (Sui)",
+            "$0.601",
+            "+4.6%",
+            ""
+          ],
+          [
+            "#110",
+            "STRK (Starknet)",
+            "$0.0456",
+            "+9.5%",
+            ""
+          ]
+        ]
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "notable-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Notable",
+        "level": "h2"
+      }
+    },
+    "notable-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "notable-1",
+        "notable-2",
+        "notable-3",
+        "notable-4"
+      ]
+    },
+    "notable-1": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "title": "GNO: Trending momentum",
+        "message": "Trending + 1h spike +20.9% into +24.4% 24h — conviction buying on thin vol ($4.3M)"
+      }
+    },
+    "notable-2": {
+      "type": "Alert",
+      "props": {
+        "type": "success",
+        "title": "MORPHO + WLD: Dual breakout",
+        "message": "Sustained 7d runs (+34.5% / +28.8%); not flash pumps"
+      }
+    },
+    "notable-3": {
+      "type": "Alert",
+      "props": {
+        "type": "error",
+        "title": "O (o1.exchange): Capitulation",
+        "message": "−22.7% on $108M vol — [CAPITULATION]; vol > mcap, full liquidation event"
+      }
+    },
+    "notable-4": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "title": "ICNT: Post-pump fade",
+        "message": "Yesterday's #1 winner (+19.4%) now −1.8% — post-pump fade; 7d +109.7% cushion intact but unwinding"
+      }
+    }
+  }
+}
