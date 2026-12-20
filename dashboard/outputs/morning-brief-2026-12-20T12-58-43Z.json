@@ -1,0 +1,327 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Morning Brief — 2026-12-20"
+      },
+      "children": [
+        "focus-section",
+        "sep1",
+        "yesterday-section",
+        "sep2",
+        "watch-section",
+        "sep3",
+        "running-section"
+      ]
+    },
+    "focus-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "focus-heading",
+        "focus-item-1",
+        "focus-item-2",
+        "focus-item-3"
+      ]
+    },
+    "focus-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Focus today",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "focus-item-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "focus-1-name",
+        "focus-1-reason"
+      ]
+    },
+    "focus-1-name": {
+      "type": "Text",
+      "props": {
+        "text": "1. deal-flow skill",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "focus-1-reason": {
+      "type": "Text",
+      "props": {
+        "text": "why now: 0.55 success rate, Monday run 2 days away, fix window closing",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "focus-item-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "focus-2-name",
+        "focus-2-reason"
+      ]
+    },
+    "focus-2-name": {
+      "type": "Text",
+      "props": {
+        "text": "2. Base MCP / AI-wallet-DeFi",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "focus-2-reason": {
+      "type": "Text",
+      "props": {
+        "text": "why now: x402 skepticism surfaced, FRONT-RUN window still open",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "focus-item-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "focus-3-name",
+        "focus-3-reason"
+      ]
+    },
+    "focus-3-name": {
+      "type": "Text",
+      "props": {
+        "text": "3. xAI API credits",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "focus-3-reason": {
+      "type": "Text",
+      "props": {
+        "text": "why now: 11-day 403 streak degrading narrative-tracker daily",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "yesterday-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "yesterday-heading",
+        "yesterday-item-1",
+        "yesterday-item-2",
+        "yesterday-item-3",
+        "yesterday-item-4"
+      ]
+    },
+    "yesterday-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Since yesterday",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "yesterday-item-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "yesterday-1-text-part1",
+        "yesterday-1-badge",
+        "yesterday-1-text-part2"
+      ]
+    },
+    "yesterday-1-text-part1": {
+      "type": "Text",
+      "props": {
+        "text": "STRK picked #1 on AI×quantum-resistance; MORPHO",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "yesterday-1-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "BREAKOUT",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "yesterday-1-text-part2": {
+      "type": "Text",
+      "props": {
+        "text": "+17.7% / 7d +34.5%",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "yesterday-item-2": {
+      "type": "Text",
+      "props": {
+        "text": "BTC Santa Rally → FADE (Fed Dec 25bps hike confirmed); Base MCP FRONT-RUN deepened",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "yesterday-item-3": {
+      "type": "Text",
+      "props": {
+        "text": "Mitel MiCollab KEV cluster deadline tomorrow Dec 21 — 10 CVEs due",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "yesterday-item-4": {
+      "type": "Alert",
+      "props": {
+        "title": "CVE-2025-29927",
+        "message": "patch window closed (Dec 19 deadline passed)",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "watch-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "watch-heading",
+        "watch-item"
+      ]
+    },
+    "watch-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Watch",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "watch-item": {
+      "type": "Alert",
+      "props": {
+        "title": "Base x402 adoption",
+        "message": "barely moving; security researchers flagging agents as untrusted — challenges FRONT-RUN timeline on focus #2",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "running-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "running-heading",
+        "running-item-1",
+        "running-item-2",
+        "running-item-3",
+        "running-item-4",
+        "running-item-5",
+        "running-item-6"
+      ]
+    },
+    "running-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Running today",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "running-item-1": {
+      "type": "Text",
+      "props": {
+        "text": "heartbeat @ 08:00, 14:00, 20:00 UTC",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "running-item-2": {
+      "type": "Text",
+      "props": {
+        "text": "github-monitor @ 09:00 UTC",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "running-item-3": {
+      "type": "Text",
+      "props": {
+        "text": "token-movers @ 12:00 UTC",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "running-item-4": {
+      "type": "Text",
+      "props": {
+        "text": "token-pick @ 12:00 UTC",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "running-item-5": {
+      "type": "Text",
+      "props": {
+        "text": "narrative-tracker @ 13:30 UTC",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "running-item-6": {
+      "type": "Text",
+      "props": {
+        "text": "vuln-scanner @ 16:00 UTC",
+        "variant": "body"
+      },
+      "children": []
+    }
+  }
+}
