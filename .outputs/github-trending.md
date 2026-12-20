@@ -1,32 +1,24 @@
-*GitHub Trending — 2026-12-19*
+*GitHub Trending — 2026-12-20*
 
-*Top pick* — [antirez/ds4](https://github.com/antirez/ds4)
-Redis creator Salvatore Sanfilippo is personally writing a pure-C inference engine for DeepSeek 4 — no Python, no bloat.
+*Top pick* — [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)
+326 of its 641 lifetime stars arrived today — a 50% spike that signals a viral moment around MCP-native agent knowledge sharing with no vector DB.
 
 *AI/ML*
-• [google/GNM](https://github.com/google/GNM) — ★ 329 today (2.5K total) · Python · [RETURNING]
-Google's first parametric head model: adjustable shape, expression, and appearance via neural weights.
+• [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) — ★ 326 today (641 total) · JS · [RETURNING]
+MCP-native agent knowledge sharing with no vector DB — digest-pinned packages served locally, verifiable and offline.
 
-• [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) — ★ 305 today (4K total) · Python · [RETURNING]
-Trains ML models with PDE constraints — outputs obey conservation laws instead of overfitting to noisy sensor data.
+• [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) — ★ 656 today (131K total) · Python · [ACCELERATING]
+Local voice cloning and dubbing across 646 languages, no cloud required — broadest language coverage in a self-hosted voice tool.
+
+• [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) — ★ 94 today (23.2K total) · TypeScript · [RETURNING]
+Standardizes the agent-to-frontend wire protocol so any frontend can embed any agent without custom adapters.
 
 *Devtools*
-• [antirez/ds4](https://github.com/antirez/ds4) — ★ 75 today (24.8K total) · C · [ACCELERATING]
-Redis author's C inference engine for DeepSeek 4 Flash/Pro — Metal, CUDA, ROCm backends, no Python stack.
+• [1jehuang/jcode](https://github.com/1jehuang/jcode) — ★ 180 today (22.9K total) · Rust · [ACCELERATING]
+Rust-native multi-agent coding harness — memory-safe orchestration layer where Python-based agents introduce runtime risk.
 
-• [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) — ★ 654 today (15.5K total) · Python · [RETURNING]
-MCP server wires 150+ pentesting tools into any LLM agent — Nmap, Burp, SQLmap via a single tool call.
-
-*Infra*
-• [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack) — ★ 245 today (14.8K total) · Swift · [RETURNING]
-Build AirTag-like trackers on any cheap BLE chip — no Apple hardware needed, works inside Find My's encrypted relay.
-
-*Web/Apps*
-• [fastrepl/anarlog](https://github.com/fastrepl/anarlog) — ★ 598 today (10.9K total) · Rust · [RETURNING]
-BYOK Rust meeting notepad stores everything locally — no cloud upload, no subscription, zero ongoing cost.
-
-• [immich-app/immich](https://github.com/immich-app/immich) — ★ 197 today (122K total) · TypeScript · [ACCELERATING]
-Active Dec 19 release on the leading self-hosted Google Photos alternative — mobile sync, face recognition, full-text search.
+• [openhackai/OpenHack](https://github.com/openhackai/OpenHack) — ★ 512 today (2.5K total) · TypeScript · [RETURNING]
+Open-source pen testing harness that absorbed 512 stars in a single day — 20% of lifetime total; strong fresh-release signal.
 
 ---
-sources: trending=ok · gh_api=ok · kept 7/14
+sources: trending=ok · gh_api=ok · kept 5/14
