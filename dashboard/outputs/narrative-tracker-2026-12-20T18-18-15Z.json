@@ -1,0 +1,1118 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Narrative Tracker — 2026-12-20"
+      },
+      "children": [
+        "section-transitions",
+        "sep-1",
+        "section-reflexivity",
+        "sep-2",
+        "section-positions",
+        "sep-3",
+        "section-map"
+      ]
+    },
+    "section-transitions": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "heading-transitions",
+        "trans-new",
+        "trans-demoted",
+        "trans-watch"
+      ]
+    },
+    "heading-transitions": {
+      "type": "Heading",
+      "props": {
+        "text": "TRANSITIONS",
+        "level": "h2"
+      }
+    },
+    "trans-new": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "trans-new-header",
+        "trans-new-status",
+        "trans-new-details"
+      ]
+    },
+    "trans-new-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "badge-new",
+        "text-new-name"
+      ]
+    },
+    "badge-new": {
+      "type": "Badge",
+      "props": {
+        "text": "NEW",
+        "variant": "secondary"
+      }
+    },
+    "text-new-name": {
+      "type": "Heading",
+      "props": {
+        "text": "AI × Privacy Infra",
+        "level": "h3"
+      }
+    },
+    "trans-new-status": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-emerging",
+        "badge-new-trend",
+        "badge-new-sentiment"
+      ]
+    },
+    "badge-emerging": {
+      "type": "Badge",
+      "props": {
+        "text": "Emerging ↑↑",
+        "variant": "outline"
+      }
+    },
+    "badge-new-trend": {
+      "type": "Badge",
+      "props": {
+        "text": "↑↑",
+        "variant": "secondary"
+      }
+    },
+    "badge-new-sentiment": {
+      "type": "Badge",
+      "props": {
+        "text": "Bull",
+        "variant": "secondary"
+      }
+    },
+    "trans-new-details": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-new-d1",
+        "stat-new-venice",
+        "stat-new-burn",
+        "text-new-d2"
+      ]
+    },
+    "text-new-d1": {
+      "type": "Text",
+      "props": {
+        "text": "VVV #1 token-pick on \"AI×privacy narrative\""
+      }
+    },
+    "stat-new-venice": {
+      "type": "Stat",
+      "props": {
+        "label": "Venice Protocol YTD",
+        "value": "+3,000%",
+        "trend": "up"
+      }
+    },
+    "stat-new-burn": {
+      "type": "Stat",
+      "props": {
+        "label": "Monthly burn",
+        "value": "$535K"
+      }
+    },
+    "text-new-d2": {
+      "type": "Text",
+      "props": {
+        "text": "Voyage One $2.5M dev program"
+      }
+    },
+    "trans-demoted": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "trans-demoted-header",
+        "trans-demoted-status",
+        "trans-demoted-details"
+      ]
+    },
+    "trans-demoted-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "badge-demoted",
+        "text-demoted-name"
+      ]
+    },
+    "badge-demoted": {
+      "type": "Badge",
+      "props": {
+        "text": "DEMOTED",
+        "variant": "destructive"
+      }
+    },
+    "text-demoted-name": {
+      "type": "Heading",
+      "props": {
+        "text": "Base MCP / AI-wallet-DeFi",
+        "level": "h3"
+      }
+    },
+    "trans-demoted-status": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-demoted-change"
+      ]
+    },
+    "badge-demoted-change": {
+      "type": "Badge",
+      "props": {
+        "text": "FRONT-RUN → WATCH",
+        "variant": "outline"
+      }
+    },
+    "trans-demoted-details": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-demoted-d1",
+        "text-demoted-d2"
+      ]
+    },
+    "text-demoted-d1": {
+      "type": "Text",
+      "props": {
+        "text": "x402 adoption thin"
+      }
+    },
+    "text-demoted-d2": {
+      "type": "Text",
+      "props": {
+        "text": "agents flagged untrusted in flows (Dec 20 morning-brief)"
+      }
+    },
+    "trans-watch": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "trans-watch-header",
+        "trans-watch-details"
+      ]
+    },
+    "trans-watch-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "badge-watch-trans",
+        "text-watch-name"
+      ]
+    },
+    "badge-watch-trans": {
+      "type": "Badge",
+      "props": {
+        "text": "WATCH",
+        "variant": "outline"
+      }
+    },
+    "text-watch-name": {
+      "type": "Heading",
+      "props": {
+        "text": "Stablecoins / RWA",
+        "level": "h3"
+      }
+    },
+    "trans-watch-details": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stat-ondo",
+        "stat-wlfi",
+        "text-watch-d1"
+      ]
+    },
+    "stat-ondo": {
+      "type": "Stat",
+      "props": {
+        "label": "ONDO Dec 20",
+        "value": "−9.6%",
+        "trend": "down"
+      }
+    },
+    "stat-wlfi": {
+      "type": "Stat",
+      "props": {
+        "label": "WLFI Dec 20",
+        "value": "−7.9%",
+        "trend": "down"
+      }
+    },
+    "text-watch-d1": {
+      "type": "Text",
+      "props": {
+        "text": "tokens diverging from regulatory thesis"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-reflexivity": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "heading-reflexivity",
+        "reflex-item-1",
+        "reflex-item-2"
+      ]
+    },
+    "heading-reflexivity": {
+      "type": "Heading",
+      "props": {
+        "text": "REFLEXIVITY ALERT",
+        "level": "h2"
+      }
+    },
+    "reflex-item-1": {
+      "type": "Alert",
+      "props": {
+        "title": "VVV / AI×Privacy",
+        "message": "+3,000% YTD partly narrative-driven; \"AI×privacy\" branding in repeated token-picks amplifying price; no new fundamental catalyst Dec 20",
+        "type": "warning"
+      }
+    },
+    "reflex-item-2": {
+      "type": "Alert",
+      "props": {
+        "title": "SKYAI +50.9%/7d +142%",
+        "message": "no catalyst; pure pump mechanics — watch for capitulation (BTW −57.9% is the comp)",
+        "type": "warning"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-positions": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "heading-positions",
+        "pos-frontrun",
+        "pos-ride-1",
+        "pos-ride-2",
+        "pos-watch-1",
+        "pos-watch-2",
+        "pos-fade-1",
+        "pos-fade-2"
+      ]
+    },
+    "heading-positions": {
+      "type": "Heading",
+      "props": {
+        "text": "POSITIONS",
+        "level": "h2"
+      }
+    },
+    "pos-frontrun": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "pos-frontrun-header",
+        "pos-frontrun-badges",
+        "pos-frontrun-details"
+      ]
+    },
+    "pos-frontrun-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "badge-frontrun",
+        "text-pos-ai-privacy"
+      ]
+    },
+    "badge-frontrun": {
+      "type": "Badge",
+      "props": {
+        "text": "FRONT-RUN",
+        "variant": "secondary"
+      }
+    },
+    "text-pos-ai-privacy": {
+      "type": "Heading",
+      "props": {
+        "text": "AI × Privacy Infra",
+        "level": "h3"
+      }
+    },
+    "pos-frontrun-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-pos-rank-2",
+        "badge-pos-trend-up2",
+        "badge-pos-bull-1"
+      ]
+    },
+    "badge-pos-rank-2": {
+      "type": "Badge",
+      "props": {
+        "text": "Rank 2",
+        "variant": "outline"
+      }
+    },
+    "badge-pos-trend-up2": {
+      "type": "Badge",
+      "props": {
+        "text": "↑↑",
+        "variant": "secondary"
+      }
+    },
+    "badge-pos-bull-1": {
+      "type": "Badge",
+      "props": {
+        "text": "Bull",
+        "variant": "secondary"
+      }
+    },
+    "pos-frontrun-details": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-pos-fr-d1",
+        "text-pos-fr-d2"
+      ]
+    },
+    "text-pos-fr-d1": {
+      "type": "Text",
+      "props": {
+        "text": "@venice_protocol; Voyage One + Kimi K3.1 Pro"
+      }
+    },
+    "text-pos-fr-d2": {
+      "type": "Text",
+      "props": {
+        "text": "Bear case: niche infra, +3,000% YTD likely priced"
+      }
+    },
+    "pos-ride-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "pos-ride-1-header",
+        "pos-ride-1-badges",
+        "pos-ride-1-details"
+      ]
+    },
+    "pos-ride-1-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "badge-ride",
+        "text-pos-zk"
+      ]
+    },
+    "badge-ride": {
+      "type": "Badge",
+      "props": {
+        "text": "RIDE",
+        "variant": "secondary"
+      }
+    },
+    "text-pos-zk": {
+      "type": "Heading",
+      "props": {
+        "text": "Post-Quantum / ZK Infra",
+        "level": "h3"
+      }
+    },
+    "pos-ride-1-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-pos-rank-3-a",
+        "badge-pos-trend-up",
+        "badge-pos-bull-2"
+      ]
+    },
+    "badge-pos-rank-3-a": {
+      "type": "Badge",
+      "props": {
+        "text": "Rank 3",
+        "variant": "outline"
+      }
+    },
+    "badge-pos-trend-up": {
+      "type": "Badge",
+      "props": {
+        "text": "↑",
+        "variant": "secondary"
+      }
+    },
+    "badge-pos-bull-2": {
+      "type": "Badge",
+      "props": {
+        "text": "Bull",
+        "variant": "secondary"
+      }
+    },
+    "pos-ride-1-details": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stat-strk",
+        "text-pos-ride-1-d1"
+      ]
+    },
+    "stat-strk": {
+      "type": "Stat",
+      "props": {
+        "label": "STRK Dec 20",
+        "value": "+13.1%",
+        "trend": "up"
+      }
+    },
+    "text-pos-ride-1-d1": {
+      "type": "Text",
+      "props": {
+        "text": "extends streak. Bear case: 3-5yr quantum timeline vs narrative"
+      }
+    },
+    "pos-ride-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "pos-ride-2-header",
+        "pos-ride-2-badges",
+        "pos-ride-2-details"
+      ]
+    },
+    "pos-ride-2-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "badge-ride-2",
+        "text-pos-agentic"
+      ]
+    },
+    "badge-ride-2": {
+      "type": "Badge",
+      "props": {
+        "text": "RIDE",
+        "variant": "secondary"
+      }
+    },
+    "text-pos-agentic": {
+      "type": "Heading",
+      "props": {
+        "text": "Agentic Trading",
+        "level": "h3"
+      }
+    },
+    "pos-ride-2-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-pos-rank-3-b",
+        "badge-pos-trend-neutral",
+        "badge-pos-bull-3"
+      ]
+    },
+    "badge-pos-rank-3-b": {
+      "type": "Badge",
+      "props": {
+        "text": "Rank 3",
+        "variant": "outline"
+      }
+    },
+    "badge-pos-trend-neutral": {
+      "type": "Badge",
+      "props": {
+        "text": "→",
+        "variant": "outline"
+      }
+    },
+    "badge-pos-bull-3": {
+      "type": "Badge",
+      "props": {
+        "text": "Bull",
+        "variant": "secondary"
+      }
+    },
+    "pos-ride-2-details": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-pos-ride-2-d1",
+        "text-pos-ride-2-d2"
+      ]
+    },
+    "text-pos-ride-2-d1": {
+      "type": "Text",
+      "props": {
+        "text": "x402 500K txn/wk; ag-ui-protocol trending"
+      }
+    },
+    "text-pos-ride-2-d2": {
+      "type": "Text",
+      "props": {
+        "text": "Bear case: AI token compression competing"
+      }
+    },
+    "pos-watch-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "pos-watch-1-header",
+        "pos-watch-1-badges",
+        "pos-watch-1-details"
+      ]
+    },
+    "pos-watch-1-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "badge-watch-pos",
+        "text-pos-basemcp"
+      ]
+    },
+    "badge-watch-pos": {
+      "type": "Badge",
+      "props": {
+        "text": "WATCH",
+        "variant": "outline"
+      }
+    },
+    "text-pos-basemcp": {
+      "type": "Heading",
+      "props": {
+        "text": "Base MCP / AI-wallet-DeFi",
+        "level": "h3"
+      }
+    },
+    "pos-watch-1-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-pos-rank-3-c",
+        "badge-pos-trend-down-1",
+        "badge-pos-mixed-1"
+      ]
+    },
+    "badge-pos-rank-3-c": {
+      "type": "Badge",
+      "props": {
+        "text": "Rank 3",
+        "variant": "outline"
+      }
+    },
+    "badge-pos-trend-down-1": {
+      "type": "Badge",
+      "props": {
+        "text": "↓",
+        "variant": "outline"
+      }
+    },
+    "badge-pos-mixed-1": {
+      "type": "Badge",
+      "props": {
+        "text": "Mixed",
+        "variant": "outline"
+      }
+    },
+    "pos-watch-1-details": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-pos-watch-1-d1",
+        "text-pos-watch-1-d2"
+      ]
+    },
+    "text-pos-watch-1-d1": {
+      "type": "Text",
+      "props": {
+        "text": "adoption skepticism; $BLUEAGENT/$BLOCKY thesis intact but near-term softened"
+      }
+    },
+    "text-pos-watch-1-d2": {
+      "type": "Text",
+      "props": {
+        "text": ""
+      }
+    },
+    "pos-watch-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "pos-watch-2-header",
+        "pos-watch-2-badges",
+        "pos-watch-2-details"
+      ]
+    },
+    "pos-watch-2-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "badge-watch-pos-2",
+        "text-pos-stablecoin"
+      ]
+    },
+    "badge-watch-pos-2": {
+      "type": "Badge",
+      "props": {
+        "text": "WATCH",
+        "variant": "outline"
+      }
+    },
+    "text-pos-stablecoin": {
+      "type": "Heading",
+      "props": {
+        "text": "Stablecoins / RWA",
+        "level": "h3"
+      }
+    },
+    "pos-watch-2-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-pos-rank-4-a",
+        "badge-pos-trend-down-2",
+        "badge-pos-mixed-2"
+      ]
+    },
+    "badge-pos-rank-4-a": {
+      "type": "Badge",
+      "props": {
+        "text": "Rank 4",
+        "variant": "outline"
+      }
+    },
+    "badge-pos-trend-down-2": {
+      "type": "Badge",
+      "props": {
+        "text": "↓",
+        "variant": "outline"
+      }
+    },
+    "badge-pos-mixed-2": {
+      "type": "Badge",
+      "props": {
+        "text": "Mixed",
+        "variant": "outline"
+      }
+    },
+    "pos-watch-2-details": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-pos-watch-2-d1"
+      ]
+    },
+    "text-pos-watch-2-d1": {
+      "type": "Text",
+      "props": {
+        "text": "structural bull; monitoring ONDO/WLFI for Fading flip"
+      }
+    },
+    "pos-fade-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "pos-fade-1-header",
+        "pos-fade-1-badges",
+        "pos-fade-1-details"
+      ]
+    },
+    "pos-fade-1-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "badge-fade",
+        "text-pos-btc"
+      ]
+    },
+    "badge-fade": {
+      "type": "Badge",
+      "props": {
+        "text": "FADE",
+        "variant": "destructive"
+      }
+    },
+    "text-pos-btc": {
+      "type": "Heading",
+      "props": {
+        "text": "BTC Macro / Santa Rally",
+        "level": "h3"
+      }
+    },
+    "pos-fade-1-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-pos-rank-4-b",
+        "badge-pos-trend-down-3",
+        "badge-pos-bear-1"
+      ]
+    },
+    "badge-pos-rank-4-b": {
+      "type": "Badge",
+      "props": {
+        "text": "Rank 4",
+        "variant": "outline"
+      }
+    },
+    "badge-pos-trend-down-3": {
+      "type": "Badge",
+      "props": {
+        "text": "↓↓",
+        "variant": "destructive"
+      }
+    },
+    "badge-pos-bear-1": {
+      "type": "Badge",
+      "props": {
+        "text": "Bear",
+        "variant": "destructive"
+      }
+    },
+    "pos-fade-1-details": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stat-btc-dec",
+        "text-pos-fade-1-d1",
+        "text-pos-fade-1-d2"
+      ]
+    },
+    "stat-btc-dec": {
+      "type": "Stat",
+      "props": {
+        "label": "BTC Dec 20",
+        "value": "−1.4%",
+        "trend": "down"
+      }
+    },
+    "text-pos-fade-1-d1": {
+      "type": "Text",
+      "props": {
+        "text": "80% red; GNO full reversal; Fed Dec 25bps"
+      }
+    },
+    "text-pos-fade-1-d2": {
+      "type": "Text",
+      "props": {
+        "text": ""
+      }
+    },
+    "pos-fade-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "pos-fade-2-header",
+        "pos-fade-2-badges",
+        "pos-fade-2-details"
+      ]
+    },
+    "pos-fade-2-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "badge-fade-2",
+        "text-pos-quantum"
+      ]
+    },
+    "badge-fade-2": {
+      "type": "Badge",
+      "props": {
+        "text": "FADE",
+        "variant": "destructive"
+      }
+    },
+    "text-pos-quantum": {
+      "type": "Heading",
+      "props": {
+        "text": "Quantum Crypto Scare ETH",
+        "level": "h3"
+      }
+    },
+    "pos-fade-2-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-pos-rank-1",
+        "badge-pos-trend-down-4",
+        "badge-pos-bear-2"
+      ]
+    },
+    "badge-pos-rank-1": {
+      "type": "Badge",
+      "props": {
+        "text": "Rank 1",
+        "variant": "outline"
+      }
+    },
+    "badge-pos-trend-down-4": {
+      "type": "Badge",
+      "props": {
+        "text": "↓↓",
+        "variant": "destructive"
+      }
+    },
+    "badge-pos-bear-2": {
+      "type": "Badge",
+      "props": {
+        "text": "Bear",
+        "variant": "destructive"
+      }
+    },
+    "pos-fade-2-details": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-pos-fade-2-d1"
+      ]
+    },
+    "text-pos-fade-2-d1": {
+      "type": "Text",
+      "props": {
+        "text": "dead-narrative cycle confirmed"
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-map": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "heading-map",
+        "map-emerging",
+        "map-peak",
+        "map-fading"
+      ]
+    },
+    "heading-map": {
+      "type": "Heading",
+      "props": {
+        "text": "MAP",
+        "level": "h2"
+      }
+    },
+    "map-emerging": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "text-map-emerging-heading",
+        "text-map-emerging-items"
+      ]
+    },
+    "text-map-emerging-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Emerging",
+        "level": "h3"
+      }
+    },
+    "text-map-emerging-items": {
+      "type": "Text",
+      "props": {
+        "text": "AI × Privacy Infra (↑↑), Agentic Trading / Micropayments, AI Agent Security, DeFi Lending Revival, AI Infra > Agent Rotation, Crypto Hacks Record, Tokenized Debt",
+        "variant": "body"
+      }
+    },
+    "map-peak": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "text-map-peak-heading",
+        "text-map-peak-items"
+      ]
+    },
+    "text-map-peak-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Peak",
+        "level": "h3"
+      }
+    },
+    "text-map-peak-items": {
+      "type": "Text",
+      "props": {
+        "text": "Post-Quantum / ZK Infra, Stablecoins / RWA (weakening)",
+        "variant": "body"
+      }
+    },
+    "map-fading": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "text-map-fading-heading",
+        "text-map-fading-items"
+      ]
+    },
+    "text-map-fading-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Fading",
+        "level": "h3"
+      }
+    },
+    "text-map-fading-items": {
+      "type": "Text",
+      "props": {
+        "text": "BTC Macro / Santa Rally, Quantum Crypto Scare ETH",
+        "variant": "body"
+      }
+    }
+  }
+}
