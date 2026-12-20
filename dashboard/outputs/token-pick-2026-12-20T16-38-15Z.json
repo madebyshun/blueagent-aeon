@@ -1,0 +1,476 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Daily Pick — 2026-12-20"
+      },
+      "children": [
+        "token-section",
+        "sep1",
+        "market-section",
+        "sep2",
+        "footer-section"
+      ]
+    },
+    "token-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "token-header",
+        "price-stats",
+        "market-stats",
+        "score-details",
+        "catalyst-section",
+        "token-risk"
+      ]
+    },
+    "token-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "token-name",
+        "signal-badge"
+      ]
+    },
+    "token-name": {
+      "type": "Heading",
+      "props": {
+        "text": "VVV",
+        "level": "h2"
+      }
+    },
+    "signal-badge": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-high",
+        "badge-signal"
+      ]
+    },
+    "badge-high": {
+      "type": "Badge",
+      "props": {
+        "text": "HIGH",
+        "variant": "destructive"
+      }
+    },
+    "badge-signal": {
+      "type": "Badge",
+      "props": {
+        "text": "Signal 8/10",
+        "variant": "default"
+      }
+    },
+    "price-stats": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stat-price",
+        "stat-24h",
+        "stat-7d"
+      ]
+    },
+    "stat-price": {
+      "type": "Stat",
+      "props": {
+        "label": "Price",
+        "value": "$32.33"
+      }
+    },
+    "stat-24h": {
+      "type": "Stat",
+      "props": {
+        "label": "24h Change",
+        "value": "+14.9%",
+        "trend": "up"
+      }
+    },
+    "stat-7d": {
+      "type": "Stat",
+      "props": {
+        "label": "7d Change",
+        "value": "+40.2%",
+        "trend": "up"
+      }
+    },
+    "market-stats": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stat-mcap",
+        "stat-vol",
+        "stat-vol-ratio"
+      ]
+    },
+    "stat-mcap": {
+      "type": "Stat",
+      "props": {
+        "label": "Market Cap",
+        "value": "$1.6B"
+      }
+    },
+    "stat-vol": {
+      "type": "Stat",
+      "props": {
+        "label": "24h Volume",
+        "value": "$62M"
+      }
+    },
+    "stat-vol-ratio": {
+      "type": "Text",
+      "props": {
+        "text": "Vol/MCap: 0.04",
+        "variant": "caption"
+      }
+    },
+    "score-details": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "score-heading",
+        "score-breakdown"
+      ]
+    },
+    "score-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Score Breakdown",
+        "level": "h4"
+      }
+    },
+    "score-breakdown": {
+      "type": "Text",
+      "props": {
+        "text": "trending +2 | 24h>0 +1 | 7d>0 +1 | both>5% +2 | RS vs BTC/ETH 7d +2 = 8/10",
+        "variant": "body"
+      }
+    },
+    "catalyst-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "catalyst-heading",
+        "catalyst-list"
+      ]
+    },
+    "catalyst-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Catalysts",
+        "level": "h4"
+      }
+    },
+    "catalyst-list": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "catalyst-1",
+        "catalyst-2",
+        "catalyst-3"
+      ]
+    },
+    "catalyst-1": {
+      "type": "Text",
+      "props": {
+        "text": "• Seventh consecutive monthly token burn ($535K on Base, Dec 7)",
+        "variant": "body"
+      }
+    },
+    "catalyst-2": {
+      "type": "Text",
+      "props": {
+        "text": "• Voyage One developer incentive program ($2.5M in AI credits + tokens, Dec 11)",
+        "variant": "body"
+      }
+    },
+    "catalyst-3": {
+      "type": "Text",
+      "props": {
+        "text": "• Obliteratus Kimi K3.1 Pro model release (Dec 14) — Venice Protocol's privacy-first AI inference network, +3,000% YTD",
+        "variant": "body"
+      }
+    },
+    "token-risk": {
+      "type": "Alert",
+      "props": {
+        "title": "Risk",
+        "message": "Near ATH ($34.51 set Sep 2026); vol/mcap 0.04 is low, momentum-chasing not fresh capital deployment; AI narrative rotation risk",
+        "type": "warning"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "market-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "market-header",
+        "market-question",
+        "odds-data",
+        "market-volume",
+        "fair-yes-section",
+        "thesis-section",
+        "market-risk"
+      ]
+    },
+    "market-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "market-title",
+        "market-badge"
+      ]
+    },
+    "market-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Prediction Market",
+        "level": "h3"
+      }
+    },
+    "market-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "MEDIUM — Edge 8pp",
+        "variant": "secondary"
+      }
+    },
+    "market-question": {
+      "type": "Text",
+      "props": {
+        "text": "Miguel Díaz-Canel out as leader of Cuba by Dec 31?",
+        "variant": "lead"
+      }
+    },
+    "odds-data": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "odds-current",
+        "odds-yes-vis",
+        "odds-no-vis"
+      ]
+    },
+    "odds-current": {
+      "type": "Text",
+      "props": {
+        "text": "Current Odds:",
+        "variant": "caption"
+      }
+    },
+    "odds-yes-vis": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "odds-yes-label",
+        "odds-yes-bar"
+      ]
+    },
+    "odds-yes-label": {
+      "type": "Text",
+      "props": {
+        "text": "YES 9.85¢",
+        "variant": "body"
+      }
+    },
+    "odds-yes-bar": {
+      "type": "Progress",
+      "props": {
+        "value": 9.85,
+        "max": 100,
+        "label": "9.85%"
+      }
+    },
+    "odds-no-vis": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "odds-no-label",
+        "odds-no-bar"
+      ]
+    },
+    "odds-no-label": {
+      "type": "Text",
+      "props": {
+        "text": "NO 90.15¢",
+        "variant": "body"
+      }
+    },
+    "odds-no-bar": {
+      "type": "Progress",
+      "props": {
+        "value": 90.15,
+        "max": 100,
+        "label": "90.15%"
+      }
+    },
+    "market-volume": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stat-market-vol",
+        "stat-resolves"
+      ]
+    },
+    "stat-market-vol": {
+      "type": "Stat",
+      "props": {
+        "label": "24h Volume",
+        "value": "$87k"
+      }
+    },
+    "stat-resolves": {
+      "type": "Text",
+      "props": {
+        "text": "Resolves: 2026-12-31",
+        "variant": "caption"
+      }
+    },
+    "fair-yes-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "fair-yes-heading",
+        "fair-yes-value",
+        "fair-yes-calc"
+      ]
+    },
+    "fair-yes-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Fair YES",
+        "level": "h4"
+      }
+    },
+    "fair-yes-value": {
+      "type": "Stat",
+      "props": {
+        "label": "Calculated Fair Value",
+        "value": "~1.5%"
+      }
+    },
+    "fair-yes-calc": {
+      "type": "Text",
+      "props": {
+        "text": "Inputs: Cuban authoritarian stability base rate | no known health or political crisis | 11-day window",
+        "variant": "caption"
+      }
+    },
+    "thesis-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "thesis-heading",
+        "thesis-text"
+      ]
+    },
+    "thesis-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Thesis",
+        "level": "h4"
+      }
+    },
+    "thesis-text": {
+      "type": "Text",
+      "props": {
+        "text": "Market overprices near-term Cuban leadership change; Díaz-Canel holds power since 2018; no coup mechanism or health signal active; buy NO",
+        "variant": "body"
+      }
+    },
+    "market-risk": {
+      "type": "Alert",
+      "props": {
+        "title": "Risk",
+        "message": "Undisclosed health event or Party split that hasn't surfaced publicly",
+        "type": "warning"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "footer-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "sources-text",
+        "disclaimer-text"
+      ]
+    },
+    "sources-text": {
+      "type": "Text",
+      "props": {
+        "text": "Sources: cg=ok | dex=fail | poly=ok",
+        "variant": "caption"
+      }
+    },
+    "disclaimer-text": {
+      "type": "Text",
+      "props": {
+        "text": "Not financial advice — pattern-matching only",
+        "variant": "caption"
+      }
+    }
+  }
+}
