@@ -1,24 +1,46 @@
-Done. Here's the summary:
+*Security Digest — 2026-12-20*
+Verdict: 1 npm at EPSS 0.59 (Vite RCE), 2 KEV deadlines expired; 4 more KEV to schedule. _Sources: KEV, GH Advisory, EPSS_
 
-## Summary
+*PATCH TODAY*
+- [CVE-2026-140097](https://github.com/advisories/GHSA-p4f5-76q4-ffq7) — vite (npm) · EPSS 0.59 · CVSS n/a
+  RCE via unescaped virtual module IDs in network-exposed dev servers (--host / server.host).
+  → upgrade vite: ≥8.3.7 / ≥8.2.5 / ≥8.1.7 / ≥7.3.8 / ≥6.4.6 per branch; also vite-plus ≥1.5.1.
 
-**Security Digest — 2026-12-19** executed successfully.
+- [CVE-2026-142119](https://github.com/advisories/GHSA-r38c-jr6x-492v) — ONLYOFFICE Workspace · KEV 2026-12-15 · EPSS 0.32 · CVSS 9.8
+  Unauthenticated RCE via forged ViewState on Linux/Mono auth page. KEV deadline expired Dec 18.
+  → upgrade ONLYOFFICE Workspace and redeploy.
 
-**PATCH TODAY (3)**
-1. **CVE-2026-133968** (monailabel/pip) — EPSS 0.78, path traversal → arbitrary file write; upgrade immediately
-2. **CVE-2026-146888** (Mitel MiCollab) — KEV Dec 18, unauthenticated RCE, lead of 10-CVE cluster; patch or take offline by Dec 21
-3. **CVE-2026-152079** (Acronis Backup cPanel) — KEV Dec 18, OS command injection → local priv esc; patch now
+- [CVE-2023-45648](https://github.com/advisories/GHSA-r6j3-px5g-cq3x) — Apache Tomcat · KEV 2026-12-16 · EPSS 0.28 · CVSS 5.3
+  HTTP request smuggling via malformed trailer headers when behind a reverse proxy. Deadline expired Dec 19.
+  → upgrade Tomcat to ≥11.0.0-M12 / ≥10.1.14 / ≥9.0.81 / ≥8.5.94 and redeploy.
 
-**PATCH THIS WEEK (4)**
-1. **CVE-2026-143945** (Node.js 26/npm) — CVSS 9.8, V8 use-after-free in JSON.parse; upgrade to ≥26.15.1
-2. **CVE-2026-151754** (Barracuda ESG) — KEV Dec 17, unauthenticated RCE root; deadline Dec 20 already passed
-3. **CVE-2026-135389** (pion/dtls Go) — DTLS unauthorized data access; upgrade to ≥3.1.14
-4. **CVE-2026-154269** (Drupal Core JSON:API) — KEV Dec 17, missing auth; deadline Dec 20 already passed
+*PATCH THIS WEEK*
+- [CVE-2025-54249](https://github.com/advisories/GHSA-6jw2-rv23-6vmg) — Adobe Experience Manager · KEV 2026-12-16 · EPSS 0.26 · CVSS 6.5
+  SSRF via low-priv user. KEV deadline Dec 30.
+  → schedule upgrade: AEM ≥6.5 SP23 or apply Adobe-listed hotfix.
 
-**MONITOR (2)**: Mitel cluster remainder (9 additional CVEs), CVE-2026-59719 vllm memory exhaustion
+- [CVE-2026-86934](https://github.com/advisories/GHSA-wwj7-3493-4j3w) — Claris FileMaker Server · KEV 2026-12-16 · EPSS 0.11 · CVSS 9.1
+  Authorization bypass. Deadline expired Dec 19.
+  → schedule upgrade: FileMaker Server ≥21.0.3.
 
-**Files created/modified:**
-- `.pending-notify/1797703421.md` — notification queued for delivery
-- `memory/logs/2026-12-19.md` — security-digest section appended
+- [CVE-2026-131524](https://github.com/advisories/GHSA-8hh4-j897-p7qc) — Cisco ASA/FTD · KEV 2026-12-16 · EPSS 0.10 · CVSS 10.0
+  Heap buffer overflow RCE, unauthenticated remote. Deadline expired Dec 19.
+  → schedule upgrade: apply Cisco ASA/FTD advisory patch.
 
-**Sources:** [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) · [FIRST EPSS](https://api.first.org/data/v1/epss) · [Node.js CVE-2026-143945](https://www.upwind.io/blog/threat-post/cve-2026-143945-use-after-free-in-node-js-json-parse-enables-rce-via-malformed-nested-json) · [pion/dtls advisories](https://advisories.gitlab.com/pkg/golang/github.com/pion/dtls/v4/)
+- [CVE-2024-38474](https://github.com/advisories/GHSA-x6g9-g4wf-qrf7) — Apache HTTP Server · KEV 2026-12-16 · EPSS 0.04 · CVSS 9.8
+  mod_rewrite output escaping bypass; can expose CGI scripts or redirect targets. Deadline expired Dec 19.
+  → schedule upgrade: Apache httpd ≥2.4.60.
+
+- [CVE-2026-69154](https://github.com/advisories/GHSA-9q2g-22gh-hmgg) — coder.coder-remote (npm) · CVSS 7.8 · EPSS 0.002
+  Workspace settings can trigger arbitrary command execution in VS Code extension.
+  → schedule upgrade: coder-remote ≥1.14.6.
+
+*MONITOR*
+- [GHSA-3jf7-33vc-hgf4](https://github.com/advisories/GHSA-3jf7-33vc-hgf4) — network-ai (npm) · CVSS 8.6 · no fix yet · EPSS n/a
+  APSAdapter fail-open: any non-empty string accepted as valid crypto signature; privilege escalation.
+  → track GHSA-3jf7-33vc-hgf4; disable APSAdapter if network-exposed.
+
+- [GHSA-r86g-382c-jjp2](https://github.com/advisories/GHSA-r86g-382c-jjp2) — terriajs-server (npm) · CVSS 7.5 · no fix yet · EPSS n/a
+  SSRF via incomplete reserved IP range filtering.
+  → track GHSA-r86g-382c-jjp2; block outbound requests at network layer.
+

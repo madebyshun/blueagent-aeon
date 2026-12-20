@@ -1,0 +1,870 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Security Digest",
+        "description": "2026-12-20 · 1 npm at EPSS 0.59 (Vite RCE), 2 KEV deadlines expired; 4 more KEV to schedule"
+      },
+      "children": [
+        "verdict-info",
+        "sep1",
+        "patch-today-section",
+        "sep2",
+        "patch-week-section",
+        "sep3",
+        "monitor-section"
+      ]
+    },
+    "verdict-info": {
+      "type": "Text",
+      "props": {
+        "text": "Sources: KEV, GH Advisory, EPSS",
+        "variant": "caption"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "patch-today-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "patch-today-heading",
+        "cve-2026-140097",
+        "cve-2026-142119",
+        "cve-2023-45648"
+      ]
+    },
+    "patch-today-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "PATCH TODAY",
+        "level": "h2"
+      }
+    },
+    "cve-2026-140097": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-140097-title",
+        "cve-140097-badges",
+        "cve-140097-desc",
+        "cve-140097-action"
+      ]
+    },
+    "cve-140097-title": {
+      "type": "Link",
+      "props": {
+        "label": "CVE-2026-140097",
+        "href": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7"
+      }
+    },
+    "cve-140097-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-140097-product",
+        "cve-140097-epss"
+      ]
+    },
+    "cve-140097-product": {
+      "type": "Badge",
+      "props": {
+        "text": "vite (npm)",
+        "variant": "secondary"
+      }
+    },
+    "cve-140097-epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.59",
+        "variant": "destructive"
+      }
+    },
+    "cve-140097-desc": {
+      "type": "Text",
+      "props": {
+        "text": "RCE via unescaped virtual module IDs in network-exposed dev servers (--host / server.host).",
+        "variant": "body"
+      }
+    },
+    "cve-140097-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ upgrade vite: ≥8.3.7 / ≥8.2.5 / ≥8.1.7 / ≥7.3.8 / ≥6.4.6 per branch; also vite-plus ≥1.5.1.",
+        "variant": "muted"
+      }
+    },
+    "cve-2026-142119": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-142119-title",
+        "cve-142119-badges",
+        "cve-142119-desc",
+        "cve-142119-action"
+      ]
+    },
+    "cve-142119-title": {
+      "type": "Link",
+      "props": {
+        "label": "CVE-2026-142119",
+        "href": "https://github.com/advisories/GHSA-r38c-jr6x-492v"
+      }
+    },
+    "cve-142119-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-142119-product",
+        "cve-142119-kev",
+        "cve-142119-scores"
+      ]
+    },
+    "cve-142119-product": {
+      "type": "Badge",
+      "props": {
+        "text": "ONLYOFFICE Workspace",
+        "variant": "secondary"
+      }
+    },
+    "cve-142119-kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV 2026-12-15",
+        "variant": "outline"
+      }
+    },
+    "cve-142119-scores": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-142119-epss",
+        "cve-142119-cvss"
+      ]
+    },
+    "cve-142119-epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.32",
+        "variant": "outline"
+      }
+    },
+    "cve-142119-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 9.8",
+        "variant": "destructive"
+      }
+    },
+    "cve-142119-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Unauthenticated RCE via forged ViewState on Linux/Mono auth page. KEV deadline expired Dec 18.",
+        "variant": "body"
+      }
+    },
+    "cve-142119-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ upgrade ONLYOFFICE Workspace and redeploy.",
+        "variant": "muted"
+      }
+    },
+    "cve-2023-45648": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-45648-title",
+        "cve-45648-badges",
+        "cve-45648-desc",
+        "cve-45648-action"
+      ]
+    },
+    "cve-45648-title": {
+      "type": "Link",
+      "props": {
+        "label": "CVE-2023-45648",
+        "href": "https://github.com/advisories/GHSA-r6j3-px5g-cq3x"
+      }
+    },
+    "cve-45648-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-45648-product",
+        "cve-45648-kev",
+        "cve-45648-scores"
+      ]
+    },
+    "cve-45648-product": {
+      "type": "Badge",
+      "props": {
+        "text": "Apache Tomcat",
+        "variant": "secondary"
+      }
+    },
+    "cve-45648-kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV 2026-12-16",
+        "variant": "outline"
+      }
+    },
+    "cve-45648-scores": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-45648-epss",
+        "cve-45648-cvss"
+      ]
+    },
+    "cve-45648-epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.28",
+        "variant": "outline"
+      }
+    },
+    "cve-45648-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 5.3",
+        "variant": "outline"
+      }
+    },
+    "cve-45648-desc": {
+      "type": "Text",
+      "props": {
+        "text": "HTTP request smuggling via malformed trailer headers when behind a reverse proxy. Deadline expired Dec 19.",
+        "variant": "body"
+      }
+    },
+    "cve-45648-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ upgrade Tomcat to ≥11.0.0-M12 / ≥10.1.14 / ≥9.0.81 / ≥8.5.94 and redeploy.",
+        "variant": "muted"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "patch-week-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "patch-week-heading",
+        "cve-2025-54249",
+        "cve-2026-86934",
+        "cve-2026-131524",
+        "cve-2024-38474",
+        "cve-2026-69154"
+      ]
+    },
+    "patch-week-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "PATCH THIS WEEK",
+        "level": "h2"
+      }
+    },
+    "cve-2025-54249": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-54249-title",
+        "cve-54249-badges",
+        "cve-54249-desc",
+        "cve-54249-action"
+      ]
+    },
+    "cve-54249-title": {
+      "type": "Link",
+      "props": {
+        "label": "CVE-2025-54249",
+        "href": "https://github.com/advisories/GHSA-6jw2-rv23-6vmg"
+      }
+    },
+    "cve-54249-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-54249-product",
+        "cve-54249-kev",
+        "cve-54249-scores"
+      ]
+    },
+    "cve-54249-product": {
+      "type": "Badge",
+      "props": {
+        "text": "Adobe Experience Manager",
+        "variant": "secondary"
+      }
+    },
+    "cve-54249-kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV 2026-12-16",
+        "variant": "outline"
+      }
+    },
+    "cve-54249-scores": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-54249-epss",
+        "cve-54249-cvss"
+      ]
+    },
+    "cve-54249-epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.26",
+        "variant": "outline"
+      }
+    },
+    "cve-54249-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 6.5",
+        "variant": "outline"
+      }
+    },
+    "cve-54249-desc": {
+      "type": "Text",
+      "props": {
+        "text": "SSRF via low-priv user. KEV deadline Dec 30.",
+        "variant": "body"
+      }
+    },
+    "cve-54249-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ schedule upgrade: AEM ≥6.5 SP23 or apply Adobe-listed hotfix.",
+        "variant": "muted"
+      }
+    },
+    "cve-2026-86934": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-86934-title",
+        "cve-86934-badges",
+        "cve-86934-desc",
+        "cve-86934-action"
+      ]
+    },
+    "cve-86934-title": {
+      "type": "Link",
+      "props": {
+        "label": "CVE-2026-86934",
+        "href": "https://github.com/advisories/GHSA-wwj7-3493-4j3w"
+      }
+    },
+    "cve-86934-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-86934-product",
+        "cve-86934-kev",
+        "cve-86934-scores"
+      ]
+    },
+    "cve-86934-product": {
+      "type": "Badge",
+      "props": {
+        "text": "Claris FileMaker Server",
+        "variant": "secondary"
+      }
+    },
+    "cve-86934-kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV 2026-12-16",
+        "variant": "outline"
+      }
+    },
+    "cve-86934-scores": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-86934-epss",
+        "cve-86934-cvss"
+      ]
+    },
+    "cve-86934-epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.11",
+        "variant": "outline"
+      }
+    },
+    "cve-86934-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 9.1",
+        "variant": "destructive"
+      }
+    },
+    "cve-86934-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Authorization bypass. Deadline expired Dec 19.",
+        "variant": "body"
+      }
+    },
+    "cve-86934-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ schedule upgrade: FileMaker Server ≥21.0.3.",
+        "variant": "muted"
+      }
+    },
+    "cve-2026-131524": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-131524-title",
+        "cve-131524-badges",
+        "cve-131524-desc",
+        "cve-131524-action"
+      ]
+    },
+    "cve-131524-title": {
+      "type": "Link",
+      "props": {
+        "label": "CVE-2026-131524",
+        "href": "https://github.com/advisories/GHSA-8hh4-j897-p7qc"
+      }
+    },
+    "cve-131524-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-131524-product",
+        "cve-131524-kev",
+        "cve-131524-scores"
+      ]
+    },
+    "cve-131524-product": {
+      "type": "Badge",
+      "props": {
+        "text": "Cisco ASA/FTD",
+        "variant": "secondary"
+      }
+    },
+    "cve-131524-kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV 2026-12-16",
+        "variant": "outline"
+      }
+    },
+    "cve-131524-scores": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-131524-epss",
+        "cve-131524-cvss"
+      ]
+    },
+    "cve-131524-epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.10",
+        "variant": "outline"
+      }
+    },
+    "cve-131524-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 10.0",
+        "variant": "destructive"
+      }
+    },
+    "cve-131524-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Heap buffer overflow RCE, unauthenticated remote. Deadline expired Dec 19.",
+        "variant": "body"
+      }
+    },
+    "cve-131524-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ schedule upgrade: apply Cisco ASA/FTD advisory patch.",
+        "variant": "muted"
+      }
+    },
+    "cve-2024-38474": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-38474-title",
+        "cve-38474-badges",
+        "cve-38474-desc",
+        "cve-38474-action"
+      ]
+    },
+    "cve-38474-title": {
+      "type": "Link",
+      "props": {
+        "label": "CVE-2024-38474",
+        "href": "https://github.com/advisories/GHSA-x6g9-g4wf-qrf7"
+      }
+    },
+    "cve-38474-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-38474-product",
+        "cve-38474-kev",
+        "cve-38474-scores"
+      ]
+    },
+    "cve-38474-product": {
+      "type": "Badge",
+      "props": {
+        "text": "Apache HTTP Server",
+        "variant": "secondary"
+      }
+    },
+    "cve-38474-kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV 2026-12-16",
+        "variant": "outline"
+      }
+    },
+    "cve-38474-scores": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-38474-epss",
+        "cve-38474-cvss"
+      ]
+    },
+    "cve-38474-epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.04",
+        "variant": "outline"
+      }
+    },
+    "cve-38474-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 9.8",
+        "variant": "destructive"
+      }
+    },
+    "cve-38474-desc": {
+      "type": "Text",
+      "props": {
+        "text": "mod_rewrite output escaping bypass; can expose CGI scripts or redirect targets. Deadline expired Dec 19.",
+        "variant": "body"
+      }
+    },
+    "cve-38474-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ schedule upgrade: Apache httpd ≥2.4.60.",
+        "variant": "muted"
+      }
+    },
+    "cve-2026-69154": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-69154-title",
+        "cve-69154-badges",
+        "cve-69154-desc",
+        "cve-69154-action"
+      ]
+    },
+    "cve-69154-title": {
+      "type": "Link",
+      "props": {
+        "label": "CVE-2026-69154",
+        "href": "https://github.com/advisories/GHSA-9q2g-22gh-hmgg"
+      }
+    },
+    "cve-69154-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-69154-product",
+        "cve-69154-cvss"
+      ]
+    },
+    "cve-69154-product": {
+      "type": "Badge",
+      "props": {
+        "text": "coder-remote (npm)",
+        "variant": "secondary"
+      }
+    },
+    "cve-69154-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 7.8",
+        "variant": "outline"
+      }
+    },
+    "cve-69154-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Workspace settings can trigger arbitrary command execution in VS Code extension.",
+        "variant": "body"
+      }
+    },
+    "cve-69154-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ schedule upgrade: coder-remote ≥1.14.6.",
+        "variant": "muted"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "monitor-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "monitor-heading",
+        "ghsa-3jf7-33vc-hgf4",
+        "ghsa-r86g-382c-jjp2"
+      ]
+    },
+    "monitor-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "MONITOR",
+        "level": "h2"
+      }
+    },
+    "ghsa-3jf7-33vc-hgf4": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa-3jf7-title",
+        "ghsa-3jf7-badges",
+        "ghsa-3jf7-desc",
+        "ghsa-3jf7-action"
+      ]
+    },
+    "ghsa-3jf7-title": {
+      "type": "Link",
+      "props": {
+        "label": "GHSA-3jf7-33vc-hgf4",
+        "href": "https://github.com/advisories/GHSA-3jf7-33vc-hgf4"
+      }
+    },
+    "ghsa-3jf7-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa-3jf7-product",
+        "ghsa-3jf7-cvss",
+        "ghsa-3jf7-status"
+      ]
+    },
+    "ghsa-3jf7-product": {
+      "type": "Badge",
+      "props": {
+        "text": "network-ai (npm)",
+        "variant": "secondary"
+      }
+    },
+    "ghsa-3jf7-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 8.6",
+        "variant": "destructive"
+      }
+    },
+    "ghsa-3jf7-status": {
+      "type": "Badge",
+      "props": {
+        "text": "no fix yet",
+        "variant": "outline"
+      }
+    },
+    "ghsa-3jf7-desc": {
+      "type": "Text",
+      "props": {
+        "text": "APSAdapter fail-open: any non-empty string accepted as valid crypto signature; privilege escalation.",
+        "variant": "body"
+      }
+    },
+    "ghsa-3jf7-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ track GHSA-3jf7-33vc-hgf4; disable APSAdapter if network-exposed.",
+        "variant": "muted"
+      }
+    },
+    "ghsa-r86g-382c-jjp2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa-r86g-title",
+        "ghsa-r86g-badges",
+        "ghsa-r86g-desc",
+        "ghsa-r86g-action"
+      ]
+    },
+    "ghsa-r86g-title": {
+      "type": "Link",
+      "props": {
+        "label": "GHSA-r86g-382c-jjp2",
+        "href": "https://github.com/advisories/GHSA-r86g-382c-jjp2"
+      }
+    },
+    "ghsa-r86g-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa-r86g-product",
+        "ghsa-r86g-cvss",
+        "ghsa-r86g-status"
+      ]
+    },
+    "ghsa-r86g-product": {
+      "type": "Badge",
+      "props": {
+        "text": "terriajs-server (npm)",
+        "variant": "secondary"
+      }
+    },
+    "ghsa-r86g-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 7.5",
+        "variant": "destructive"
+      }
+    },
+    "ghsa-r86g-status": {
+      "type": "Badge",
+      "props": {
+        "text": "no fix yet",
+        "variant": "outline"
+      }
+    },
+    "ghsa-r86g-desc": {
+      "type": "Text",
+      "props": {
+        "text": "SSRF via incomplete reserved IP range filtering.",
+        "variant": "body"
+      }
+    },
+    "ghsa-r86g-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ track GHSA-r86g-382c-jjp2; block outbound requests at network layer.",
+        "variant": "muted"
+      }
+    }
+  }
+}
