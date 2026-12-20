@@ -1,42 +1,42 @@
-*Token Movers — 2026-12-19*
+*Token Movers — 2026-12-20*
 
-_Broad risk-on — ~85% of top-100 non-stables green, BTC +4.6%, ETH +5.0%; median top-50 near +4–5%._
+_Broad risk-off — ~80% of top-100 non-stables red, BTC −1.4%, median top-50 near −1.5%; isolated movers (SKYAI, USELESS, VVV) driven by idiosyncratic narratives._
 
 *Top Winners (24h)*
-1. GNO (Gnosis) — $82.54  +24.4% / 7d +12.7% / 1h +20.9%  •  $4.3M / #135  [TRENDING+UP]
-2. MORPHO — $1.73  +17.7% / 7d +34.5% / 1h +1.8%  •  $28M / #58  [BREAKOUT]
-3. WLD (Worldcoin) — $0.259  +16.8% / 7d +28.8% / 1h +1.3%  •  $237M / #68  [BREAKOUT]
-4. USELESS — $0.102  +14.8% / 7d +33.7% / 1h −0.3%  •  $9.6M / #224
-5. VIRTUAL (Virtuals Protocol) — $0.319  +14.8% / 7d +22.6% / 1h +0.4%  •  $60M / #142
-6. AR (Arweave) — $2.18  +14.7% / 7d +13.1% / 1h +1.5%  •  $10M / #179
-7. NIGHT (Midnight) — $0.0385  +13.5% / 7d −1.6% / 1h −0.3%  •  $18.6M / #83
-8. TAO (Bittensor) — $181.64  +12.9%  •  #40  [TRENDING+UP]
-9. WLFI (World Liberty Fin.) — $0.007482  +12.0% / 7d +13.1% / 1h +3.5%  •  $31M / #152
-10. VET (VeChain) — $0.004436  +11.8% / 7d +12.6% / 1h +1.1%  •  $8.9M / #104
+1. SKYAI (SkyAI) — $0.1079  +50.9% / 7d +142% / 1h −1.5%  •  $52.9M / #218  [PUMP-RISK][BREAKOUT]
+2. USELESS (Useless Coin) — $0.1312  +26.3% / 7d +69.9% / 1h +2.1%  •  $21.6M / #188  [BREAKOUT]
+3. VVV (Venice Token) — $32.35  +15.0% / 7d +40.2% / 1h +2.2%  •  $62.2M / #49  [TRENDING+UP]
+4. STRK (Starknet) — $0.05142  +13.1% / 7d +34.5% / 1h +2.3%  •  $149M / #101  [TRENDING+UP]
+5. PROS (Pharos) — $0.6681  +13.0% / 7d −3.6% / 1h −2.9%  •  $18.5M / #246
+6. DIEM (Diem) — $2453  +11.8% / 7d +33.8% / 1h +2.9%  •  $1.1M / #245
+7. PONS (Pons) — $0.1616  +7.4% / 7d +8.6% / 1h −0.5%  •  $33.8M / #217  [TRENDING+UP]
+8. PIEVERSE (Pieverse) — $3.88  +5.6% / 7d −18.6% / 1h −0.2%  •  $23.8M / #62
+9. EIGEN (EigenCloud) — $0.08447  +4.5% / 7d +30.5% / 1h +3.0%  •  $33.7M / #247
+10. CARDS (Collector Crypt) — $0.1547  +3.7% / 7d +14.3% / 1h −0.0%  •  $2.0M / #182
 
 *Top Losers (24h)*
-1. O (o1.exchange) — $0.619  −22.7% / 7d −11.7% / 1h −0.1%  •  $108M / #233  [CAPITULATION]
-2. PIEVERSE — $3.66  −10.2% / 7d −17.5% / 1h +0.7%  •  $25M / #66
-3. DGAI (DGrid AI) — $0.748  −5.5% / 7d −11.7% / 1h +1.0%  •  $20M / #195
-4. PEARL — $1.53  −4.1% / 7d −6.6% / 1h −1.7%  •  $6M / #85
-5. BR (Bedrock) — $0.338  −3.8% / 7d +27.2% / 1h +0.4%  •  $2.2M / #228
-6. SOSO (SoSoValue) — $0.242  −2.7% / 7d −10.0% / 1h +0.2%  •  $5.9M / #247
-7. PI (Pi Network) — $0.0521  −2.2% / 7d −3.6% / 1h +0.8%  •  $4.7M / #88
-8. ICNT (Impossible Cloud) — $0.514  −1.8% / 7d +109.7% / 1h −0.8%  •  $14M / #189
-9. BEAM — $0.003584  −1.8% / 7d −0.3% / 1h +0.4%  •  $5.4M / #145
-10. NEXO — $0.517  −1.6% / 7d −4.8%  •  $2.2M / #92
+1. BTW (Bitway) — $1.49  −57.9% / 7d −65.0% / 1h −13.3%  •  $31.4M / #61  [TRENDING+DOWN]
+2. GNO (Gnosis) — $69.79  −13.8% / 7d −3.9% / 1h −2.8%  •  $6.9M / #152
+3. SOON (SOON) — $0.1980  −11.6% / 7d −12.4% / 1h −1.6%  •  $5.6M / #187
+4. SENT (Sentient) — $0.02507  −10.7% / 7d −5.1% / 1h −0.9%  •  $9.5M / #155
+5. ONDO (Ondo) — $0.2008  −9.6% / 7d −4.8% / 1h −1.5%  •  $74.6M / #68  [TRENDING+DOWN]
+6. FF (Falcon Finance) — $0.04852  −8.6% / 7d +19.3% / 1h −1.5%  •  $9.2M / #154
+7. WLFI (World Liberty Fin.) — $0.006877  −7.9% / 7d +3.8% / 1h +0.1%  •  $22.4M / #153
+8. SKY (Sky) — $0.04524  −7.9% / 7d +4.5% / 1h −1.3%  •  $17.1M / #63
+9. FET (ASI Alliance) — $0.08436  −7.3% / 7d −1.8% / 1h −0.3%  •  $96.5M / #149
+10. KCS (KuCoin) — $2.76  −5.6% / 7d −36.8% / 1h +0.7%  •  $1.7M / #104
 
 *Trending*
-1. NATIX (NATIX Network) — #824, $0.000248, +0.4%
-2. SOL (Solana) — #7, $60.20, +7.5%
-3. TAO (Bittensor) — #40, $181.64, +12.9%  [TRENDING+UP]
-4. BTC (Bitcoin) — #1, $47,185, +4.6%  [MAJOR]
-5. GNO (Gnosis) — #139, $80.95, +21.9%  [TRENDING+UP]
-6. SUI (Sui) — #34, $0.601, +4.6%
-7. STRK (Starknet) — #110, $0.0456, +9.5%
+1. VVV (Venice Token) — #49, $32.35, 24h +15.0%  [TRENDING+UP]
+2. NATIX (NATIX Network) — #881, $0.000210, 24h −15.0%
+3. ONDO (Ondo) — #68, $0.2008, 24h −9.6%  [TRENDING+DOWN]
+4. SKYAI (SkyAI) — #218, $0.1079, 24h +50.9%  [PUMP-RISK]
+5. SOL (Solana) — #7, $59.95, 24h −0.5%
+6. SPX (SPX6900) — #129, $0.253, 24h −0.5%
+7. BTC (Bitcoin) — #1, $46,494, 24h −1.4%
 
 *Notable*
-• GNO: trending + 1h spike +20.9% into +24.4% 24h — conviction buying on thin vol ($4.3M)
-• MORPHO + WLD: dual [BREAKOUT] — sustained 7d runs (+34.5% / +28.8%); not flash pumps
-• O (o1.exchange): −22.7% on $108M vol — [CAPITULATION]; vol > mcap, full liquidation event
-• ICNT: yesterday's #1 winner (+19.4%) now −1.8% — post-pump fade; 7d +109.7% cushion intact but unwinding
+• SKYAI: rank 218 +50.9% / 7d +142% on $52.9M vol — PUMP-RISK + BREAKOUT, no identifiable fundamental catalyst
+• BTW: trending while crashing −57.9% / 7d −65% on $31.4M vol — search interest into collapse, exit-liquidity pattern
+• VVV: trending + up 15.0% / 7d +40.2% on $62M vol — strongest large-cap signal today
+• GNO: yesterday's #1 winner (+24.4%) reversed to #2 loser today (−13.8%) — full 24h whipsaw
