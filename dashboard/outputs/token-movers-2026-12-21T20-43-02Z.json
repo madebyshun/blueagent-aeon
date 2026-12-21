@@ -1,0 +1,394 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Token Movers — Dec 21, 2026",
+        "description": "Market snapshot & key movements"
+      },
+      "children": [
+        "summary",
+        "sep1",
+        "winners_section",
+        "sep2",
+        "losers_section",
+        "sep3",
+        "trending_section",
+        "sep4",
+        "notable_section"
+      ]
+    },
+    "summary": {
+      "type": "Text",
+      "props": {
+        "text": "Broad risk-off — ~94% of top-100 non-stables red, BTC −4.7% / ETH −5.6%, median top-50 ~−5.2%; trending board uniformly red, ONDO [CAPITULATION] headline loser.",
+        "variant": "lead"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "winners_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "winners_heading",
+        "winners_table"
+      ]
+    },
+    "winners_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Top Winners (24h)",
+        "level": "h2"
+      }
+    },
+    "winners_table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Token",
+          "Price",
+          "24h",
+          "7d",
+          "1h",
+          "Volume / Rank"
+        ],
+        "rows": [
+          [
+            "BTT (BitTorrent)",
+            "$0.000000393",
+            "+4.3%",
+            "+3.8%",
+            "−0.1%",
+            "$21.4M / #103"
+          ],
+          [
+            "STABLE",
+            "$0.01210",
+            "+4.0%",
+            "−1.7%",
+            "−0.1%",
+            "$5.2M / #132"
+          ],
+          [
+            "APEPE (Ape and Pepe)",
+            "$0.00000168",
+            "+3.1%",
+            "+9.6%",
+            "+0.4%",
+            "$9.5M / #108"
+          ],
+          [
+            "BinanceLife",
+            "$0.506",
+            "+2.9%",
+            "+8.6%",
+            "+0.4%",
+            "$5.3M / #92"
+          ],
+          [
+            "JST (JUST)",
+            "$0.160",
+            "+0.4%",
+            "+4.5%",
+            "−0.3%",
+            "$14.5M / #55"
+          ]
+        ]
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "losers_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "losers_heading",
+        "losers_table"
+      ]
+    },
+    "losers_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Top Losers (24h)",
+        "level": "h2"
+      }
+    },
+    "losers_table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Token",
+          "Price",
+          "24h",
+          "7d",
+          "1h",
+          "Volume / Rank",
+          "Status"
+        ],
+        "rows": [
+          [
+            "SKYAI",
+            "$0.0636",
+            "−43.4%",
+            "—",
+            "—",
+            "#310",
+            "TRENDING+DOWN"
+          ],
+          [
+            "ONDO",
+            "$0.1577",
+            "−19.5%",
+            "−25.2%",
+            "0.0%",
+            "$228M / #71",
+            "TRENDING+DOWN | CAPITULATION"
+          ],
+          [
+            "USELESS",
+            "$0.116",
+            "−13.4%",
+            "+48.0%",
+            "+0.5%",
+            "$12.8M / #201",
+            ""
+          ],
+          [
+            "ALGO",
+            "$0.0976",
+            "−13.1%",
+            "+5.9%",
+            "−0.2%",
+            "$66.5M / #67",
+            ""
+          ],
+          [
+            "KCS (KuCoin)",
+            "$2.46",
+            "−11.2%",
+            "−35.2%",
+            "+0.7%",
+            "$8.7M / #111",
+            ""
+          ],
+          [
+            "ZRO (LayerZero)",
+            "$0.635",
+            "−10.1%",
+            "−0.3%",
+            "0.0%",
+            "$18.6M / #100",
+            ""
+          ],
+          [
+            "STRK (Starknet)",
+            "$0.049",
+            "−9.6%",
+            "+18.4%",
+            "−0.6%",
+            "$170M / #101",
+            ""
+          ],
+          [
+            "PUMP",
+            "$0.00260",
+            "−9.4%",
+            "+8.4%",
+            "+0.2%",
+            "$54.6M / #66",
+            ""
+          ],
+          [
+            "ZEC (Zcash)",
+            "$615.9",
+            "−9.2%",
+            "−9.8%",
+            "+0.2%",
+            "$316M / #11",
+            "TRENDING+DOWN"
+          ],
+          [
+            "VVV (Venice Token)",
+            "$29.29",
+            "−8.8%",
+            "+32.3%",
+            "+1.7%",
+            "$47.7M / #52",
+            "TRENDING+DOWN"
+          ]
+        ]
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "trending_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "trending_heading",
+        "trending_table"
+      ]
+    },
+    "trending_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Trending",
+        "level": "h2"
+      }
+    },
+    "trending_table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Rank",
+          "Token",
+          "Rank #",
+          "Price",
+          "24h Change",
+          "Status"
+        ],
+        "rows": [
+          [
+            "1",
+            "ONDO",
+            "#71",
+            "$0.158",
+            "−19.5%",
+            "TRENDING+DOWN | CAPITULATION"
+          ],
+          [
+            "2",
+            "BTC",
+            "#1",
+            "$44,768",
+            "−4.5%",
+            ""
+          ],
+          [
+            "3",
+            "ZEC",
+            "#11",
+            "$619.9",
+            "−9.2%",
+            "TRENDING+DOWN"
+          ],
+          [
+            "4",
+            "HYPE",
+            "#10",
+            "$64.73",
+            "−4.1%",
+            ""
+          ],
+          [
+            "5",
+            "VVV",
+            "#52",
+            "$29.44",
+            "−8.8%",
+            "TRENDING+DOWN"
+          ],
+          [
+            "6",
+            "SOL",
+            "#7",
+            "$57.15",
+            "−5.5%",
+            ""
+          ],
+          [
+            "7",
+            "AERO",
+            "#117",
+            "$0.387",
+            "−7.4%",
+            ""
+          ]
+        ]
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "notable_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "notable_heading",
+        "notable_ondo",
+        "notable_skyai",
+        "notable_vvv",
+        "notable_zec"
+      ]
+    },
+    "notable_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Notable",
+        "level": "h2"
+      }
+    },
+    "notable_ondo": {
+      "type": "Alert",
+      "props": {
+        "title": "ONDO: RWA Narrative Capitulation",
+        "message": "Trending + down −19.5% on $228M vol (vol/mcap 0.30) — [CAPITULATION]; 7d −25.2%; doubled Dec 20 loss of −9.6%. RWA narrative selling off.",
+        "type": "error"
+      }
+    },
+    "notable_skyai": {
+      "type": "Alert",
+      "props": {
+        "title": "SKYAI: Pump Collapse Pattern",
+        "message": "Pump collapse — +50.9% [PUMP-RISK] Dec 20 → −43.4% today; still trending; identical pattern to BTW (now 7d −61.8%).",
+        "type": "error"
+      }
+    },
+    "notable_vvv": {
+      "type": "Alert",
+      "props": {
+        "title": "VVV: Reversal from Token-Pick",
+        "message": "Reversed from Dec 20 token-pick +15.0% [TRENDING+UP] → −8.8% [TRENDING+DOWN] today; 7d +32.3% intact; watch for continued fade.",
+        "type": "warning"
+      }
+    },
+    "notable_zec": {
+      "type": "Alert",
+      "props": {
+        "title": "ZEC: Large-Cap Trending Down",
+        "message": "#11 large-cap trending+down −9.2% / 7d −9.8% — top-15 coin in trending with deep red unusual.",
+        "type": "warning"
+      }
+    }
+  }
+}

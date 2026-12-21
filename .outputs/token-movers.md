@@ -1,42 +1,37 @@
-*Token Movers — 2026-12-20*
+*Token Movers — Dec 21, 2026*
 
-_Broad risk-off — ~80% of top-100 non-stables red, BTC −1.4%, median top-50 near −1.5%; isolated movers (SKYAI, USELESS, VVV) driven by idiosyncratic narratives._
+_Broad risk-off — ~94% of top-100 non-stables red, BTC −4.7% / ETH −5.6%, median top-50 ~−5.2%; trending board uniformly red, ONDO [CAPITULATION] headline loser._
 
 *Top Winners (24h)*
-1. SKYAI (SkyAI) — $0.1079  +50.9% / 7d +142% / 1h −1.5%  •  $52.9M / #218  [PUMP-RISK][BREAKOUT]
-2. USELESS (Useless Coin) — $0.1312  +26.3% / 7d +69.9% / 1h +2.1%  •  $21.6M / #188  [BREAKOUT]
-3. VVV (Venice Token) — $32.35  +15.0% / 7d +40.2% / 1h +2.2%  •  $62.2M / #49  [TRENDING+UP]
-4. STRK (Starknet) — $0.05142  +13.1% / 7d +34.5% / 1h +2.3%  •  $149M / #101  [TRENDING+UP]
-5. PROS (Pharos) — $0.6681  +13.0% / 7d −3.6% / 1h −2.9%  •  $18.5M / #246
-6. DIEM (Diem) — $2453  +11.8% / 7d +33.8% / 1h +2.9%  •  $1.1M / #245
-7. PONS (Pons) — $0.1616  +7.4% / 7d +8.6% / 1h −0.5%  •  $33.8M / #217  [TRENDING+UP]
-8. PIEVERSE (Pieverse) — $3.88  +5.6% / 7d −18.6% / 1h −0.2%  •  $23.8M / #62
-9. EIGEN (EigenCloud) — $0.08447  +4.5% / 7d +30.5% / 1h +3.0%  •  $33.7M / #247
-10. CARDS (Collector Crypt) — $0.1547  +3.7% / 7d +14.3% / 1h −0.0%  •  $2.0M / #182
+1. BTT (BitTorrent) — $0.000000393  +4.3% / 7d +3.8% / 1h −0.1%  •  $21.4M / #103
+2. STABLE — $0.01210  +4.0% / 7d −1.7% / 1h −0.1%  •  $5.2M / #132
+3. APEPE (Ape and Pepe) — $0.00000168  +3.1% / 7d +9.6% / 1h +0.4%  •  $9.5M / #108
+4. BinanceLife — $0.506  +2.9% / 7d +8.6% / 1h +0.4%  •  $5.3M / #92
+5. JST (JUST) — $0.160  +0.4% / 7d +4.5% / 1h −0.3%  •  $14.5M / #55
 
 *Top Losers (24h)*
-1. BTW (Bitway) — $1.49  −57.9% / 7d −65.0% / 1h −13.3%  •  $31.4M / #61  [TRENDING+DOWN]
-2. GNO (Gnosis) — $69.79  −13.8% / 7d −3.9% / 1h −2.8%  •  $6.9M / #152
-3. SOON (SOON) — $0.1980  −11.6% / 7d −12.4% / 1h −1.6%  •  $5.6M / #187
-4. SENT (Sentient) — $0.02507  −10.7% / 7d −5.1% / 1h −0.9%  •  $9.5M / #155
-5. ONDO (Ondo) — $0.2008  −9.6% / 7d −4.8% / 1h −1.5%  •  $74.6M / #68  [TRENDING+DOWN]
-6. FF (Falcon Finance) — $0.04852  −8.6% / 7d +19.3% / 1h −1.5%  •  $9.2M / #154
-7. WLFI (World Liberty Fin.) — $0.006877  −7.9% / 7d +3.8% / 1h +0.1%  •  $22.4M / #153
-8. SKY (Sky) — $0.04524  −7.9% / 7d +4.5% / 1h −1.3%  •  $17.1M / #63
-9. FET (ASI Alliance) — $0.08436  −7.3% / 7d −1.8% / 1h −0.3%  •  $96.5M / #149
-10. KCS (KuCoin) — $2.76  −5.6% / 7d −36.8% / 1h +0.7%  •  $1.7M / #104
+1. SKYAI — $0.0636  −43.4%  •  #310  [TRENDING+DOWN]
+2. ONDO — $0.1577  −19.5% / 7d −25.2% / 1h 0.0%  •  $228M / #71  [TRENDING+DOWN][CAPITULATION]
+3. USELESS — $0.116  −13.4% / 7d +48.0% / 1h +0.5%  •  $12.8M / #201
+4. ALGO — $0.0976  −13.1% / 7d +5.9% / 1h −0.2%  •  $66.5M / #67
+5. KCS (KuCoin) — $2.46  −11.2% / 7d −35.2% / 1h +0.7%  •  $8.7M / #111
+6. ZRO (LayerZero) — $0.635  −10.1% / 7d −0.3% / 1h 0.0%  •  $18.6M / #100
+7. STRK (Starknet) — $0.049  −9.6% / 7d +18.4% / 1h −0.6%  •  $170M / #101
+8. PUMP — $0.00260  −9.4% / 7d +8.4% / 1h +0.2%  •  $54.6M / #66
+9. ZEC (Zcash) — $615.9  −9.2% / 7d −9.8% / 1h +0.2%  •  $316M / #11  [TRENDING+DOWN]
+10. VVV (Venice Token) — $29.29  −8.8% / 7d +32.3% / 1h +1.7%  •  $47.7M / #52  [TRENDING+DOWN]
 
 *Trending*
-1. VVV (Venice Token) — #49, $32.35, 24h +15.0%  [TRENDING+UP]
-2. NATIX (NATIX Network) — #881, $0.000210, 24h −15.0%
-3. ONDO (Ondo) — #68, $0.2008, 24h −9.6%  [TRENDING+DOWN]
-4. SKYAI (SkyAI) — #218, $0.1079, 24h +50.9%  [PUMP-RISK]
-5. SOL (Solana) — #7, $59.95, 24h −0.5%
-6. SPX (SPX6900) — #129, $0.253, 24h −0.5%
-7. BTC (Bitcoin) — #1, $46,494, 24h −1.4%
+1. ONDO — #71, $0.158, 24h −19.5%  [TRENDING+DOWN][CAPITULATION]
+2. BTC — #1, $44,768, 24h −4.5%
+3. ZEC — #11, $619.9, 24h −9.2%  [TRENDING+DOWN]
+4. HYPE — #10, $64.73, 24h −4.1%
+5. VVV — #52, $29.44, 24h −8.8%  [TRENDING+DOWN]
+6. SOL — #7, $57.15, 24h −5.5%
+7. AERO — #117, $0.387, 24h −7.4%
 
 *Notable*
-• SKYAI: rank 218 +50.9% / 7d +142% on $52.9M vol — PUMP-RISK + BREAKOUT, no identifiable fundamental catalyst
-• BTW: trending while crashing −57.9% / 7d −65% on $31.4M vol — search interest into collapse, exit-liquidity pattern
-• VVV: trending + up 15.0% / 7d +40.2% on $62M vol — strongest large-cap signal today
-• GNO: yesterday's #1 winner (+24.4%) reversed to #2 loser today (−13.8%) — full 24h whipsaw
+• ONDO: trending + down −19.5% on $228M vol (vol/mcap 0.30) — [CAPITULATION]; 7d −25.2%; doubled Dec 20 loss of −9.6%; RWA narrative selling off
+• SKYAI: pump collapse — +50.9% [PUMP-RISK] Dec 20 → −43.4% today; still trending; identical pattern to BTW (now 7d −61.8%)
+• VVV: reversed from Dec 20 token-pick +15.0% [TRENDING+UP] → −8.8% [TRENDING+DOWN] today; 7d +32.3% intact; watch for continued fade
+• ZEC: #11 large-cap trending+down −9.2% / 7d −9.8% — top-15 coin in trending with deep red unusual
