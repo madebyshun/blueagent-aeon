@@ -1,0 +1,358 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "GitHub Trending — 2026-12-21"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "toppick-section",
+        "aiml-section",
+        "devtools-section",
+        "infra-section",
+        "other-section",
+        "sources-info"
+      ]
+    },
+    "toppick-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "toppick-heading",
+        "toppick-repo"
+      ]
+    },
+    "toppick-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Top pick",
+        "level": "h3"
+      }
+    },
+    "toppick-repo": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "toppick-link",
+        "toppick-desc"
+      ]
+    },
+    "toppick-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Leonxlnx/cinetic",
+        "href": "https://github.com/Leonxlnx/cinetic",
+        "source": "TypeScript",
+        "score": "1,919★ today (8.5k total)"
+      }
+    },
+    "toppick-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Highest daily count today (1,919★) and the most novel concept — an AI-directed pipeline that turns TypeScript into full cinematic product launches. [ACCELERATING]",
+        "variant": "body"
+      }
+    },
+    "aiml-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "aiml-heading",
+        "aiml-items"
+      ]
+    },
+    "aiml-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "AI/ML",
+        "level": "h3"
+      }
+    },
+    "aiml-items": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "aiml-item1",
+        "aiml-item2"
+      ]
+    },
+    "aiml-item1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "aiml-item1-link",
+        "aiml-item1-desc"
+      ]
+    },
+    "aiml-item1-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "NVIDIA/garak",
+        "href": "https://github.com/NVIDIA/garak",
+        "source": "Python",
+        "score": "647★ today (11.6k total)"
+      }
+    },
+    "aiml-item1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "NVIDIA-backed LLM red-teaming scanner with 100+ probes — fastest way to audit a model for jailbreaks and data leaks. [RETURNING]",
+        "variant": "body"
+      }
+    },
+    "aiml-item2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "aiml-item2-link",
+        "aiml-item2-desc"
+      ]
+    },
+    "aiml-item2-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "HKUDS/Vibe-Trading",
+        "href": "https://github.com/HKUDS/Vibe-Trading",
+        "source": "Python",
+        "score": "302★ today (41.5k total)"
+      }
+    },
+    "aiml-item2-desc": {
+      "type": "Text",
+      "props": {
+        "text": "End-to-end agentic trading loop with LLM decisions — one of the fastest-growing Python finance repos of 2026. [ACCELERATING]",
+        "variant": "body"
+      }
+    },
+    "devtools-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "devtools-heading",
+        "devtools-items"
+      ]
+    },
+    "devtools-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Devtools",
+        "level": "h3"
+      }
+    },
+    "devtools-items": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "devtools-item1",
+        "devtools-item2"
+      ]
+    },
+    "devtools-item1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "devtools-item1-link",
+        "devtools-item1-desc"
+      ]
+    },
+    "devtools-item1-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Leonxlnx/cinetic",
+        "href": "https://github.com/Leonxlnx/cinetic",
+        "source": "TypeScript",
+        "score": "1,919★ today (8.5k total)"
+      }
+    },
+    "devtools-item1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Generates cinematic product films from code using an agent director — no video editor needed. [ACCELERATING]",
+        "variant": "body"
+      }
+    },
+    "devtools-item2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "devtools-item2-link",
+        "devtools-item2-desc"
+      ]
+    },
+    "devtools-item2-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "affaan-m/ECC",
+        "href": "https://github.com/affaan-m/ECC",
+        "source": "JavaScript",
+        "score": "630★ today (326k total)"
+      }
+    },
+    "devtools-item2-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Hooks into Claude Code, Codex, and Cursor to add memory, skills, and security as a drop-in harness layer. [ACCELERATING]",
+        "variant": "body"
+      }
+    },
+    "infra-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "infra-heading",
+        "infra-items"
+      ]
+    },
+    "infra-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Infra",
+        "level": "h3"
+      }
+    },
+    "infra-items": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "infra-item1"
+      ]
+    },
+    "infra-item1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "infra-item1-link",
+        "infra-item1-desc"
+      ]
+    },
+    "infra-item1-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "deepseek-ai/3FS",
+        "href": "https://github.com/deepseek-ai/3FS",
+        "source": "C++",
+        "score": "482★ today (11.5k total)"
+      }
+    },
+    "infra-item1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "DeepSeek's distributed FS built for AI training I/O at scale — open-sourced after powering their production model runs. [RETURNING]",
+        "variant": "body"
+      }
+    },
+    "other-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "other-heading",
+        "other-items"
+      ]
+    },
+    "other-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Other",
+        "level": "h3"
+      }
+    },
+    "other-items": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "other-item1"
+      ]
+    },
+    "other-item1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "other-item1-link",
+        "other-item1-desc"
+      ]
+    },
+    "other-item1-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "HuskerMinion/techo5",
+        "href": "https://github.com/HuskerMinion/techo5",
+        "source": "Go",
+        "score": "158★ today (1.6k total)"
+      }
+    },
+    "other-item1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Replaces Echo Show 5's Android with Alpine Linux — turns a $30 device into a local Home Assistant voice satellite. [RETURNING]",
+        "variant": "body"
+      }
+    },
+    "sources-info": {
+      "type": "Text",
+      "props": {
+        "text": "sources: trending=ok · gh_api=ok · kept 6/15",
+        "variant": "caption"
+      }
+    }
+  }
+}

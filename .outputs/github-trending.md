@@ -1,24 +1,29 @@
-*GitHub Trending — 2026-12-20*
+*GitHub Trending — 2026-12-21*
 
-*Top pick* — [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)
-326 of its 641 lifetime stars arrived today — a 50% spike that signals a viral moment around MCP-native agent knowledge sharing with no vector DB.
+*Top pick* — [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
+Highest daily count today (1,919★) and the most novel concept — an AI-directed pipeline that turns TypeScript into full cinematic product launches.
 
 *AI/ML*
-• [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) — ★ 326 today (641 total) · JS · [RETURNING]
-MCP-native agent knowledge sharing with no vector DB — digest-pinned packages served locally, verifiable and offline.
+• [NVIDIA/garak](https://github.com/NVIDIA/garak) — ★ 647 today (11.6k total) · Python · [RETURNING]
+NVIDIA-backed LLM red-teaming scanner with 100+ probes — fastest way to audit a model for jailbreaks and data leaks.
 
-• [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) — ★ 656 today (131K total) · Python · [ACCELERATING]
-Local voice cloning and dubbing across 646 languages, no cloud required — broadest language coverage in a self-hosted voice tool.
-
-• [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) — ★ 94 today (23.2K total) · TypeScript · [RETURNING]
-Standardizes the agent-to-frontend wire protocol so any frontend can embed any agent without custom adapters.
+• [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) — ★ 302 today (41.5k total) · Python · [ACCELERATING]
+End-to-end agentic trading loop with LLM decisions — one of the fastest-growing Python finance repos of 2026.
 
 *Devtools*
-• [1jehuang/jcode](https://github.com/1jehuang/jcode) — ★ 180 today (22.9K total) · Rust · [ACCELERATING]
-Rust-native multi-agent coding harness — memory-safe orchestration layer where Python-based agents introduce runtime risk.
+• [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) — ★ 1,919 today (8.5k total) · TypeScript · [ACCELERATING]
+Generates cinematic product films from code using an agent director — no video editor needed.
 
-• [openhackai/OpenHack](https://github.com/openhackai/OpenHack) — ★ 512 today (2.5K total) · TypeScript · [RETURNING]
-Open-source pen testing harness that absorbed 512 stars in a single day — 20% of lifetime total; strong fresh-release signal.
+• [affaan-m/ECC](https://github.com/affaan-m/ECC) — ★ 630 today (326k total) · JavaScript · [ACCELERATING]
+Hooks into Claude Code, Codex, and Cursor to add memory, skills, and security as a drop-in harness layer.
+
+*Infra*
+• [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) — ★ 482 today (11.5k total) · C++ · [RETURNING]
+DeepSeek's distributed FS built for AI training I/O at scale — open-sourced after powering their production model runs.
+
+*Other*
+• [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5) — ★ 158 today (1.6k total) · Go · [RETURNING]
+Replaces Echo Show 5's Android with Alpine Linux — turns a $30 device into a local Home Assistant voice satellite.
 
 ---
-sources: trending=ok · gh_api=ok · kept 5/14
+sources: trending=ok · gh_api=ok · kept 6/15
