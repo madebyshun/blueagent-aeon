@@ -1,0 +1,333 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Daily Pick — 2026-12-21"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "token-section",
+        "sep1",
+        "market-section",
+        "footer"
+      ]
+    },
+    "token-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "token-header",
+        "token-info",
+        "token-score",
+        "token-catalyst",
+        "token-risk",
+        "token-recent"
+      ]
+    },
+    "token-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "token-heading",
+        "badge-high1",
+        "signal-stat"
+      ]
+    },
+    "token-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Token: NVDAB",
+        "level": "h3"
+      }
+    },
+    "badge-high1": {
+      "type": "Badge",
+      "props": {
+        "text": "HIGH",
+        "variant": "destructive"
+      }
+    },
+    "signal-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Signal",
+        "value": "7/10"
+      }
+    },
+    "token-info": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "price-stat",
+        "mcap-stat",
+        "vol-stat",
+        "vol-ratio"
+      ]
+    },
+    "price-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Price",
+        "value": "$140.81",
+        "delta": "+0.22% 24h | +11.60% 7d",
+        "trend": "up"
+      }
+    },
+    "mcap-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Market Cap",
+        "value": "$188M"
+      }
+    },
+    "vol-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "24h Volume",
+        "value": "$40.2M"
+      }
+    },
+    "vol-ratio": {
+      "type": "Stat",
+      "props": {
+        "label": "Vol/Mcap Ratio",
+        "value": "0.21"
+      }
+    },
+    "token-score": {
+      "type": "Text",
+      "props": {
+        "text": "Score breakdown: [24h>0+1, 7d>0+1, vol/mcap≥0.20+3, RS vs BTC/ETH 7d+2] = 7/10",
+        "variant": "caption"
+      }
+    },
+    "token-catalyst": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "catalyst-label",
+        "catalyst-text"
+      ]
+    },
+    "catalyst-label": {
+      "type": "Heading",
+      "props": {
+        "text": "Catalyst",
+        "level": "h4"
+      }
+    },
+    "catalyst-text": {
+      "type": "Text",
+      "props": {
+        "text": "NVIDIA Q3 FY2027 blowout (Nov 17) — $115.8B rev +103% YoY, Q4 guide 4% above consensus; $0.25/share dividend payable Dec 23 anchors near-term demand; Blackwell GPU allocation tight into 2027",
+        "variant": "body"
+      }
+    },
+    "token-risk": {
+      "type": "Alert",
+      "props": {
+        "title": "Risk",
+        "message": "NVDA equity -42% from Oct ATH ($242→$140), still in drawdown; bStocks structure (BTech Holdings, BNB Chain) adds custodial counterparty exposure vs holding NVDA directly",
+        "type": "warning"
+      }
+    },
+    "token-recent": {
+      "type": "Badge",
+      "props": {
+        "text": "First time",
+        "variant": "outline"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "market-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "market-header",
+        "market-odds",
+        "market-resolves",
+        "market-fair",
+        "market-thesis",
+        "market-risk",
+        "market-sources"
+      ]
+    },
+    "market-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "market-question",
+        "badge-high2",
+        "edge-stat"
+      ]
+    },
+    "market-question": {
+      "type": "Heading",
+      "props": {
+        "text": "Market: Will Satoshi move any Bitcoin by June 30, 2027?",
+        "level": "h3"
+      }
+    },
+    "badge-high2": {
+      "type": "Badge",
+      "props": {
+        "text": "HIGH",
+        "variant": "destructive"
+      }
+    },
+    "edge-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Edge",
+        "value": "10.5pp"
+      }
+    },
+    "market-odds": {
+      "type": "Grid",
+      "props": {
+        "columns": 3,
+        "gap": "md"
+      },
+      "children": [
+        "yes-price",
+        "no-price",
+        "vol-24h"
+      ]
+    },
+    "yes-price": {
+      "type": "Stat",
+      "props": {
+        "label": "YES",
+        "value": "16.5¢"
+      }
+    },
+    "no-price": {
+      "type": "Stat",
+      "props": {
+        "label": "NO",
+        "value": "83.5¢"
+      }
+    },
+    "vol-24h": {
+      "type": "Stat",
+      "props": {
+        "label": "24h Volume",
+        "value": "$160K"
+      }
+    },
+    "market-resolves": {
+      "type": "Text",
+      "props": {
+        "text": "Resolves: 2027-07-01",
+        "variant": "muted"
+      }
+    },
+    "market-fair": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "fair-label",
+        "fair-text"
+      ]
+    },
+    "fair-label": {
+      "type": "Heading",
+      "props": {
+        "text": "Fair YES: ~6%",
+        "level": "h4"
+      }
+    },
+    "fair-text": {
+      "type": "Text",
+      "props": {
+        "text": "Inputs: 15+ yr dormancy of real Satoshi genesis wallets; Dec 2026 'Satoshi moved' claim traced to Arkham mislabeling — real Satoshi coins confirmed not moved; 6-month window + attribution risk ≈6%",
+        "variant": "body"
+      }
+    },
+    "market-thesis": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "thesis-label",
+        "thesis-text"
+      ]
+    },
+    "thesis-label": {
+      "type": "Heading",
+      "props": {
+        "text": "Thesis",
+        "level": "h4"
+      }
+    },
+    "thesis-text": {
+      "type": "Text",
+      "props": {
+        "text": "Market prices 16.5% chance of Satoshi activity in 6 months — structurally overpriced vs base rate; 2026 dispute proves mislabeling drives false positives, not actual movement; buy NO",
+        "variant": "body"
+      }
+    },
+    "market-risk": {
+      "type": "Alert",
+      "props": {
+        "title": "Risk",
+        "message": "If UMA 2026 vote resolves YES on Arkham-label basis it could reprice June 2027 market upward; unknown: estate/heir action impossible to model",
+        "type": "warning"
+      }
+    },
+    "market-sources": {
+      "type": "Text",
+      "props": {
+        "text": "Sources: cg=ok, dex=fail, poly=ok",
+        "variant": "caption"
+      }
+    },
+    "footer": {
+      "type": "Alert",
+      "props": {
+        "message": "not financial advice — pattern-matching only",
+        "type": "info"
+      }
+    }
+  }
+}
