@@ -1,0 +1,735 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Security Digest — 2026-12-22"
+      },
+      "children": [
+        "verdict",
+        "sep1",
+        "patch-today-section",
+        "sep2",
+        "patch-week-section",
+        "sep3",
+        "monitor-section"
+      ]
+    },
+    "verdict": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "title": "Verdict",
+        "message": "3 patch today (2 KEV + EPSS 0.78), 5 this week, 3 to monitor. Sources: KEV, GH Advisory, EPSS"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "patch-today-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "PATCH TODAY",
+        "level": "h2"
+      }
+    },
+    "patch-today-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "patch-today-heading",
+        "cve-2022-0342",
+        "cve-2026-133968",
+        "cve-2026-138442"
+      ]
+    },
+    "cve-2022-0342": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-2022-0342-title",
+        "cve-2022-0342-tags",
+        "cve-2022-0342-desc",
+        "cve-2022-0342-action"
+      ]
+    },
+    "cve-2022-0342-title": {
+      "type": "Text",
+      "props": {
+        "text": "CVE-2022-0342 — Zyxel Multiple Firewalls",
+        "variant": "lead"
+      }
+    },
+    "cve-2022-0342-tags": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-kev-dec16",
+        "badge-epss-0998",
+        "badge-cvss-98"
+      ]
+    },
+    "cve-2022-0342-desc": {
+      "type": "Text",
+      "props": {
+        "text": "CGI auth bypass; unauth admin access. Massively exploited (99.8th percentile).",
+        "variant": "body"
+      }
+    },
+    "cve-2022-0342-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ patch all Zyxel firewall firmware today.",
+        "variant": "muted"
+      }
+    },
+    "cve-2026-133968": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-2026-133968-title",
+        "cve-2026-133968-tags",
+        "cve-2026-133968-desc",
+        "cve-2026-133968-action"
+      ]
+    },
+    "cve-2026-133968-title": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-133968 — monailabel (pip) <0.8.6",
+        "href": "https://github.com/advisories/GHSA-qc22-rmgc-vg94",
+        "source": "GitHub Advisory"
+      }
+    },
+    "cve-2026-133968-tags": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-epss-0782",
+        "badge-cvss-na-1"
+      ]
+    },
+    "cve-2026-133968-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Path traversal in datastore upload; arbitrary file write without auth. Exploitation near-certain.",
+        "variant": "body"
+      }
+    },
+    "cve-2026-133968-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ upgrade monailabel to ≥0.8.6 and redeploy.",
+        "variant": "muted"
+      }
+    },
+    "cve-2026-138442": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-2026-138442-title",
+        "cve-2026-138442-tags",
+        "cve-2026-138442-desc",
+        "cve-2026-138442-deadline",
+        "cve-2026-138442-action"
+      ]
+    },
+    "cve-2026-138442-title": {
+      "type": "Text",
+      "props": {
+        "text": "CVE-2026-138442 — ServiceNow AI Platform",
+        "variant": "lead"
+      }
+    },
+    "cve-2026-138442-tags": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-kev-dec22",
+        "badge-epss-0016",
+        "badge-cvss-na-2"
+      ]
+    },
+    "cve-2026-138442-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Unauth code exec via unsafe reflection; sandbox bypass.",
+        "variant": "body"
+      }
+    },
+    "cve-2026-138442-deadline": {
+      "type": "Alert",
+      "props": {
+        "type": "error",
+        "message": "CISA deadline Dec 25 (3 days)"
+      }
+    },
+    "cve-2026-138442-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ apply ServiceNow patches per BOD 26-04; deadline critical.",
+        "variant": "muted"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "patch-week-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "PATCH THIS WEEK",
+        "level": "h2"
+      }
+    },
+    "patch-week-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "patch-week-heading",
+        "cve-2026-143945",
+        "cve-2026-145650",
+        "cve-2026-86600",
+        "cve-2026-144776",
+        "cve-2026-141323"
+      ]
+    },
+    "cve-2026-143945": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-2026-143945-title",
+        "cve-2026-143945-tags",
+        "cve-2026-143945-desc",
+        "cve-2026-143945-action"
+      ]
+    },
+    "cve-2026-143945-title": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-143945 — node (npm) 26.0–26.15",
+        "href": "https://github.com/advisories/GHSA-x786-6gw9-p85p"
+      }
+    },
+    "cve-2026-143945-tags": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-cvss-98-2",
+        "badge-epss-0177"
+      ]
+    },
+    "cve-2026-143945-desc": {
+      "type": "Text",
+      "props": {
+        "text": "V8 JSON parser use-after-free → RCE.",
+        "variant": "body"
+      }
+    },
+    "cve-2026-143945-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ schedule upgrade: node → ≥26.15.1.",
+        "variant": "muted"
+      }
+    },
+    "cve-2026-145650": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-2026-145650-title",
+        "cve-2026-145650-tags",
+        "cve-2026-145650-desc",
+        "cve-2026-145650-action"
+      ]
+    },
+    "cve-2026-145650-title": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-145650 — pnpm (npm) 12.0–12.9",
+        "href": "https://github.com/advisories/GHSA-jg5c-8mvg-5wph"
+      }
+    },
+    "cve-2026-145650-tags": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-cvss-100",
+        "badge-epss-0014"
+      ]
+    },
+    "cve-2026-145650-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Path traversal in global-virtual-store; writes arbitrary files outside the store.",
+        "variant": "body"
+      }
+    },
+    "cve-2026-145650-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ schedule upgrade: pnpm → ≥12.10.0.",
+        "variant": "muted"
+      }
+    },
+    "cve-2026-86600": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-2026-86600-title",
+        "cve-2026-86600-tags",
+        "cve-2026-86600-desc",
+        "cve-2026-86600-action"
+      ]
+    },
+    "cve-2026-86600-title": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-86600 — Snowflake SDK (npm/pip/go)",
+        "href": "https://github.com/advisories/GHSA-q57w-g8rw-8595"
+      }
+    },
+    "cve-2026-86600-tags": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-cvss-82"
+      ]
+    },
+    "cve-2026-86600-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Workload identity attestation fires before host validation; credential theft.",
+        "variant": "body"
+      }
+    },
+    "cve-2026-86600-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ schedule upgrade: snowflake-sdk ≥3.3.0 / snowflake-connector-python ≥4.7.3 / gosnowflake ≥2.2.0.",
+        "variant": "muted"
+      }
+    },
+    "cve-2026-144776": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-2026-144776-title",
+        "cve-2026-144776-tags",
+        "cve-2026-144776-desc",
+        "cve-2026-144776-action"
+      ]
+    },
+    "cve-2026-144776-title": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-144776 — es-toolkit (npm) 1.26–1.52",
+        "href": "https://github.com/advisories/GHSA-mc5p-3gj7-h877"
+      }
+    },
+    "cve-2026-144776-tags": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-cvss-81-1"
+      ]
+    },
+    "cve-2026-144776-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Three template-compiler code-injection sites with attacker-controlled options.",
+        "variant": "body"
+      }
+    },
+    "cve-2026-144776-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ schedule upgrade: es-toolkit → ≥1.53.1.",
+        "variant": "muted"
+      }
+    },
+    "cve-2026-141323": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-2026-141323-title",
+        "cve-2026-141323-tags",
+        "cve-2026-141323-desc",
+        "cve-2026-141323-action"
+      ]
+    },
+    "cve-2026-141323-title": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-141323 — better-auth (npm) <1.7.16",
+        "href": "https://github.com/advisories/GHSA-q747-mqgr-4gh7"
+      }
+    },
+    "cve-2026-141323-tags": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-cvss-81-2"
+      ]
+    },
+    "cve-2026-141323-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Phone number claimable before verified; account takeover.",
+        "variant": "body"
+      }
+    },
+    "cve-2026-141323-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ schedule upgrade: better-auth → ≥1.7.16.",
+        "variant": "muted"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "monitor-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "MONITOR",
+        "level": "h2"
+      }
+    },
+    "monitor-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "monitor-heading",
+        "ghsa-6454-5x88-m6jw",
+        "ghsa-cj6c-8r52-wgg4",
+        "ghsa-56qh-7rgp-wfgr"
+      ]
+    },
+    "ghsa-6454-5x88-m6jw": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa-6454-links",
+        "ghsa-6454-tags",
+        "ghsa-6454-desc",
+        "ghsa-6454-action"
+      ]
+    },
+    "ghsa-6454-links": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa-6454-link1",
+        "ghsa-j89j-link2"
+      ]
+    },
+    "ghsa-6454-link1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "GHSA-6454-5x88-m6jw — vm2 (npm) ≤3.12.0",
+        "href": "https://github.com/advisories/GHSA-6454-5x88-m6jw"
+      }
+    },
+    "ghsa-j89j-link2": {
+      "type": "StoryLink",
+      "props": {
+        "title": "GHSA-j89j-5m6r-cr2q",
+        "href": "https://github.com/advisories/GHSA-j89j-5m6r-cr2q"
+      }
+    },
+    "ghsa-6454-tags": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-cvss-100-2"
+      ]
+    },
+    "ghsa-6454-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Two independent host-RCE sandbox escapes; vm2 is unmaintained.",
+        "variant": "body"
+      }
+    },
+    "ghsa-6454-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ migrate to isolated-vm; avoid untrusted code in vm2.",
+        "variant": "muted"
+      }
+    },
+    "ghsa-cj6c-8r52-wgg4": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa-cj6c-8r52-wgg4-title",
+        "ghsa-cj6c-tags",
+        "ghsa-cj6c-desc",
+        "ghsa-cj6c-action"
+      ]
+    },
+    "ghsa-cj6c-8r52-wgg4-title": {
+      "type": "StoryLink",
+      "props": {
+        "title": "GHSA-cj6c-8r52-wgg4 — AbstractIntegratedModule (pip) <0.8.2",
+        "href": "https://github.com/advisories/GHSA-cj6c-8r52-wgg4"
+      }
+    },
+    "ghsa-cj6c-tags": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-epss-0010"
+      ]
+    },
+    "ghsa-cj6c-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Pre-auth pickle deserialization in P2P socket before signature check.",
+        "variant": "body"
+      }
+    },
+    "ghsa-cj6c-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ track GHSA-cj6c-8r52-wgg4; no patch yet.",
+        "variant": "muted"
+      }
+    },
+    "ghsa-56qh-7rgp-wfgr": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa-56qh-title",
+        "ghsa-56qh-desc",
+        "ghsa-56qh-action"
+      ]
+    },
+    "ghsa-56qh-title": {
+      "type": "StoryLink",
+      "props": {
+        "title": "GHSA-56qh-7rgp-wfgr — mcp-shell-server (pip) ≤1.1.1",
+        "href": "https://github.com/advisories/GHSA-56qh-7rgp-wfgr"
+      }
+    },
+    "ghsa-56qh-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Allowlisted git enables arbitrary exec via unfiltered -c config keys.",
+        "variant": "body"
+      }
+    },
+    "ghsa-56qh-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ track GHSA-56qh-7rgp-wfgr; no patch yet.",
+        "variant": "muted"
+      }
+    },
+    "badge-kev-dec16": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV Dec 16",
+        "variant": "secondary"
+      }
+    },
+    "badge-epss-0998": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.998",
+        "variant": "destructive"
+      }
+    },
+    "badge-cvss-98": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 9.8",
+        "variant": "secondary"
+      }
+    },
+    "badge-epss-0782": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.782",
+        "variant": "destructive"
+      }
+    },
+    "badge-cvss-na-1": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS n/a",
+        "variant": "secondary"
+      }
+    },
+    "badge-kev-dec22": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV Dec 22",
+        "variant": "secondary"
+      }
+    },
+    "badge-epss-0016": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.016",
+        "variant": "outline"
+      }
+    },
+    "badge-cvss-na-2": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS n/a",
+        "variant": "secondary"
+      }
+    },
+    "badge-cvss-98-2": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 9.8",
+        "variant": "secondary"
+      }
+    },
+    "badge-epss-0177": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.177",
+        "variant": "secondary"
+      }
+    },
+    "badge-cvss-100": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 10.0",
+        "variant": "destructive"
+      }
+    },
+    "badge-epss-0014": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.014",
+        "variant": "outline"
+      }
+    },
+    "badge-cvss-82": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 8.2",
+        "variant": "secondary"
+      }
+    },
+    "badge-cvss-81-1": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 8.1",
+        "variant": "secondary"
+      }
+    },
+    "badge-cvss-81-2": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 8.1",
+        "variant": "secondary"
+      }
+    },
+    "badge-cvss-100-2": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 10.0",
+        "variant": "destructive"
+      }
+    },
+    "badge-epss-0010": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.010",
+        "variant": "outline"
+      }
+    }
+  }
+}
