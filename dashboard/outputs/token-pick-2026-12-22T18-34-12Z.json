@@ -1,0 +1,482 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Daily Pick — 2026-12-22"
+      },
+      "children": [
+        "token-section",
+        "sep-1",
+        "market-section",
+        "sep-2",
+        "footer"
+      ]
+    },
+    "token-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "token-header",
+        "token-stats",
+        "token-breakdown",
+        "catalyst",
+        "token-risk",
+        "token-note"
+      ]
+    },
+    "token-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "token-label",
+        "token-badge",
+        "token-signal"
+      ]
+    },
+    "token-label": {
+      "type": "Heading",
+      "props": {
+        "text": "Token: CC",
+        "level": "h2"
+      }
+    },
+    "token-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "HIGH",
+        "variant": "destructive"
+      }
+    },
+    "token-signal": {
+      "type": "Stat",
+      "props": {
+        "label": "signal",
+        "value": "8/10"
+      }
+    },
+    "token-stats": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "price-row",
+        "market-row"
+      ]
+    },
+    "price-row": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "price",
+        "change-24h",
+        "change-7d"
+      ]
+    },
+    "price": {
+      "type": "Stat",
+      "props": {
+        "label": "Price",
+        "value": "$0.084"
+      }
+    },
+    "change-24h": {
+      "type": "Stat",
+      "props": {
+        "label": "24h",
+        "value": "+10.0%",
+        "trend": "up"
+      }
+    },
+    "change-7d": {
+      "type": "Stat",
+      "props": {
+        "label": "7d",
+        "value": "+17.3%",
+        "trend": "up"
+      }
+    },
+    "market-row": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "mcap",
+        "vol",
+        "vol-ratio"
+      ]
+    },
+    "mcap": {
+      "type": "Stat",
+      "props": {
+        "label": "mcap",
+        "value": "$3.4B"
+      }
+    },
+    "vol": {
+      "type": "Stat",
+      "props": {
+        "label": "vol",
+        "value": "$18.7M"
+      }
+    },
+    "vol-ratio": {
+      "type": "Stat",
+      "props": {
+        "label": "vol/mcap",
+        "value": "0.0055"
+      }
+    },
+    "token-breakdown": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "breakdown-label",
+        "breakdown-text"
+      ]
+    },
+    "breakdown-label": {
+      "type": "Heading",
+      "props": {
+        "text": "Score breakdown",
+        "level": "h4"
+      }
+    },
+    "breakdown-text": {
+      "type": "Text",
+      "props": {
+        "text": "24h>0 +1, 7d>0 +1, both>5% +2, cg-trending +2, RS vs BTC/ETH 7d +2 = 8/10",
+        "variant": "body"
+      }
+    },
+    "catalyst": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "catalyst-label",
+        "catalyst-text"
+      ]
+    },
+    "catalyst-label": {
+      "type": "Heading",
+      "props": {
+        "text": "Catalyst",
+        "level": "h4"
+      }
+    },
+    "catalyst-text": {
+      "type": "Text",
+      "props": {
+        "text": "Post-quantum digital signature upgrade shipped Dec 19 — first base-layer quantum-resistant activation among major chains, DTCC and institutional validators onboard.",
+        "variant": "body"
+      }
+    },
+    "token-risk": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "risk-label-token",
+        "risk-text-token"
+      ]
+    },
+    "risk-label-token": {
+      "type": "Heading",
+      "props": {
+        "text": "Risk",
+        "level": "h4"
+      }
+    },
+    "risk-text-token": {
+      "type": "Text",
+      "props": {
+        "text": "Vol/mcap 0.006 means thin actual trading; Santiment flagged peak sentiment Dec 16, three days before the upgrade shipped — catalyst may be priced in.",
+        "variant": "body"
+      }
+    },
+    "token-note": {
+      "type": "Text",
+      "props": {
+        "text": "Vs recent picks: First time CC in this feed.",
+        "variant": "caption"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "market-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "market-header",
+        "market-odds",
+        "market-details",
+        "fair-yes",
+        "market-thesis",
+        "market-risk"
+      ]
+    },
+    "market-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "market-question",
+        "market-header-meta"
+      ]
+    },
+    "market-question": {
+      "type": "Heading",
+      "props": {
+        "text": "Will J.D. Vance win the 2028 Republican nomination?",
+        "level": "h3"
+      }
+    },
+    "market-header-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "market-badge",
+        "market-edge"
+      ]
+    },
+    "market-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "MEDIUM",
+        "variant": "secondary"
+      }
+    },
+    "market-edge": {
+      "type": "Stat",
+      "props": {
+        "label": "edge",
+        "value": "8pp"
+      }
+    },
+    "market-odds": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "odds-yes",
+        "odds-no"
+      ]
+    },
+    "odds-yes": {
+      "type": "Stat",
+      "props": {
+        "label": "Current YES",
+        "value": "29¢"
+      }
+    },
+    "odds-no": {
+      "type": "Stat",
+      "props": {
+        "label": "Current NO",
+        "value": "71¢"
+      }
+    },
+    "market-details": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "market-vol",
+        "market-resolution"
+      ]
+    },
+    "market-vol": {
+      "type": "Stat",
+      "props": {
+        "label": "24h vol",
+        "value": "$280k"
+      }
+    },
+    "market-resolution": {
+      "type": "Text",
+      "props": {
+        "text": "resolves: 2028-11-08",
+        "variant": "caption"
+      }
+    },
+    "fair-yes": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "fair-label",
+        "fair-value",
+        "fair-inputs-stack"
+      ]
+    },
+    "fair-label": {
+      "type": "Heading",
+      "props": {
+        "text": "Fair YES",
+        "level": "h4"
+      }
+    },
+    "fair-value": {
+      "type": "Stat",
+      "props": {
+        "label": "Fair value",
+        "value": "~37%"
+      }
+    },
+    "fair-inputs-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "fair-input-1",
+        "fair-input-2",
+        "fair-input-3"
+      ]
+    },
+    "fair-input-1": {
+      "type": "Text",
+      "props": {
+        "text": "[1] sitting-VP nomination rate historically ~50%",
+        "variant": "caption"
+      }
+    },
+    "fair-input-2": {
+      "type": "Text",
+      "props": {
+        "text": "[2] no declared frontrunner opponent as of Dec 2026",
+        "variant": "caption"
+      }
+    },
+    "fair-input-3": {
+      "type": "Text",
+      "props": {
+        "text": "[3] market already prices large field at 29% — still a 8pp gap",
+        "variant": "caption"
+      }
+    },
+    "market-thesis": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "thesis-label",
+        "thesis-text"
+      ]
+    },
+    "thesis-label": {
+      "type": "Heading",
+      "props": {
+        "text": "Thesis",
+        "level": "h4"
+      }
+    },
+    "thesis-text": {
+      "type": "Text",
+      "props": {
+        "text": "Market underprices a sitting VP when no incumbent is on the ballot — historically this sets up frontrunner status.",
+        "variant": "body"
+      }
+    },
+    "market-risk": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "risk-label-market",
+        "risk-text-market"
+      ]
+    },
+    "risk-label-market": {
+      "type": "Heading",
+      "props": {
+        "text": "Risk",
+        "level": "h4"
+      }
+    },
+    "risk-text-market": {
+      "type": "Text",
+      "props": {
+        "text": "Trump endorses a different candidate and signals his base away from Vance; or a popular governor enters and consolidates the field early.",
+        "variant": "body"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "footer": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "sources-text",
+        "disclaimer-text"
+      ]
+    },
+    "sources-text": {
+      "type": "Text",
+      "props": {
+        "text": "sources: cg=ok, dex=fail, poly=ok",
+        "variant": "caption"
+      }
+    },
+    "disclaimer-text": {
+      "type": "Text",
+      "props": {
+        "text": "not financial advice — pattern-matching only",
+        "variant": "muted"
+      }
+    }
+  }
+}
