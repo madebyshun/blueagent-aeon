@@ -1,29 +1,25 @@
-*GitHub Trending — 2026-12-21*
+*GitHub Trending — 2026-12-22*
 
-*Top pick* — [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
-Highest daily count today (1,919★) and the most novel concept — an AI-directed pipeline that turns TypeScript into full cinematic product launches.
+*Top pick* — [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
+NVIDIA open-sourced their own sandboxed computer-use agent today — 2,494 stars in one day on a 5-month-old repo.
 
 *AI/ML*
-• [NVIDIA/garak](https://github.com/NVIDIA/garak) — ★ 647 today (11.6k total) · Python · [RETURNING]
-NVIDIA-backed LLM red-teaming scanner with 100+ probes — fastest way to audit a model for jailbreaks and data leaks.
+• [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) — ★2.5k today (7.9k total) · Python · [ACCELERATING]
+Runs desktop/browser/terminal tasks inside an isolated VM — self-hostable computer-use agent from NVIDIA.
 
-• [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) — ★ 302 today (41.5k total) · Python · [ACCELERATING]
-End-to-end agentic trading loop with LLM decisions — one of the fastest-growing Python finance repos of 2026.
+• [earendil-works/pi](https://github.com/earendil-works/pi) — ★310 today (128k total) · TypeScript · [ACCELERATING]
+Batteries-included agent runtime with TUI, unified multi-LLM API, and agent loop — full dev-agent lifecycle in one toolkit.
 
 *Devtools*
-• [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) — ★ 1,919 today (8.5k total) · TypeScript · [ACCELERATING]
-Generates cinematic product films from code using an agent director — no video editor needed.
+• [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) — ★457 today (7.3k total) · Python · [RETURNING]
+Reverse-engineers any website's internal API calls into a typed SDK — no manual scraping, plug-in-ready for coding agents.
 
-• [affaan-m/ECC](https://github.com/affaan-m/ECC) — ★ 630 today (326k total) · JavaScript · [ACCELERATING]
-Hooks into Claude Code, Codex, and Cursor to add memory, skills, and security as a drop-in harness layer.
+• [alibaba/open-code-review](https://github.com/alibaba/open-code-review) — ★55 today (59.9k total) · Go · [RETURNING]
+LLM suggestions wired into a deterministic review pipeline — line-level diff comments without full AI hallucination exposure.
 
-*Infra*
-• [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) — ★ 482 today (11.5k total) · C++ · [RETURNING]
-DeepSeek's distributed FS built for AI training I/O at scale — open-sourced after powering their production model runs.
-
-*Other*
-• [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5) — ★ 158 today (1.6k total) · Go · [RETURNING]
-Replaces Echo Show 5's Android with Alpine Linux — turns a $30 device into a local Home Assistant voice satellite.
+*Web/Apps*
+• [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) — ★110 today (7.3k total) · HTML · [RETURNING]
+43 drop-in CSS/JS page transitions with a bundled agent skill — coding agents pick and wire them without knowing the syntax.
 
 ---
-sources: trending=ok · gh_api=ok · kept 6/15
+sources: trending=ok · gh_api=ok · kept 5/21

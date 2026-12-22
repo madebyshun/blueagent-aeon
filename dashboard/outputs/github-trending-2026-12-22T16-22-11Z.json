@@ -1,0 +1,365 @@
+{
+  "root": "main-card",
+  "state": {},
+  "elements": {
+    "main-card": {
+      "type": "Card",
+      "props": {
+        "title": "GitHub Trending — 2026-12-22"
+      },
+      "children": [
+        "main-stack"
+      ]
+    },
+    "main-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-top-pick",
+        "top-pick-noca",
+        "top-pick-desc",
+        "sep-1",
+        "heading-aiml",
+        "repo1-stack",
+        "repo2-stack",
+        "sep-2",
+        "heading-devtools",
+        "repo3-stack",
+        "repo4-stack",
+        "sep-3",
+        "heading-webapp",
+        "repo5-stack",
+        "sep-4",
+        "footer-text"
+      ]
+    },
+    "heading-top-pick": {
+      "type": "Heading",
+      "props": {
+        "text": "Top Pick",
+        "level": "h3"
+      }
+    },
+    "top-pick-noca": {
+      "type": "StoryLink",
+      "props": {
+        "title": "NVIDIA/NOCA",
+        "href": "https://github.com/NVIDIA/NOCA",
+        "score": "★2.5k today"
+      }
+    },
+    "top-pick-desc": {
+      "type": "Text",
+      "props": {
+        "text": "NVIDIA open-sourced their own sandboxed computer-use agent today — 2,494 stars in one day on a 5-month-old repo."
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {}
+    },
+    "heading-aiml": {
+      "type": "Heading",
+      "props": {
+        "text": "AI/ML",
+        "level": "h3"
+      }
+    },
+    "repo1-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "repo1-header",
+        "repo1-desc"
+      ]
+    },
+    "repo1-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "repo1-link",
+        "badge-python-1",
+        "badge-accel-1"
+      ]
+    },
+    "repo1-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "NVIDIA/NOCA",
+        "href": "https://github.com/NVIDIA/NOCA",
+        "score": "★2.5k today (7.9k total)"
+      }
+    },
+    "badge-python-1": {
+      "type": "Badge",
+      "props": {
+        "text": "Python",
+        "variant": "outline"
+      }
+    },
+    "badge-accel-1": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "secondary"
+      }
+    },
+    "repo1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Runs desktop/browser/terminal tasks inside an isolated VM — self-hostable computer-use agent from NVIDIA.",
+        "variant": "caption"
+      }
+    },
+    "repo2-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "repo2-header",
+        "repo2-desc"
+      ]
+    },
+    "repo2-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "repo2-link",
+        "badge-ts-1",
+        "badge-accel-2"
+      ]
+    },
+    "repo2-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "earendil-works/pi",
+        "href": "https://github.com/earendil-works/pi",
+        "score": "★310 today (128k total)"
+      }
+    },
+    "badge-ts-1": {
+      "type": "Badge",
+      "props": {
+        "text": "TypeScript",
+        "variant": "outline"
+      }
+    },
+    "badge-accel-2": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "secondary"
+      }
+    },
+    "repo2-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Batteries-included agent runtime with TUI, unified multi-LLM API, and agent loop — full dev-agent lifecycle in one toolkit.",
+        "variant": "caption"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {}
+    },
+    "heading-devtools": {
+      "type": "Heading",
+      "props": {
+        "text": "Devtools",
+        "level": "h3"
+      }
+    },
+    "repo3-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "repo3-header",
+        "repo3-desc"
+      ]
+    },
+    "repo3-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "repo3-link",
+        "badge-python-2",
+        "badge-return-1"
+      ]
+    },
+    "repo3-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "kalil0321/reverse-api-engineer",
+        "href": "https://github.com/kalil0321/reverse-api-engineer",
+        "score": "★457 today (7.3k total)"
+      }
+    },
+    "badge-python-2": {
+      "type": "Badge",
+      "props": {
+        "text": "Python",
+        "variant": "outline"
+      }
+    },
+    "badge-return-1": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "outline"
+      }
+    },
+    "repo3-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Reverse-engineers any website's internal API calls into a typed SDK — no manual scraping, plug-in-ready for coding agents.",
+        "variant": "caption"
+      }
+    },
+    "repo4-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "repo4-header",
+        "repo4-desc"
+      ]
+    },
+    "repo4-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "repo4-link",
+        "badge-go-1",
+        "badge-return-2"
+      ]
+    },
+    "repo4-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "alibaba/open-code-review",
+        "href": "https://github.com/alibaba/open-code-review",
+        "score": "★55 today (59.9k total)"
+      }
+    },
+    "badge-go-1": {
+      "type": "Badge",
+      "props": {
+        "text": "Go",
+        "variant": "outline"
+      }
+    },
+    "badge-return-2": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "outline"
+      }
+    },
+    "repo4-desc": {
+      "type": "Text",
+      "props": {
+        "text": "LLM suggestions wired into a deterministic review pipeline — line-level diff comments without full AI hallucination exposure.",
+        "variant": "caption"
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {}
+    },
+    "heading-webapp": {
+      "type": "Heading",
+      "props": {
+        "text": "Web/Apps",
+        "level": "h3"
+      }
+    },
+    "repo5-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "repo5-header",
+        "repo5-desc"
+      ]
+    },
+    "repo5-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "repo5-link",
+        "badge-html-1",
+        "badge-return-3"
+      ]
+    },
+    "repo5-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Jakubantalik/transitions.dev",
+        "href": "https://github.com/Jakubantalik/transitions.dev",
+        "score": "★110 today (7.3k total)"
+      }
+    },
+    "badge-html-1": {
+      "type": "Badge",
+      "props": {
+        "text": "HTML",
+        "variant": "outline"
+      }
+    },
+    "badge-return-3": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "outline"
+      }
+    },
+    "repo5-desc": {
+      "type": "Text",
+      "props": {
+        "text": "43 drop-in CSS/JS page transitions with a bundled agent skill — coding agents pick and wire them without knowing the syntax.",
+        "variant": "caption"
+      }
+    },
+    "sep-4": {
+      "type": "Separator",
+      "props": {}
+    },
+    "footer-text": {
+      "type": "Text",
+      "props": {
+        "text": "sources: trending=ok · gh_api=ok · kept 5/21",
+        "variant": "muted"
+      }
+    }
+  }
+}
