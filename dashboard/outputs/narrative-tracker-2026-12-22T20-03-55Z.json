@@ -1,0 +1,878 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Narrative Tracker — 2026-12-22"
+      },
+      "children": [
+        "stack-root"
+      ]
+    },
+    "stack-root": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "section-transitions",
+        "sep-1",
+        "section-reflexivity",
+        "sep-2",
+        "section-positions",
+        "sep-3",
+        "section-map"
+      ]
+    },
+    "section-transitions": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-transitions",
+        "trans-promoted-1",
+        "trans-promoted-2",
+        "trans-new",
+        "trans-dead"
+      ]
+    },
+    "heading-transitions": {
+      "type": "Heading",
+      "props": {
+        "text": "TRANSITIONS",
+        "level": "h2"
+      }
+    },
+    "trans-promoted-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-promoted-1",
+        "text-trans-pq-title",
+        "text-trans-pq-details",
+        "grid-trans-pq-metrics"
+      ]
+    },
+    "badge-promoted-1": {
+      "type": "Badge",
+      "props": {
+        "text": "PROMOTED",
+        "variant": "secondary"
+      }
+    },
+    "text-trans-pq-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Post-Quantum / ZK Infra",
+        "level": "h4"
+      }
+    },
+    "text-trans-pq-details": {
+      "type": "Text",
+      "props": {
+        "text": "CC mainnet shipped Dec 19: first base-layer quantum-resistant sig activation; DTCC + institutional validators; trending #23 Dec 22; token-pick 8/10",
+        "variant": "body"
+      }
+    },
+    "grid-trans-pq-metrics": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat-pq-mindshare",
+        "stat-pq-velocity"
+      ]
+    },
+    "stat-pq-mindshare": {
+      "type": "Stat",
+      "props": {
+        "label": "Mindshare",
+        "value": "4",
+        "delta": "+1"
+      }
+    },
+    "stat-pq-velocity": {
+      "type": "Stat",
+      "props": {
+        "label": "Velocity",
+        "value": "→→↑"
+      }
+    },
+    "trans-promoted-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-promoted-2",
+        "text-trans-rwa-title",
+        "text-trans-rwa-details",
+        "grid-trans-rwa-metrics"
+      ]
+    },
+    "badge-promoted-2": {
+      "type": "Badge",
+      "props": {
+        "text": "PROMOTED",
+        "variant": "secondary"
+      }
+    },
+    "text-trans-rwa-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Tokenized Equities / RWA Infra",
+        "level": "h4"
+      }
+    },
+    "text-trans-rwa-details": {
+      "type": "Text",
+      "props": {
+        "text": "Emerging→Rising — NVDAB dividend Dec 23; last entry window today; $33B RWA on Dune tracker (Dec 7)",
+        "variant": "body"
+      }
+    },
+    "grid-trans-rwa-metrics": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat-rwa-status"
+      ]
+    },
+    "stat-rwa-status": {
+      "type": "Stat",
+      "props": {
+        "label": "RWA on Dune",
+        "value": "$33B"
+      }
+    },
+    "trans-new": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-new",
+        "text-trans-ai-title",
+        "text-trans-ai-details"
+      ]
+    },
+    "badge-new": {
+      "type": "Badge",
+      "props": {
+        "text": "NEW",
+        "variant": "outline"
+      }
+    },
+    "text-trans-ai-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Decentralized AI / Bittensor Subnets",
+        "level": "h4"
+      }
+    },
+    "text-trans-ai-details": {
+      "type": "Text",
+      "props": {
+        "text": "TAO trending Dec 21 & 22; CMC reports capital rotating into subnets; distinct from general AI agent token thesis",
+        "variant": "body"
+      }
+    },
+    "trans-dead": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-dead",
+        "text-trans-dead-title",
+        "grid-trans-dead-metrics"
+      ]
+    },
+    "badge-dead": {
+      "type": "Badge",
+      "props": {
+        "text": "DEAD",
+        "variant": "destructive"
+      }
+    },
+    "text-trans-dead-title": {
+      "type": "Heading",
+      "props": {
+        "text": "DeFi Lending Revival",
+        "level": "h4"
+      }
+    },
+    "grid-trans-dead-metrics": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stat-morpho-change",
+        "stat-ldo-change",
+        "stat-ena-change",
+        "text-dead-reason"
+      ]
+    },
+    "stat-morpho-change": {
+      "type": "Stat",
+      "props": {
+        "label": "MORPHO",
+        "value": "−5.2%",
+        "trend": "down"
+      }
+    },
+    "stat-ldo-change": {
+      "type": "Stat",
+      "props": {
+        "label": "LDO",
+        "value": "−5.5%",
+        "trend": "down"
+      }
+    },
+    "stat-ena-change": {
+      "type": "Stat",
+      "props": {
+        "label": "ENA",
+        "value": "−5.3%",
+        "trend": "down"
+      }
+    },
+    "text-dead-reason": {
+      "type": "Text",
+      "props": {
+        "text": "Three days of DeFi lending weakness; no catalyst; dropping from map",
+        "variant": "caption"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-reflexivity": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-reflexivity",
+        "reflex-item-1",
+        "reflex-item-2"
+      ]
+    },
+    "heading-reflexivity": {
+      "type": "Heading",
+      "props": {
+        "text": "REFLEXIVITY ALERT",
+        "level": "h2"
+      }
+    },
+    "reflex-item-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-reflex-1-title",
+        "grid-reflex-1-metrics",
+        "text-reflex-1-note"
+      ]
+    },
+    "text-reflex-1-title": {
+      "type": "Heading",
+      "props": {
+        "text": "SKYAI Pump-Dump-Pump",
+        "level": "h4"
+      }
+    },
+    "grid-reflex-1-metrics": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat-skyai-day1",
+        "stat-skyai-day2",
+        "stat-skyai-day3"
+      ]
+    },
+    "stat-skyai-day1": {
+      "type": "Stat",
+      "props": {
+        "label": "Dec 20",
+        "value": "+50.9%",
+        "trend": "up"
+      }
+    },
+    "stat-skyai-day2": {
+      "type": "Stat",
+      "props": {
+        "label": "Dec 21",
+        "value": "−43.4%",
+        "trend": "down"
+      }
+    },
+    "stat-skyai-day3": {
+      "type": "Stat",
+      "props": {
+        "label": "Dec 22",
+        "value": "+56.9%",
+        "trend": "up"
+      }
+    },
+    "text-reflex-1-note": {
+      "type": "Text",
+      "props": {
+        "text": "Zero catalyst all three sessions; pure reflexive mechanics; no position",
+        "variant": "caption"
+      }
+    },
+    "reflex-item-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-reflex-2-title",
+        "text-reflex-2-details"
+      ]
+    },
+    "text-reflex-2-title": {
+      "type": "Heading",
+      "props": {
+        "text": "CC / Post-Quantum Naming Cycle",
+        "level": "h4"
+      }
+    },
+    "text-reflex-2-details": {
+      "type": "Text",
+      "props": {
+        "text": "Dec 22 token-pick creates attention→demand cycle; trending #23 same session; naming cycle active (same as VVV Dec 20 pattern)",
+        "variant": "body"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-positions": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-positions",
+        "pos-frontrun",
+        "pos-ride-1",
+        "pos-ride-2",
+        "pos-fade-1",
+        "pos-fade-2"
+      ]
+    },
+    "heading-positions": {
+      "type": "Heading",
+      "props": {
+        "text": "POSITIONS",
+        "level": "h2"
+      }
+    },
+    "pos-frontrun": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-frontrun",
+        "text-pos-frontrun-title",
+        "grid-pos-frontrun-metrics",
+        "text-pos-frontrun-details",
+        "text-pos-frontrun-bear"
+      ]
+    },
+    "badge-frontrun": {
+      "type": "Badge",
+      "props": {
+        "text": "FRONT-RUN",
+        "variant": "secondary"
+      }
+    },
+    "text-pos-frontrun-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Tokenized Equities / RWA Infra",
+        "level": "h4"
+      }
+    },
+    "grid-pos-frontrun-metrics": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat-pos-frontrun-lvl",
+        "stat-pos-frontrun-bias"
+      ]
+    },
+    "stat-pos-frontrun-lvl": {
+      "type": "Stat",
+      "props": {
+        "label": "Level",
+        "value": "3",
+        "delta": "↑"
+      }
+    },
+    "stat-pos-frontrun-bias": {
+      "type": "Stat",
+      "props": {
+        "label": "Bias",
+        "value": "Bull"
+      }
+    },
+    "text-pos-frontrun-details": {
+      "type": "Text",
+      "props": {
+        "text": "NVDAB entry window closes today; dividend Dec 23 not yet priced",
+        "variant": "body"
+      }
+    },
+    "text-pos-frontrun-bear": {
+      "type": "Alert",
+      "props": {
+        "title": "Risk",
+        "message": "Event-driven catalyst dissipates post-dividend; custodian risk",
+        "type": "warning"
+      }
+    },
+    "pos-ride-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-ride-1",
+        "text-pos-ride-1-title",
+        "grid-pos-ride-1-metrics",
+        "text-pos-ride-1-details",
+        "text-pos-ride-1-bear"
+      ]
+    },
+    "badge-ride-1": {
+      "type": "Badge",
+      "props": {
+        "text": "RIDE",
+        "variant": "secondary"
+      }
+    },
+    "text-pos-ride-1-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Post-Quantum / ZK Infra",
+        "level": "h4"
+      }
+    },
+    "grid-pos-ride-1-metrics": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat-pos-ride-1-lvl",
+        "stat-pos-ride-1-bias"
+      ]
+    },
+    "stat-pos-ride-1-lvl": {
+      "type": "Stat",
+      "props": {
+        "label": "Level",
+        "value": "4",
+        "delta": "↑"
+      }
+    },
+    "stat-pos-ride-1-bias": {
+      "type": "Stat",
+      "props": {
+        "label": "Bias",
+        "value": "Bull"
+      }
+    },
+    "text-pos-ride-1-details": {
+      "type": "Text",
+      "props": {
+        "text": "CC mainnet + DTCC validators + STRK trending",
+        "variant": "body"
+      }
+    },
+    "text-pos-ride-1-bear": {
+      "type": "Alert",
+      "props": {
+        "title": "Risk",
+        "message": "Quantum threat still abstract at scale",
+        "type": "warning"
+      }
+    },
+    "pos-ride-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-ride-2",
+        "text-pos-ride-2-title",
+        "grid-pos-ride-2-metrics",
+        "text-pos-ride-2-details",
+        "text-pos-ride-2-bear"
+      ]
+    },
+    "badge-ride-2": {
+      "type": "Badge",
+      "props": {
+        "text": "RIDE",
+        "variant": "secondary"
+      }
+    },
+    "text-pos-ride-2-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Agentic Trading",
+        "level": "h4"
+      }
+    },
+    "grid-pos-ride-2-metrics": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat-pos-ride-2-lvl",
+        "stat-pos-ride-2-bias"
+      ]
+    },
+    "stat-pos-ride-2-lvl": {
+      "type": "Stat",
+      "props": {
+        "label": "Level",
+        "value": "3",
+        "delta": "↑"
+      }
+    },
+    "stat-pos-ride-2-bias": {
+      "type": "Stat",
+      "props": {
+        "label": "Bias",
+        "value": "Bull"
+      }
+    },
+    "text-pos-ride-2-details": {
+      "type": "Text",
+      "props": {
+        "text": "x402 10K% monthly surge; The Defiant confirms agent payment rebound",
+        "variant": "body"
+      }
+    },
+    "text-pos-ride-2-bear": {
+      "type": "Alert",
+      "props": {
+        "title": "Risk",
+        "message": "Adoption thin, sandbox/untrusted-agent concerns remain",
+        "type": "warning"
+      }
+    },
+    "pos-fade-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-fade-1",
+        "text-pos-fade-1-title",
+        "grid-pos-fade-1-metrics",
+        "text-pos-fade-1-details",
+        "text-pos-fade-1-bear"
+      ]
+    },
+    "badge-fade-1": {
+      "type": "Badge",
+      "props": {
+        "text": "FADE",
+        "variant": "destructive"
+      }
+    },
+    "text-pos-fade-1-title": {
+      "type": "Heading",
+      "props": {
+        "text": "BTC Macro / Santa Rally",
+        "level": "h4"
+      }
+    },
+    "grid-pos-fade-1-metrics": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat-pos-fade-1-lvl",
+        "stat-pos-fade-1-bias"
+      ]
+    },
+    "stat-pos-fade-1-lvl": {
+      "type": "Stat",
+      "props": {
+        "label": "Level",
+        "value": "4",
+        "delta": "↓"
+      }
+    },
+    "stat-pos-fade-1-bias": {
+      "type": "Stat",
+      "props": {
+        "label": "Bias",
+        "value": "Fading"
+      }
+    },
+    "text-pos-fade-1-details": {
+      "type": "Text",
+      "props": {
+        "text": "Dec 22 BTC +0.6% minor stabilization; still 70% red; no reversal signal",
+        "variant": "body"
+      }
+    },
+    "text-pos-fade-1-bear": {
+      "type": "Alert",
+      "props": {
+        "title": "Status",
+        "message": "No reversal signal — downtrend continues",
+        "type": "warning"
+      }
+    },
+    "pos-fade-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-fade-2",
+        "text-pos-fade-2-title",
+        "grid-pos-fade-2-metrics",
+        "text-pos-fade-2-details",
+        "text-pos-fade-2-bear"
+      ]
+    },
+    "badge-fade-2": {
+      "type": "Badge",
+      "props": {
+        "text": "FADE",
+        "variant": "destructive"
+      }
+    },
+    "text-pos-fade-2-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Stablecoins / RWA + Federal Licensing",
+        "level": "h4"
+      }
+    },
+    "grid-pos-fade-2-metrics": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat-pos-fade-2-lvl",
+        "stat-pos-fade-2-bias"
+      ]
+    },
+    "stat-pos-fade-2-lvl": {
+      "type": "Stat",
+      "props": {
+        "label": "Level",
+        "value": "3",
+        "delta": "↓↓"
+      }
+    },
+    "stat-pos-fade-2-bias": {
+      "type": "Stat",
+      "props": {
+        "label": "Bias",
+        "value": "Fading"
+      }
+    },
+    "text-pos-fade-2-details": {
+      "type": "Text",
+      "props": {
+        "text": "STABLE token −12.7% Dec 22; structural thesis intact, token-level positioning reversed",
+        "variant": "body"
+      }
+    },
+    "text-pos-fade-2-bear": {
+      "type": "Alert",
+      "props": {
+        "title": "Status",
+        "message": "Structural thesis intact but token positioning reversed",
+        "type": "warning"
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-map": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-map",
+        "map-emerging",
+        "map-rising",
+        "map-peak",
+        "map-fading"
+      ]
+    },
+    "heading-map": {
+      "type": "Heading",
+      "props": {
+        "text": "MAP",
+        "level": "h2"
+      }
+    },
+    "map-emerging": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-map-emerging-title",
+        "text-map-emerging-items"
+      ]
+    },
+    "text-map-emerging-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Emerging",
+        "level": "h4"
+      }
+    },
+    "text-map-emerging-items": {
+      "type": "Text",
+      "props": {
+        "text": "AI×Privacy Infra, AI Agents/Micropayments, AI Agent Security, AI Infra>Agent Token Rotation, Crypto Hacks 2026, Decentralized AI/Bittensor, Base MCP/AI-wallet-DeFi",
+        "variant": "body"
+      }
+    },
+    "map-rising": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-map-rising-title",
+        "text-map-rising-items"
+      ]
+    },
+    "text-map-rising-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Rising",
+        "level": "h4"
+      }
+    },
+    "text-map-rising-items": {
+      "type": "Text",
+      "props": {
+        "text": "Agentic Trading, AI Token Economics Compression, Tokenized Equities/RWA Infra",
+        "variant": "body"
+      }
+    },
+    "map-peak": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-map-peak-title",
+        "text-map-peak-items"
+      ]
+    },
+    "text-map-peak-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Peak",
+        "level": "h4"
+      }
+    },
+    "text-map-peak-items": {
+      "type": "Text",
+      "props": {
+        "text": "Post-Quantum/ZK Infra",
+        "variant": "body"
+      }
+    },
+    "map-fading": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-map-fading-title",
+        "text-map-fading-items"
+      ]
+    },
+    "text-map-fading-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Fading",
+        "level": "h4"
+      }
+    },
+    "text-map-fading-items": {
+      "type": "Text",
+      "props": {
+        "text": "BTC Macro/Santa Rally, Stablecoins/RWA+Federal Licensing",
+        "variant": "body"
+      }
+    }
+  }
+}

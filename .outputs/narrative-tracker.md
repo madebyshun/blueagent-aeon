@@ -1,27 +1,24 @@
-*Narrative Tracker — 2026-12-21*
+*Narrative Tracker — 2026-12-22*
 
 TRANSITIONS
-• DEMOTED: Stablecoins/RWA Peak → Fading — ONDO −19.5% [CAPITULATION] $228M vol Dec 21; institutional exit at 3× broad market rate; GENIUS Act/OCC thesis intact but token positioning collapsing
-• DEMOTED: AI × Privacy Infra Emerging/FRONT-RUN → WATCH — VVV −8.8% Dec 21 (day after FRONT-RUN call); reflexivity cycle from Dec 20 confirmed bidirectional; fundamentals unchanged, await stabilization
-• DEAD: Quantum Crypto Scare (ETH) — 3 days zero new signal, dropping from map
-• FADING DEEPENS: BTC Macro/Santa Rally — BTC −4.7% / ETH −5.6%, 94% red Dec 21; third consecutive risk-off day; thesis fully dead
+• PROMOTED: Post-Quantum / ZK Infra (mindshare 3→4, velocity →→↑) — CC mainnet shipped Dec 19: first base-layer quantum-resistant sig activation; DTCC + institutional validators; trending #23 Dec 22; token-pick 8/10
+• PROMOTED: Tokenized Equities / RWA Infra — Emerging→Rising — NVDAB dividend Dec 23; last entry window today; $33B RWA on Dune tracker (Dec 7)
+• NEW: Decentralized AI / Bittensor Subnets — TAO trending Dec 21 & 22; CMC reports capital rotating into subnets; distinct from general AI agent token thesis
+• DEAD: DeFi Lending Revival — MORPHO −5.2%, LDO −5.5%, ENA −5.3% Dec 22; three days of DeFi lending weakness; no catalyst; dropping from map
 
 REFLEXIVITY ALERT
-• ONDO −19.5% $228M vol: most narrative-exposed RWA token taking 3× the market's daily loss on institutional-scale volume; narrative → price → exit cycle complete; confirms FADE
-• VVV −8.8%: Dec 20 FRONT-RUN call → Dec 21 sell-off; naming cycle confirmed bidirectional; broad sell-off is partial context but reflexive positioning unwinds fast
+• SKYAI pump-dump-pump — Dec 20 +50.9% → Dec 21 −43.4% → Dec 22 +56.9% — zero catalyst all three sessions; pure reflexive mechanics; no position
+• CC / Post-Quantum — Dec 22 token-pick creates attention→demand cycle; trending #23 same session; naming cycle active (same as VVV Dec 20 pattern)
 
 POSITIONS
-• FADE: Stablecoins/RWA (4 ↓↓, Fading) — ONDO capitulation $228M vol; WLFI −7.9% Dec 20; fade the tokens not the thesis
-• FADE: BTC Macro/Santa Rally (4 ↓↓, Fading) — Fed 25bps hike; 94% red; nothing left
-• RIDE: Post-Quantum/ZK Infra (3 →, Peak) — STRK −9.6% in sell-off context; @starknet L1 migration thesis intact; hold, don't add
-• RIDE: Agentic Trading (3 →, Rising) — x402 500K txn/wk; structural thesis compounding through macro headwinds
-• WATCH: AI × Privacy Infra (2 ↓, Emerging) — VVV sell-off; rebuy level not confirmed; Voyage One $2.5M + monthly burns unchanged
-• WATCH: AI Token Economics Compression (3 ↑, Rising) — SKYAI −43.4% (pump collapse 24h after +50.9%); BTW −57.9% Dec 20; confirms infra > agent token rotation structural
-• WATCH: Tokenized Equities/RWA Infra (2 ↑, Emerging) — NVDAB (tokenized NVIDIA) +11.60% 7d vs BTC −4%; dividend anchor Dec 23; distinct from ONDO/DeFi-RWA
+• FRONT-RUN: Tokenized Equities / RWA Infra (3 ↑, Bull) — NVDAB entry window closes today; dividend Dec 23 not yet priced — bear: event-driven catalyst dissipates post-dividend; custodian risk
+• RIDE: Post-Quantum / ZK Infra (4 ↑, Bull) — CC mainnet + DTCC validators + STRK trending — bear: quantum threat still abstract at scale
+• RIDE: Agentic Trading (3 ↑, Bull) — x402 10K% monthly surge; The Defiant confirms agent payment rebound — bear: adoption thin, sandbox/untrusted-agent concerns remain
+• FADE: BTC Macro / Santa Rally (4 ↓, Fading) — Dec 22 BTC +0.6% minor stabilization; still 70% red; no reversal signal
+• FADE: Stablecoins / RWA + Federal Licensing (3 ↓↓, Fading) — STABLE token −12.7% Dec 22; structural thesis intact, token-level positioning reversed
 
 MAP
-Emerging: AI × Privacy Infra, AI Agents/Micropayments, AI Agent Security, DeFi Lending Revival, AI Infra>Agent Rotation, Crypto Hacks 2026, Tokenized Equities/RWA Infra
-Rising: Agentic Trading, AI Token Economics Compression, Base MCP/AI-wallet-DeFi
+Emerging: AI×Privacy Infra, AI Agents/Micropayments, AI Agent Security, AI Infra>Agent Token Rotation, Crypto Hacks 2026, Decentralized AI/Bittensor, Base MCP/AI-wallet-DeFi
+Rising: Agentic Trading, AI Token Economics Compression, Tokenized Equities/RWA Infra
 Peak: Post-Quantum/ZK Infra
-Fading: Stablecoins/RWA, BTC Macro/Santa Rally
-Dead: Quantum Crypto Scare (ETH)
+Fading: BTC Macro/Santa Rally, Stablecoins/RWA+Federal Licensing
