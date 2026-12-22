@@ -1,0 +1,433 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Morning Brief — 2026-12-22"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "focus-section",
+        "sep1",
+        "yesterday-section",
+        "sep2",
+        "running-section"
+      ]
+    },
+    "focus-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-focus",
+        "focus-item1",
+        "focus-item2",
+        "focus-item3"
+      ]
+    },
+    "heading-focus": {
+      "type": "Heading",
+      "props": {
+        "text": "Focus today",
+        "level": "h2"
+      }
+    },
+    "focus-item1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "focus-label1",
+        "focus-desc1"
+      ]
+    },
+    "focus-label1": {
+      "type": "Text",
+      "props": {
+        "text": "xAI API credits",
+        "variant": "lead"
+      }
+    },
+    "focus-desc1": {
+      "type": "Text",
+      "props": {
+        "text": "Why now: Day 14 of 403s; every session costs narrative quality",
+        "variant": "body"
+      }
+    },
+    "focus-item2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "focus-label2",
+        "focus-desc2"
+      ]
+    },
+    "focus-label2": {
+      "type": "Text",
+      "props": {
+        "text": "NVDAB dividend Dec 23",
+        "variant": "lead"
+      }
+    },
+    "focus-desc2": {
+      "type": "Text",
+      "props": {
+        "text": "Why now: Tokenized NVIDIA stock dividend payable tomorrow; last entry day",
+        "variant": "body"
+      }
+    },
+    "focus-item3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "focus-label3",
+        "focus-desc3"
+      ]
+    },
+    "focus-label3": {
+      "type": "Text",
+      "props": {
+        "text": "Agentic Trading / Base MCP",
+        "variant": "lead"
+      }
+    },
+    "focus-desc3": {
+      "type": "Text",
+      "props": {
+        "text": "Background: x402 500K txn/week steady; structural thesis compounding",
+        "variant": "body"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "yesterday-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-yesterday",
+        "yesterday-item1",
+        "yesterday-item2",
+        "yesterday-item3",
+        "yesterday-item4"
+      ]
+    },
+    "heading-yesterday": {
+      "type": "Heading",
+      "props": {
+        "text": "Since yesterday",
+        "level": "h2"
+      }
+    },
+    "yesterday-item1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "yesterday-title1",
+        "yesterday-badge1",
+        "yesterday-desc1"
+      ]
+    },
+    "yesterday-title1": {
+      "type": "Text",
+      "props": {
+        "text": "deal-flow | Dec 21 22:02 UTC",
+        "variant": "lead"
+      }
+    },
+    "yesterday-badge1": {
+      "type": "Badge",
+      "props": {
+        "text": "SUCCEEDED",
+        "variant": "default"
+      }
+    },
+    "yesterday-desc1": {
+      "type": "Text",
+      "props": {
+        "text": "8 deals, Irregular $200M Series B top pick; fix-or-disable flag resolved",
+        "variant": "body"
+      }
+    },
+    "yesterday-item2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "yesterday-title2",
+        "yesterday-stats2",
+        "yesterday-context2"
+      ]
+    },
+    "yesterday-title2": {
+      "type": "Text",
+      "props": {
+        "text": "Broad risk-off | Dec 21",
+        "variant": "lead"
+      }
+    },
+    "yesterday-stats2": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "stat-btc",
+        "stat-eth"
+      ]
+    },
+    "stat-btc": {
+      "type": "Stat",
+      "props": {
+        "label": "BTC",
+        "value": "−4.7%",
+        "trend": "down"
+      }
+    },
+    "stat-eth": {
+      "type": "Stat",
+      "props": {
+        "label": "ETH",
+        "value": "−5.6%",
+        "trend": "down"
+      }
+    },
+    "yesterday-context2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-94red",
+        "yesterday-ondo"
+      ]
+    },
+    "text-94red": {
+      "type": "Text",
+      "props": {
+        "text": "94% red",
+        "variant": "caption"
+      }
+    },
+    "yesterday-ondo": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stat-ondo",
+        "badge-ondo"
+      ]
+    },
+    "stat-ondo": {
+      "type": "Stat",
+      "props": {
+        "label": "ONDO capitulation",
+        "value": "−19.5%",
+        "delta": "$228M vol",
+        "trend": "down"
+      }
+    },
+    "badge-ondo": {
+      "type": "Badge",
+      "props": {
+        "text": "FADE confirmed",
+        "variant": "outline"
+      }
+    },
+    "yesterday-item3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "yesterday-title3",
+        "yesterday-stat3",
+        "yesterday-desc3"
+      ]
+    },
+    "yesterday-title3": {
+      "type": "Text",
+      "props": {
+        "text": "token-pick: NVDAB",
+        "variant": "lead"
+      }
+    },
+    "yesterday-stat3": {
+      "type": "Stat",
+      "props": {
+        "label": "7d return",
+        "value": "+11.6%",
+        "trend": "up"
+      }
+    },
+    "yesterday-desc3": {
+      "type": "Text",
+      "props": {
+        "text": "vs BTC −4.0%; NO on Satoshi market (YES overpriced 16.5¢ vs ~6% fair)",
+        "variant": "body"
+      }
+    },
+    "yesterday-item4": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "yesterday-title4",
+        "narrative-badges"
+      ]
+    },
+    "yesterday-title4": {
+      "type": "Text",
+      "props": {
+        "text": "narrative-tracker",
+        "variant": "lead"
+      }
+    },
+    "narrative-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-tokenized",
+        "badge-stablecoins",
+        "badge-quantum"
+      ]
+    },
+    "badge-tokenized": {
+      "type": "Badge",
+      "props": {
+        "text": "Tokenized Equities/RWA Infra: ↑ velocity",
+        "variant": "default"
+      }
+    },
+    "badge-stablecoins": {
+      "type": "Badge",
+      "props": {
+        "text": "Stablecoins/RWA: FADE",
+        "variant": "outline"
+      }
+    },
+    "badge-quantum": {
+      "type": "Badge",
+      "props": {
+        "text": "Quantum Crypto Scare: DEAD",
+        "variant": "destructive"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "running-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-running",
+        "schedule-items"
+      ]
+    },
+    "heading-running": {
+      "type": "Heading",
+      "props": {
+        "text": "Running today",
+        "level": "h2"
+      }
+    },
+    "schedule-items": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "schedule1",
+        "schedule2",
+        "schedule3",
+        "schedule4",
+        "schedule5"
+      ]
+    },
+    "schedule1": {
+      "type": "Text",
+      "props": {
+        "text": "heartbeat @ 08:00, 14:00, 20:00 UTC",
+        "variant": "body"
+      }
+    },
+    "schedule2": {
+      "type": "Text",
+      "props": {
+        "text": "github-monitor @ 09:00 UTC",
+        "variant": "body"
+      }
+    },
+    "schedule3": {
+      "type": "Text",
+      "props": {
+        "text": "token-movers @ 12:00 UTC",
+        "variant": "body"
+      }
+    },
+    "schedule4": {
+      "type": "Text",
+      "props": {
+        "text": "token-pick @ 12:00 UTC",
+        "variant": "body"
+      }
+    },
+    "schedule5": {
+      "type": "Text",
+      "props": {
+        "text": "narrative-tracker @ 13:30 UTC",
+        "variant": "body"
+      }
+    }
+  }
+}

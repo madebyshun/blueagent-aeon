@@ -1,32 +1,19 @@
-Done. Here's the brief that was composed and queued:
-
----
-
-*Morning Brief — 2026-12-21*
+*Morning Brief — 2026-12-22*
 
 *Focus today*
-1. **xAI API credits** — why now: day 13 of 403s; narrative-tracker degraded every run since Dec 10
-2. **deal-flow skill** — why now: today is its Monday schedule; 0.55 success rate needs fix-or-disable call
-3. **background: AI × Privacy Infra** — Decrypt running VVV +3,000% explainer; narrative entering mass-media phase
+1. xAI API credits — why now: Day 14 of 403s; every session costs narrative quality
+2. NVDAB dividend Dec 23 — why now: Tokenized NVIDIA stock dividend payable tomorrow; last entry day
+3. background: Agentic Trading / Base MCP — x402 500K txn/week steady; structural thesis compounding
 
 *Since yesterday*
-- narrative-tracker: AI × Privacy Infra NEW (FRONT-RUN); Base MCP / AI-wallet-DeFi DEMOTED to WATCH
-- token-pick: VVV +14.9%/24h +40.2%/7d; Venice 7th monthly burn ($535K), Voyage One ($2.5M)
-- token-movers: broad risk-off (~80% red); SKYAI +50.9%/7d no catalyst [PUMP-RISK] — mirrors BTW pre-collapse
-- security-digest: CVE-2026-131524 (Cisco ASA CVSS 10.0 heap RCE) in CISA KEV
+- deal-flow SUCCEEDED Dec 21 22:02 UTC — 8 deals, Irregular $200M Series B top pick; fix-or-disable flag resolved
+- Broad risk-off: BTC −4.7% / ETH −5.6% Dec 21; 94% red; ONDO capitulation −19.5% $228M vol (FADE confirmed)
+- token-pick: NVDAB +11.6% 7d vs BTC −4.0%; NO on Satoshi market (YES overpriced 16.5¢ vs ~6% fair)
+- narrative-tracker: Tokenized Equities/RWA Infra upgraded (↑ velocity); Stablecoins/RWA FADE; Quantum Crypto Scare DEAD
 
 *Running today*
+- heartbeat @ 08:00, 14:00, 20:00 UTC
 - github-monitor @ 09:00 UTC
 - token-movers @ 12:00 UTC
 - token-pick @ 12:00 UTC
 - narrative-tracker @ 13:30 UTC
-
----
-
-## Summary
-
-- Composed the morning brief for 2026-12-21 from memory logs, cron-state, and aeon.yml
-- 2 focus items (xAI credits fix day 13, deal-flow Monday schedule at 0.55 rate) + 1 background item (AI × Privacy Infra mass-media phase)
-- Watch section omitted — no Dec 21 headlines cleared the bar (search returned only stale May 2026 Base MCP coverage)
-- Notification queued to `.pending-notify/1798060800.md` (sandbox blocked `./notify` direct execution)
-- Log entry appended to `memory/logs/2026-12-21.md`
