@@ -1,0 +1,427 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "Security Digest — 2026-12-23",
+        "description": "Verdict: 1 near-certain exploit (npm/vite), 2 more in KEV this week, 5 to schedule."
+      },
+      "children": [
+        "verdict-stack"
+      ]
+    },
+    "verdict-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "verdict-text",
+        "sep1",
+        "patch-today-heading",
+        "patch-today-stack",
+        "sep2",
+        "patch-week-heading",
+        "patch-week-stack"
+      ]
+    },
+    "verdict-text": {
+      "type": "Text",
+      "props": {
+        "text": "Sources: KEV, GH Advisory, EPSS",
+        "variant": "muted"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "patch-today-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "PATCH TODAY",
+        "level": "h2"
+      }
+    },
+    "patch-today-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "cve-140097",
+        "cve-45648",
+        "cve-125615"
+      ]
+    },
+    "cve-140097": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-140097-link",
+        "cve-140097-meta",
+        "cve-140097-desc",
+        "cve-140097-action"
+      ]
+    },
+    "cve-140097-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-140097",
+        "href": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
+        "source": "GitHub Advisory"
+      }
+    },
+    "cve-140097-meta": {
+      "type": "Text",
+      "props": {
+        "text": "vite (npm) · CVSS 9.1 · EPSS 0.595 (99th pctile) · no KEV"
+      }
+    },
+    "cve-140097-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Dev server RCE via crafted requests when --host/server.host exposes it to network. Near-certain exploitation.",
+        "variant": "body"
+      }
+    },
+    "cve-140097-action": {
+      "type": "Alert",
+      "props": {
+        "title": "Action Required",
+        "message": "Upgrade vite to ≥8.3.7, ≥8.2.5, ≥8.1.7, ≥7.3.8, or ≥6.4.6 today; never expose dev server publicly.",
+        "type": "error"
+      }
+    },
+    "cve-45648": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-45648-link",
+        "cve-45648-meta",
+        "cve-45648-desc",
+        "cve-45648-action"
+      ]
+    },
+    "cve-45648-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2023-45648",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
+        "source": "NVD"
+      }
+    },
+    "cve-45648-meta": {
+      "type": "Text",
+      "props": {
+        "text": "Apache Tomcat · KEV added 2026-12-16 · EPSS 0.278 · CVSS 7.5"
+      }
+    },
+    "cve-45648-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Request smuggling via malformed HTTP trailer headers, exploitable behind reverse proxies. CISA confirmed active exploitation.",
+        "variant": "body"
+      }
+    },
+    "cve-45648-action": {
+      "type": "Alert",
+      "props": {
+        "title": "Action Required",
+        "message": "Upgrade Tomcat to ≥10.1.13, ≥9.0.80, or ≥8.5.93 and redeploy.",
+        "type": "error"
+      }
+    },
+    "cve-125615": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-125615-link",
+        "cve-125615-meta",
+        "cve-125615-desc",
+        "cve-125615-action"
+      ]
+    },
+    "cve-125615-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-125615",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+        "source": "NVD"
+      }
+    },
+    "cve-125615-meta": {
+      "type": "Text",
+      "props": {
+        "text": "Six Apart Movable Type · KEV added 2026-12-23 · EPSS 0.264 · CVSS pending"
+      }
+    },
+    "cve-125615-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Unauth OS command injection via mt-wizard.cgi. Added to KEV today, due Dec 26.",
+        "variant": "body"
+      }
+    },
+    "cve-125615-action": {
+      "type": "Alert",
+      "props": {
+        "title": "Action Required",
+        "message": "Apply vendor patch; restrict CGI endpoint immediately.",
+        "type": "error"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "patch-week-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "PATCH THIS WEEK",
+        "level": "h2"
+      }
+    },
+    "patch-week-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "cve-86934",
+        "cve-131524",
+        "cve-156441",
+        "cve-144980",
+        "cve-156442"
+      ]
+    },
+    "cve-86934": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-86934-link",
+        "cve-86934-meta",
+        "cve-86934-desc",
+        "cve-86934-action"
+      ]
+    },
+    "cve-86934-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-86934",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
+        "source": "NVD"
+      }
+    },
+    "cve-86934-meta": {
+      "type": "Text",
+      "props": {
+        "text": "Claris FileMaker Server · KEV Dec 16 · EPSS 0.105 · CVSS 9.1"
+      }
+    },
+    "cve-86934-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Privilege header bypass on disabled XML Web Publishing. CISA deadline was Dec 19 (missed).",
+        "variant": "body"
+      }
+    },
+    "cve-86934-action": {
+      "type": "Alert",
+      "props": {
+        "title": "Action Required",
+        "message": "Schedule upgrade to FileMaker Server 26.0.3.",
+        "type": "warning"
+      }
+    },
+    "cve-131524": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-131524-link",
+        "cve-131524-meta",
+        "cve-131524-desc",
+        "cve-131524-action"
+      ]
+    },
+    "cve-131524-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-131524",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+        "source": "NVD"
+      }
+    },
+    "cve-131524-meta": {
+      "type": "Text",
+      "props": {
+        "text": "Cisco ASA/FTD · KEV Dec 16 · EPSS 0.098 · CVSS 10.0"
+      }
+    },
+    "cve-131524-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Heap overflow → unauth remote code exec on firewall. CISA deadline was Dec 19 (missed).",
+        "variant": "body"
+      }
+    },
+    "cve-131524-action": {
+      "type": "Alert",
+      "props": {
+        "title": "Action Required",
+        "message": "Schedule upgrade: apply Cisco PSIRT patch; isolate ASA management plane if delayed.",
+        "type": "warning"
+      }
+    },
+    "cve-156441": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-156441-link",
+        "cve-156441-meta",
+        "cve-156441-desc",
+        "cve-156441-action"
+      ]
+    },
+    "cve-156441-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-156441",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+        "source": "NVD"
+      }
+    },
+    "cve-156441-meta": {
+      "type": "Text",
+      "props": {
+        "text": "Quantum CatDV Server · KEV Dec 23 · EPSS 0.008 · CVSS N/A"
+      }
+    },
+    "cve-156441-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Unauth creation of admin accounts. Due Dec 26.",
+        "variant": "body"
+      }
+    },
+    "cve-156441-action": {
+      "type": "Alert",
+      "props": {
+        "title": "Action Required",
+        "message": "Schedule upgrade: apply vendor mitigations; restrict web interface.",
+        "type": "warning"
+      }
+    },
+    "cve-144980": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-144980-link",
+        "cve-144980-meta",
+        "cve-144980-desc",
+        "cve-144980-action"
+      ]
+    },
+    "cve-144980-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-144980",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+        "source": "NVD"
+      }
+    },
+    "cve-144980-meta": {
+      "type": "Text",
+      "props": {
+        "text": "Six Apart Movable Type · KEV Dec 23 · EPSS 0.008 · CVSS N/A"
+      }
+    },
+    "cve-144980-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Unauth info disclosure via Data API. Due Dec 26.",
+        "variant": "body"
+      }
+    },
+    "cve-144980-action": {
+      "type": "Alert",
+      "props": {
+        "title": "Action Required",
+        "message": "Schedule upgrade: patch alongside CVE-2026-125615.",
+        "type": "warning"
+      }
+    },
+    "cve-156442": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-156442-link",
+        "cve-156442-meta",
+        "cve-156442-desc",
+        "cve-156442-action"
+      ]
+    },
+    "cve-156442-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-156442",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+        "source": "NVD"
+      }
+    },
+    "cve-156442-meta": {
+      "type": "Text",
+      "props": {
+        "text": "Quantum CatDV Server · KEV Dec 23 · EPSS 0.005 · CVSS N/A"
+      }
+    },
+    "cve-156442-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Auth SQL injection. Due Dec 26.",
+        "variant": "body"
+      }
+    },
+    "cve-156442-action": {
+      "type": "Alert",
+      "props": {
+        "title": "Action Required",
+        "message": "Schedule upgrade: apply vendor patch alongside CVE-2026-156441.",
+        "type": "warning"
+      }
+    }
+  }
+}
