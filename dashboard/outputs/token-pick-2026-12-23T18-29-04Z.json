@@ -1,0 +1,327 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Daily Pick — 2026-12-23"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "token-section",
+        "separator-1",
+        "market-section"
+      ]
+    },
+    "token-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "token-header",
+        "token-stats-grid",
+        "price-details",
+        "score-section",
+        "catalyst-section",
+        "risk-token",
+        "recent-picks"
+      ]
+    },
+    "token-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "token-label",
+        "token-badge"
+      ]
+    },
+    "token-label": {
+      "type": "Heading",
+      "props": {
+        "text": "Token: ZEC",
+        "level": "h3"
+      }
+    },
+    "token-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "HIGH | 10/10",
+        "variant": "default"
+      }
+    },
+    "token-stats-grid": {
+      "type": "Grid",
+      "props": {
+        "columns": 4,
+        "gap": "md"
+      },
+      "children": [
+        "stat-price",
+        "stat-24h",
+        "stat-7d",
+        "stat-mcap"
+      ]
+    },
+    "stat-price": {
+      "type": "Stat",
+      "props": {
+        "label": "Price",
+        "value": "$705"
+      }
+    },
+    "stat-24h": {
+      "type": "Stat",
+      "props": {
+        "label": "24h Change",
+        "value": "+19.4%",
+        "trend": "up"
+      }
+    },
+    "stat-7d": {
+      "type": "Stat",
+      "props": {
+        "label": "7d Change",
+        "value": "+15.8%",
+        "trend": "up"
+      }
+    },
+    "stat-mcap": {
+      "type": "Stat",
+      "props": {
+        "label": "Market Cap",
+        "value": "$12.1B"
+      }
+    },
+    "price-details": {
+      "type": "Text",
+      "props": {
+        "text": "Volume: $1.72B | Vol/Mcap Ratio: 0.14",
+        "variant": "caption"
+      }
+    },
+    "score-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "score-heading",
+        "score-breakdown-text"
+      ]
+    },
+    "score-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Score Breakdown",
+        "level": "h4"
+      }
+    },
+    "score-breakdown-text": {
+      "type": "Text",
+      "props": {
+        "text": "Trending #1+2, both >5%+2, vol/mcap 0.14+2, RS vs BTC/ETH+2, 24h>0+1, 7d>0+1 = 10/10",
+        "variant": "body"
+      }
+    },
+    "catalyst-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "catalyst-heading",
+        "catalyst-text"
+      ]
+    },
+    "catalyst-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Catalyst",
+        "level": "h4"
+      }
+    },
+    "catalyst-text": {
+      "type": "Text",
+      "props": {
+        "text": "Bonsai post-quantum upgrade entering activation window (announced Dec 3, \"within weeks\") — Bonsai introduces post-quantum signatures; US spot ZEC ETF inflows on fourth straight day",
+        "variant": "body"
+      }
+    },
+    "risk-token": {
+      "type": "Alert",
+      "props": {
+        "title": "Risk",
+        "message": "ZEC pulled back from $900 peak to $700 already — Bonsai launch delay or technical issue unwinds the bounce; privacy coin regulatory risk persists",
+        "type": "warning"
+      }
+    },
+    "recent-picks": {
+      "type": "Text",
+      "props": {
+        "text": "Vs recent picks: last picked Dec 4 (outside 7-day gate); today's move is a fresh leg on upgrade-activation timing",
+        "variant": "caption"
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "market-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "market-header",
+        "market-odds-grid",
+        "market-details",
+        "fair-section",
+        "thesis-section",
+        "risk-market",
+        "sources-footer"
+      ]
+    },
+    "market-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "market-title",
+        "market-badge"
+      ]
+    },
+    "market-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Boxing: Jake Paul vs. Cédric Doumbé",
+        "level": "h3"
+      }
+    },
+    "market-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "HIGH | 14.5pp edge",
+        "variant": "default"
+      }
+    },
+    "market-odds-grid": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "stat-odds-yes",
+        "stat-odds-no"
+      ]
+    },
+    "stat-odds-yes": {
+      "type": "Stat",
+      "props": {
+        "label": "YES (Paul wins)",
+        "value": "69.5¢"
+      }
+    },
+    "stat-odds-no": {
+      "type": "Stat",
+      "props": {
+        "label": "NO (Doumbé wins)",
+        "value": "30.5¢"
+      }
+    },
+    "market-details": {
+      "type": "Text",
+      "props": {
+        "text": "24h Volume: $413k | Resolves: 2026-12-25",
+        "variant": "caption"
+      }
+    },
+    "fair-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "fair-heading",
+        "fair-text"
+      ]
+    },
+    "fair-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Fair YES: ~55%",
+        "level": "h4"
+      }
+    },
+    "fair-text": {
+      "type": "Text",
+      "props": {
+        "text": "Inputs: Paul KO'd by Anthony Joshua exposing chin, Doumbé's elite MMA/kickboxing KO credentials, public odds listing Paul at ~64% despite recent loss",
+        "variant": "body"
+      }
+    },
+    "thesis-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "thesis-heading",
+        "thesis-text"
+      ]
+    },
+    "thesis-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Thesis",
+        "level": "h4"
+      }
+    },
+    "thesis-text": {
+      "type": "Text",
+      "props": {
+        "text": "Market overprices Paul post-Joshua KO loss — Doumbé's striking power is fully applicable in boxing; 30.5¢ for an elite knockout artist is cheap",
+        "variant": "body"
+      }
+    },
+    "risk-market": {
+      "type": "Alert",
+      "props": {
+        "title": "Risk",
+        "message": "Paul's size and conditioning advantage could dominate on points; judges' decision scenarios historically favor Paul",
+        "type": "warning"
+      }
+    },
+    "sources-footer": {
+      "type": "Text",
+      "props": {
+        "text": "Sources: cg=ok, dex=fail, poly=ok | Not financial advice — pattern-matching only",
+        "variant": "muted"
+      }
+    }
+  }
+}
