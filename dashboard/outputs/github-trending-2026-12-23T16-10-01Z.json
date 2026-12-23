@@ -1,0 +1,261 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "GitHub Trending — 2026-12-23"
+      },
+      "children": [
+        "text-thin-day",
+        "sep-1",
+        "section-top-pick",
+        "sep-2",
+        "section-devtools",
+        "sep-3",
+        "section-web-apps",
+        "sep-4",
+        "text-sources"
+      ]
+    },
+    "text-thin-day": {
+      "type": "Text",
+      "props": {
+        "text": "Thin day — most of this week's slate is still holding the chart. 2 picks after dedup.",
+        "variant": "body"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-top-pick": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-top-pick",
+        "item-anarlog-top"
+      ]
+    },
+    "heading-top-pick": {
+      "type": "Heading",
+      "props": {
+        "text": "Top pick",
+        "level": "h3"
+      }
+    },
+    "item-anarlog-top": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-anarlog-top",
+        "text-anarlog-top-desc"
+      ]
+    },
+    "link-anarlog-top": {
+      "type": "StoryLink",
+      "props": {
+        "title": "fastrepl/anarlog",
+        "href": "https://github.com/fastrepl/anarlog",
+        "source": "GitHub"
+      }
+    },
+    "text-anarlog-top-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Shipping a release every day while staying on trending for 5 days straight — local-first BYOK meeting notes with no cloud dependency.",
+        "variant": "body"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-devtools": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-devtools",
+        "item-anarlog-devtools"
+      ]
+    },
+    "heading-devtools": {
+      "type": "Heading",
+      "props": {
+        "text": "Devtools",
+        "level": "h3"
+      }
+    },
+    "item-anarlog-devtools": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stack-anarlog-header",
+        "text-anarlog-details"
+      ]
+    },
+    "stack-anarlog-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "link-anarlog-devtools",
+        "stat-anarlog-stars",
+        "badge-anarlog-lang",
+        "badge-anarlog-returning"
+      ]
+    },
+    "link-anarlog-devtools": {
+      "type": "StoryLink",
+      "props": {
+        "title": "fastrepl/anarlog",
+        "href": "https://github.com/fastrepl/anarlog",
+        "source": "GitHub"
+      }
+    },
+    "stat-anarlog-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "648 today (13.7k total)"
+      }
+    },
+    "badge-anarlog-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "Rust",
+        "variant": "secondary"
+      }
+    },
+    "badge-anarlog-returning": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "outline"
+      }
+    },
+    "text-anarlog-details": {
+      "type": "Text",
+      "props": {
+        "text": "v2.0.21 out today — desktop meeting notes with BYOK, native export, and localized controls; zero cloud dependency.",
+        "variant": "body"
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-web-apps": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-web-apps",
+        "item-bootstrap"
+      ]
+    },
+    "heading-web-apps": {
+      "type": "Heading",
+      "props": {
+        "text": "Web/Apps",
+        "level": "h3"
+      }
+    },
+    "item-bootstrap": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stack-bootstrap-header",
+        "text-bootstrap-details"
+      ]
+    },
+    "stack-bootstrap-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "link-bootstrap",
+        "stat-bootstrap-stars",
+        "badge-bootstrap-lang",
+        "badge-bootstrap-returning"
+      ]
+    },
+    "link-bootstrap": {
+      "type": "StoryLink",
+      "props": {
+        "title": "twbs/bootstrap",
+        "href": "https://github.com/twbs/bootstrap",
+        "source": "GitHub"
+      }
+    },
+    "stat-bootstrap-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "310 today (176k total)"
+      }
+    },
+    "badge-bootstrap-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "JavaScript",
+        "variant": "secondary"
+      }
+    },
+    "badge-bootstrap-returning": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "outline"
+      }
+    },
+    "text-bootstrap-details": {
+      "type": "Text",
+      "props": {
+        "text": "Bootstrap 6 alpha is adding a native Datepicker — the framework's most-requested missing piece in 15 years.",
+        "variant": "body"
+      }
+    },
+    "sep-4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "text-sources": {
+      "type": "Text",
+      "props": {
+        "text": "sources: trending=ok · gh_api=ok · kept 2/20",
+        "variant": "caption"
+      }
+    }
+  }
+}

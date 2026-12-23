@@ -1,25 +1,17 @@
-*GitHub Trending — 2026-12-22*
+*GitHub Trending — 2026-12-23*
 
-*Top pick* — [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
-NVIDIA open-sourced their own sandboxed computer-use agent today — 2,494 stars in one day on a 5-month-old repo.
+Thin day — most of this week's slate is still holding the chart. 2 picks after dedup.
 
-*AI/ML*
-• [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) — ★2.5k today (7.9k total) · Python · [ACCELERATING]
-Runs desktop/browser/terminal tasks inside an isolated VM — self-hostable computer-use agent from NVIDIA.
-
-• [earendil-works/pi](https://github.com/earendil-works/pi) — ★310 today (128k total) · TypeScript · [ACCELERATING]
-Batteries-included agent runtime with TUI, unified multi-LLM API, and agent loop — full dev-agent lifecycle in one toolkit.
+*Top pick* — [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
+Shipping a release every day while staying on trending for 5 days straight — local-first BYOK meeting notes with no cloud dependency.
 
 *Devtools*
-• [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) — ★457 today (7.3k total) · Python · [RETURNING]
-Reverse-engineers any website's internal API calls into a typed SDK — no manual scraping, plug-in-ready for coding agents.
-
-• [alibaba/open-code-review](https://github.com/alibaba/open-code-review) — ★55 today (59.9k total) · Go · [RETURNING]
-LLM suggestions wired into a deterministic review pipeline — line-level diff comments without full AI hallucination exposure.
+• [fastrepl/anarlog](https://github.com/fastrepl/anarlog) — ★ 648 today (13.7k total) · Rust · [RETURNING]
+v2.0.21 out today — desktop meeting notes with BYOK, native export, and localized controls; zero cloud dependency.
 
 *Web/Apps*
-• [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) — ★110 today (7.3k total) · HTML · [RETURNING]
-43 drop-in CSS/JS page transitions with a bundled agent skill — coding agents pick and wire them without knowing the syntax.
+• [twbs/bootstrap](https://github.com/twbs/bootstrap) — ★ 310 today (176k total) · JavaScript · [RETURNING]
+Bootstrap 6 alpha is adding a native Datepicker — the framework's most-requested missing piece in 15 years.
 
 ---
-sources: trending=ok · gh_api=ok · kept 5/21
+sources: trending=ok · gh_api=ok · kept 2/20
