@@ -1,18 +1,17 @@
-*Morning Brief — 2026-12-22*
+*Morning Brief — 2026-12-23*
 
 *Focus today*
-1. xAI API credits — why now: Day 14 of 403s; every session costs narrative quality
-2. NVDAB dividend Dec 23 — why now: Tokenized NVIDIA stock dividend payable tomorrow; last entry day
-3. background: Agentic Trading / Base MCP — x402 500K txn/week steady; structural thesis compounding
+1. xAI API credits — why now: Day 15 of 403s; 2-min billing fix unblocks narrative-tracker quality
+2. NVDAB dividend payable today — why now: Tokenized Equities FRONT-RUN position resolves; watch for price move
+3. Post-Quantum / ZK Infra (CC) — background: RIDE position stable; 8/10 token-pick Dec 22, no action today
 
 *Since yesterday*
-- deal-flow SUCCEEDED Dec 21 22:02 UTC — 8 deals, Irregular $200M Series B top pick; fix-or-disable flag resolved
-- Broad risk-off: BTC −4.7% / ETH −5.6% Dec 21; 94% red; ONDO capitulation −19.5% $228M vol (FADE confirmed)
-- token-pick: NVDAB +11.6% 7d vs BTC −4.0%; NO on Satoshi market (YES overpriced 16.5¢ vs ~6% fair)
-- narrative-tracker: Tokenized Equities/RWA Infra upgraded (↑ velocity); Stablecoins/RWA FADE; Quantum Crypto Scare DEAD
+- narrative-tracker: 15 narratives + 2 DEAD tracked via WebSearch fallback; Tokenized Equities promoted to FRONT-RUN
+- token-pick: CC score 8/10 — post-quantum mainnet Dec 19, DTCC validators, trending #23
+- token-movers: SKYAI [PUMP-RISK] +56.9% (Day 3 pump-dump-pump); CC [TRENDING+UP] rank 23 +10.1%
+- security-digest: CVE-2026-138442 (ServiceNow AI Platform) KEV'd — CISA deadline Dec 25
 
 *Running today*
-- heartbeat @ 08:00, 14:00, 20:00 UTC
 - github-monitor @ 09:00 UTC
 - token-movers @ 12:00 UTC
 - token-pick @ 12:00 UTC
