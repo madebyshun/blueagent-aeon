@@ -1,0 +1,985 @@
+{
+  "root": "main-card",
+  "state": {},
+  "elements": {
+    "main-card": {
+      "type": "Card",
+      "props": {
+        "title": "Security Digest — 2026-12-24",
+        "description": "Verdict: 3 actively exploited (KEV, CISA deadlines overdue), 5 to patch this week, 3 to monitor. Sources: KEV, GH Advisory, EPSS"
+      },
+      "children": [
+        "summary-badges",
+        "sep-1",
+        "patch-today-section",
+        "sep-2",
+        "patch-week-section",
+        "sep-3",
+        "monitor-section"
+      ]
+    },
+    "summary-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "badge-exploited",
+        "badge-patch-week",
+        "badge-monitor"
+      ]
+    },
+    "badge-exploited": {
+      "type": "Badge",
+      "props": {
+        "text": "3 Actively Exploited",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "badge-patch-week": {
+      "type": "Badge",
+      "props": {
+        "text": "5 Patch This Week",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "badge-monitor": {
+      "type": "Badge",
+      "props": {
+        "text": "3 Monitor",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "patch-today-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "patch-today-alert",
+        "item-cve-146859",
+        "item-cve-155112",
+        "item-cve-133146"
+      ]
+    },
+    "patch-today-alert": {
+      "type": "Alert",
+      "props": {
+        "title": "PATCH TODAY",
+        "type": "error"
+      },
+      "children": []
+    },
+    "item-cve-146859": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-146859",
+        "text-146859-product",
+        "badges-146859",
+        "text-146859-details",
+        "action-146859"
+      ]
+    },
+    "link-146859": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-146859",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+        "source": "NVD"
+      },
+      "children": []
+    },
+    "text-146859-product": {
+      "type": "Text",
+      "props": {
+        "text": "Mitel MiCollab AWV (≤10.3.0.18)",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "badges-146859": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-146859-kev",
+        "badge-146859-epss",
+        "badge-146859-cvss"
+      ]
+    },
+    "badge-146859-kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV Dec 18",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "badge-146859-epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.032",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "badge-146859-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 7.2",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "text-146859-details": {
+      "type": "Text",
+      "props": {
+        "text": "Auth admin OS cmd injection in AWV component. Confirmed exploited Dec 2026. CISA due Dec 21 (overdue 3d).",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "action-146859": {
+      "type": "Alert",
+      "props": {
+        "message": "Patch MiCollab to ≥10.3.1 today",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "item-cve-155112": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-155112",
+        "text-155112-product",
+        "badges-155112",
+        "text-155112-details",
+        "action-155112"
+      ]
+    },
+    "link-155112": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-155112",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
+        "source": "NVD"
+      },
+      "children": []
+    },
+    "text-155112-product": {
+      "type": "Text",
+      "props": {
+        "text": "Mitel MiCollab AWV (≤10.3.0.18)",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "badges-155112": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-155112-kev",
+        "badge-155112-epss",
+        "badge-155112-cvss"
+      ]
+    },
+    "badge-155112-kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV Dec 18",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "badge-155112-epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.031",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "badge-155112-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 8.8",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "text-155112-details": {
+      "type": "Text",
+      "props": {
+        "text": "Auth cmd injection via insufficient param sanitization. Confirmed exploited. CISA due Dec 21 (overdue 3d).",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "action-155112": {
+      "type": "Alert",
+      "props": {
+        "message": "Patch MiCollab to ≥10.3.1 today",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "item-cve-133146": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-133146",
+        "text-133146-product",
+        "badges-133146",
+        "text-133146-details",
+        "action-133146"
+      ]
+    },
+    "link-133146": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-133146",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+        "source": "NVD"
+      },
+      "children": []
+    },
+    "text-133146-product": {
+      "type": "Text",
+      "props": {
+        "text": "Ping Identity PingAM (7.0–8.1.1)",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "badges-133146": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-133146-kev",
+        "badge-133146-epss",
+        "badge-133146-cvss"
+      ]
+    },
+    "badge-133146-kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV Dec 17",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "badge-133146-epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.029",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "badge-133146-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 9.8",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "text-133146-details": {
+      "type": "Text",
+      "props": {
+        "text": "Unauth: register username colliding with reserved identity → elevated access. CISA due Dec 20 (overdue 4d).",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "action-133146": {
+      "type": "Alert",
+      "props": {
+        "message": "Upgrade PingAM to ≥8.1.2 or apply Ping Identity patch today",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "patch-week-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "patch-week-alert",
+        "item-cve-146868",
+        "item-cve-155111",
+        "item-ghsa-8xxh",
+        "item-ghsa-26xg",
+        "item-ghsa-x439"
+      ]
+    },
+    "patch-week-alert": {
+      "type": "Alert",
+      "props": {
+        "title": "PATCH THIS WEEK",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "item-cve-146868": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-146868",
+        "text-146868-product",
+        "badges-146868",
+        "text-146868-details",
+        "action-146868"
+      ]
+    },
+    "link-146868": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-146868",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+        "source": "NVD"
+      },
+      "children": []
+    },
+    "text-146868-product": {
+      "type": "Text",
+      "props": {
+        "text": "Mitel MiCollab/MiVoice",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "badges-146868": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-146868-kev",
+        "badge-146868-epss"
+      ]
+    },
+    "badge-146868-kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV Dec 18",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "badge-146868-epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.025",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "text-146868-details": {
+      "type": "Text",
+      "props": {
+        "text": "Auth file upload → arbitrary code exec in web server context. CISA due Dec 21 (overdue).",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "action-146868": {
+      "type": "Alert",
+      "props": {
+        "message": "Schedule MiCollab/MiVoice vendor patch",
+        "type": "info"
+      },
+      "children": []
+    },
+    "item-cve-155111": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-155111",
+        "text-155111-product",
+        "badges-155111",
+        "text-155111-details",
+        "action-155111"
+      ]
+    },
+    "link-155111": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-155111",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
+        "source": "NVD"
+      },
+      "children": []
+    },
+    "text-155111-product": {
+      "type": "Text",
+      "props": {
+        "text": "Mitel MiCollab AWV",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "badges-155111": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-155111-kev",
+        "badge-155111-epss"
+      ]
+    },
+    "badge-155111-kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV Dec 18",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "badge-155111-epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.017",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "text-155111-details": {
+      "type": "Text",
+      "props": {
+        "text": "Insecure AWV default → unauth pre-staged malicious content. CISA due Dec 21 (overdue).",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "action-155111": {
+      "type": "Alert",
+      "props": {
+        "message": "Schedule MiCollab patch; harden AWV config per Mitel advisory",
+        "type": "info"
+      },
+      "children": []
+    },
+    "item-ghsa-8xxh": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-ghsa-8xxh",
+        "text-ghsa-8xxh-product",
+        "badges-ghsa-8xxh",
+        "text-ghsa-8xxh-details",
+        "action-ghsa-8xxh"
+      ]
+    },
+    "link-ghsa-8xxh": {
+      "type": "StoryLink",
+      "props": {
+        "title": "GHSA-8xxh-v4vc-qvm4",
+        "href": "https://github.com/advisories/GHSA-8xxh-v4vc-qvm4",
+        "source": "GitHub Advisory"
+      },
+      "children": []
+    },
+    "text-ghsa-8xxh-product": {
+      "type": "Text",
+      "props": {
+        "text": "openclaw (npm) · CVE-2026-100580",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "badges-ghsa-8xxh": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-ghsa-8xxh-cvss",
+        "badge-ghsa-8xxh-epss"
+      ]
+    },
+    "badge-ghsa-8xxh-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 8.8",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "badge-ghsa-8xxh-epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.003",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "text-ghsa-8xxh-details": {
+      "type": "Text",
+      "props": {
+        "text": "Cron tool bypasses command allowlist via mixed-case payloads.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "action-ghsa-8xxh": {
+      "type": "Alert",
+      "props": {
+        "message": "Schedule upgrade: openclaw → see advisory for patched version",
+        "type": "info"
+      },
+      "children": []
+    },
+    "item-ghsa-26xg": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-ghsa-26xg",
+        "text-ghsa-26xg-product",
+        "badges-ghsa-26xg",
+        "text-ghsa-26xg-details",
+        "action-ghsa-26xg"
+      ]
+    },
+    "link-ghsa-26xg": {
+      "type": "StoryLink",
+      "props": {
+        "title": "GHSA-26xg-pprf-xrpv",
+        "href": "https://github.com/advisories/GHSA-26xg-pprf-xrpv",
+        "source": "GitHub Advisory"
+      },
+      "children": []
+    },
+    "text-ghsa-26xg-product": {
+      "type": "Text",
+      "props": {
+        "text": "zeep (pip) · CVE-2026-150361",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "badges-ghsa-26xg": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-ghsa-26xg-cvss",
+        "badge-ghsa-26xg-epss"
+      ]
+    },
+    "badge-ghsa-26xg-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 8.7",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "badge-ghsa-26xg-epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.004",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "text-ghsa-26xg-details": {
+      "type": "Text",
+      "props": {
+        "text": "XML Signature Wrapping attack in WS-Security verification.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "action-ghsa-26xg": {
+      "type": "Alert",
+      "props": {
+        "message": "Schedule upgrade: zeep → see advisory for patched version",
+        "type": "info"
+      },
+      "children": []
+    },
+    "item-ghsa-x439": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-ghsa-x439",
+        "text-ghsa-x439-product",
+        "badges-ghsa-x439",
+        "text-ghsa-x439-details",
+        "action-ghsa-x439"
+      ]
+    },
+    "link-ghsa-x439": {
+      "type": "StoryLink",
+      "props": {
+        "title": "GHSA-x439-jhfh-v9x2",
+        "href": "https://github.com/advisories/GHSA-x439-jhfh-v9x2",
+        "source": "GitHub Advisory"
+      },
+      "children": []
+    },
+    "text-ghsa-x439-product": {
+      "type": "Text",
+      "props": {
+        "text": "chrome-devtools-axi (npm) · CVE-2026-102343",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "badges-ghsa-x439": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-ghsa-x439-cvss",
+        "badge-ghsa-x439-epss"
+      ]
+    },
+    "badge-ghsa-x439-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 8.3",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "badge-ghsa-x439-epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.005",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "text-ghsa-x439-details": {
+      "type": "Text",
+      "props": {
+        "text": "DNS rebinding against unauthenticated local dev bridge → RCE.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "action-ghsa-x439": {
+      "type": "Alert",
+      "props": {
+        "message": "Schedule upgrade: chrome-devtools-axi → see advisory for patched version",
+        "type": "info"
+      },
+      "children": []
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "monitor-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "monitor-alert",
+        "item-ghsa-6v4p",
+        "item-ghsa-wm65",
+        "item-ghsa-qq8c"
+      ]
+    },
+    "monitor-alert": {
+      "type": "Alert",
+      "props": {
+        "title": "MONITOR",
+        "type": "info"
+      },
+      "children": []
+    },
+    "item-ghsa-6v4p": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-ghsa-6v4p",
+        "text-ghsa-6v4p-product",
+        "badges-ghsa-6v4p",
+        "text-ghsa-6v4p-details",
+        "action-ghsa-6v4p"
+      ]
+    },
+    "link-ghsa-6v4p": {
+      "type": "StoryLink",
+      "props": {
+        "title": "GHSA-6v4p-4w5x-9fp2",
+        "href": "https://github.com/advisories/GHSA-6v4p-4w5x-9fp2",
+        "source": "GitHub Advisory"
+      },
+      "children": []
+    },
+    "text-ghsa-6v4p-product": {
+      "type": "Text",
+      "props": {
+        "text": "suricata-update (pip) · CVE-2026-63347",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "badges-ghsa-6v4p": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-ghsa-6v4p-cvss",
+        "badge-ghsa-6v4p-epss"
+      ]
+    },
+    "badge-ghsa-6v4p-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 8.1",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "badge-ghsa-6v4p-epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.015",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "text-ghsa-6v4p-details": {
+      "type": "Text",
+      "props": {
+        "text": "Rule archive path traversal → arbitrary file write; no patch confirmed yet.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "action-ghsa-6v4p": {
+      "type": "Alert",
+      "props": {
+        "message": "Track fix; avoid running suricata-update as root",
+        "type": "info"
+      },
+      "children": []
+    },
+    "item-ghsa-wm65": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-ghsa-wm65",
+        "text-ghsa-wm65-product",
+        "badges-ghsa-wm65",
+        "text-ghsa-wm65-details",
+        "action-ghsa-wm65"
+      ]
+    },
+    "link-ghsa-wm65": {
+      "type": "StoryLink",
+      "props": {
+        "title": "GHSA-wm65-64rq-rh8r",
+        "href": "https://github.com/advisories/GHSA-wm65-64rq-rh8r",
+        "source": "GitHub Advisory"
+      },
+      "children": []
+    },
+    "text-ghsa-wm65-product": {
+      "type": "Text",
+      "props": {
+        "text": "wsgidav (pip) · CVE-2026-55560",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "badges-ghsa-wm65": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-ghsa-wm65-cvss",
+        "badge-ghsa-wm65-epss"
+      ]
+    },
+    "badge-ghsa-wm65-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 7.4",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "badge-ghsa-wm65-epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.005",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "text-ghsa-wm65-details": {
+      "type": "Text",
+      "props": {
+        "text": "Symlink escape bypasses FilesystemProvider containment; Dec 23 advisory.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "action-ghsa-wm65": {
+      "type": "Alert",
+      "props": {
+        "message": "Track wsgidav; restrict filesystem provider root to trusted paths",
+        "type": "info"
+      },
+      "children": []
+    },
+    "item-ghsa-qq8c": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-ghsa-qq8c",
+        "text-ghsa-qq8c-product",
+        "badges-ghsa-qq8c",
+        "text-ghsa-qq8c-details",
+        "action-ghsa-qq8c"
+      ]
+    },
+    "link-ghsa-qq8c": {
+      "type": "StoryLink",
+      "props": {
+        "title": "GHSA-qq8c-fch4-cxq7",
+        "href": "https://github.com/advisories/GHSA-qq8c-fch4-cxq7",
+        "source": "GitHub Advisory"
+      },
+      "children": []
+    },
+    "text-ghsa-qq8c-product": {
+      "type": "Text",
+      "props": {
+        "text": "crw-server (crates.io) · CVE-2026-102288",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "badges-ghsa-qq8c": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-ghsa-qq8c-cvss",
+        "badge-ghsa-qq8c-epss"
+      ]
+    },
+    "badge-ghsa-qq8c-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 7.3",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "badge-ghsa-qq8c-epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.006",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "text-ghsa-qq8c-details": {
+      "type": "Text",
+      "props": {
+        "text": "Admin and metrics routes unauthenticated; no fix yet.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "action-ghsa-qq8c": {
+      "type": "Alert",
+      "props": {
+        "message": "Track crw-server; block admin/metrics routes at network level",
+        "type": "info"
+      },
+      "children": []
+    }
+  }
+}
