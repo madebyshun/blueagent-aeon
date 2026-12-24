@@ -1,0 +1,282 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "Daily Pick — 2026-12-24"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "section-ena",
+        "sep-main",
+        "section-market"
+      ]
+    },
+    "section-ena": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-ena",
+        "stack-ena-header",
+        "stat-price",
+        "stat-mcap",
+        "stat-volume",
+        "text-ratio",
+        "text-score",
+        "sep-ena1",
+        "heading-catalyst",
+        "text-catalyst1",
+        "text-catalyst2",
+        "sep-ena2",
+        "alert-risk-ena",
+        "text-sources"
+      ]
+    },
+    "heading-ena": {
+      "type": "Heading",
+      "props": {
+        "text": "Token: ENA",
+        "level": "h3"
+      }
+    },
+    "stack-ena-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-high-ena",
+        "badge-signal"
+      ]
+    },
+    "badge-high-ena": {
+      "type": "Badge",
+      "props": {
+        "text": "HIGH",
+        "variant": "destructive"
+      }
+    },
+    "badge-signal": {
+      "type": "Badge",
+      "props": {
+        "text": "signal 8/10",
+        "variant": "default"
+      }
+    },
+    "stat-price": {
+      "type": "Stat",
+      "props": {
+        "label": "Price",
+        "value": "$0.132",
+        "delta": "+3.3% 24h / +12.5% 7d",
+        "trend": "up"
+      }
+    },
+    "stat-mcap": {
+      "type": "Stat",
+      "props": {
+        "label": "Market Cap",
+        "value": "$1.79B"
+      }
+    },
+    "stat-volume": {
+      "type": "Stat",
+      "props": {
+        "label": "Volume",
+        "value": "$348M"
+      }
+    },
+    "text-ratio": {
+      "type": "Text",
+      "props": {
+        "text": "vol/mcap: 0.19",
+        "variant": "caption"
+      }
+    },
+    "text-score": {
+      "type": "Text",
+      "props": {
+        "text": "Score breakdown: trending+2, vol/mcap+2, RS vs BTC/ETH 7d+2, 24h>0+1, 7d>0+1 = 8/10",
+        "variant": "caption"
+      }
+    },
+    "sep-ena1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-catalyst": {
+      "type": "Heading",
+      "props": {
+        "text": "Catalyst",
+        "level": "h4"
+      }
+    },
+    "text-catalyst1": {
+      "type": "Text",
+      "props": {
+        "text": "Ethena Pay token locking live Dec 17 — ENA holders lock 6 months for card tier upgrades, mechanical demand",
+        "variant": "body"
+      }
+    },
+    "text-catalyst2": {
+      "type": "Text",
+      "props": {
+        "text": "Tether strategic investment Dec 8 adds institutional credibility",
+        "variant": "body"
+      }
+    },
+    "sep-ena2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "alert-risk-ena": {
+      "type": "Alert",
+      "props": {
+        "title": "Risk",
+        "message": "Buyback fee-switch requires $7.5B USDe supply (current $4.76B, 36% gap) — price running ahead of the actual trigger",
+        "type": "warning"
+      }
+    },
+    "text-sources": {
+      "type": "Text",
+      "props": {
+        "text": "Sources: cg=ok, dex=fail, poly=ok",
+        "variant": "caption"
+      }
+    },
+    "sep-main": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-market": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-market",
+        "stack-market-header",
+        "text-current-odds",
+        "text-24hvol-resolves",
+        "stat-fair-yes",
+        "text-fair-inputs",
+        "heading-thesis",
+        "text-thesis",
+        "alert-risk-market",
+        "alert-disclaimer"
+      ]
+    },
+    "heading-market": {
+      "type": "Heading",
+      "props": {
+        "text": "Market: Will Variational launch a token by Dec 31, 2026?",
+        "level": "h3"
+      }
+    },
+    "stack-market-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-high-market",
+        "badge-edge"
+      ]
+    },
+    "badge-high-market": {
+      "type": "Badge",
+      "props": {
+        "text": "HIGH",
+        "variant": "destructive"
+      }
+    },
+    "badge-edge": {
+      "type": "Badge",
+      "props": {
+        "text": "edge 16pp",
+        "variant": "default"
+      }
+    },
+    "text-current-odds": {
+      "type": "Text",
+      "props": {
+        "text": "Current: YES 34¢ / NO 66¢",
+        "variant": "body"
+      }
+    },
+    "text-24hvol-resolves": {
+      "type": "Text",
+      "props": {
+        "text": "24h vol: $382k | Resolves: Jan 1, 2027",
+        "variant": "caption"
+      }
+    },
+    "stat-fair-yes": {
+      "type": "Stat",
+      "props": {
+        "label": "Fair YES",
+        "value": "~18%"
+      }
+    },
+    "text-fair-inputs": {
+      "type": "Text",
+      "props": {
+        "text": "Inputs: no TGE announcement as of Dec 24 with 7 days left, market already dropped from 67.8%→33.8% since Nov 26 as informed flow priced slip, Christmas-week token launches are rare",
+        "variant": "caption"
+      }
+    },
+    "heading-thesis": {
+      "type": "Heading",
+      "props": {
+        "text": "Thesis",
+        "level": "h4"
+      }
+    },
+    "text-thesis": {
+      "type": "Text",
+      "props": {
+        "text": "Bet NO — holiday week + zero announcement = almost certainly slips to Q1 2027; NO at 66¢ targets ~82¢ at resolution",
+        "variant": "body"
+      }
+    },
+    "alert-risk-market": {
+      "type": "Alert",
+      "props": {
+        "title": "Risk",
+        "message": "Variational could stealth-launch without pre-announcement; silent exchange coordination could flip this overnight",
+        "type": "warning"
+      }
+    },
+    "alert-disclaimer": {
+      "type": "Alert",
+      "props": {
+        "title": "Disclaimer",
+        "message": "not financial advice — pattern-matching only",
+        "type": "info"
+      }
+    }
+  }
+}
