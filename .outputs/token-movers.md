@@ -1,37 +1,37 @@
-*Token Movers — 2026-12-23*
+*Token Movers — 2026-12-24*
 
-_Broad risk-on — >90% of non-stables in top 100 are green; median top-50 ~+3.5%; BTC +4.1% leads a session where every sector participates._
+_Strong risk-on Christmas Eve — ~90% of top-100 non-stables green, median ~+3.5%; BTC +5.6% leads broad rally with ZK and privacy tokens outperforming._
 
 *Top Winners (24h)*
-1. ZEC (Zcash) — $705  +19.4% / 7d +15.8% / 1h +0.3%  •  $1.72B / #11  [TRENDING+UP][MAJOR]
-2. STRK (Starknet) — $0.05583  +14.0% / 7d +39.8% / 1h +2.0%  •  $243M / #100  [TRENDING+UP]
-3. WLD (Worldcoin) — $0.2630  +12.1% / 7d +37.2% / 1h +3.0%  •  $176M / #64
-4. ENA (Ethena) — $0.1283  +11.8% / 7d +29.9% / 1h +2.6%  •  $365M / #43  [TRENDING+UP]
-5. KAS (Kaspa) — $0.02259  +8.5% / 7d +6.0% / 1h +0.1%  •  $12.6M / #80
-6. VVV (Venice Token) — $30.62  +8.0% / 7d +27.3% / 1h +1.3%  •  $50.6M / #51  [TRENDING+UP]
-7. NEAR (NEAR Protocol) — $2.20  +7.9% / 7d +1.0% / 1h +1.0%  •  $418M / #27
-8. ARB (Arbitrum) — $0.1068  +7.4% / 7d +8.9% / 1h +1.0%  •  $123M / #72
-9. LIT (Lighter) — $2.33  +7.1% / 7d +9.4% / 1h +1.1%  •  $50.5M / #87
-10. ONDO (Ondo) — $0.1593  +6.9% / 7d −20.3% / 1h −0.5%  •  $118M / #71  [FADE]
+1. STRK (Starknet) — $0.0660  +18.1% / 7d +51.7% / 1h −1.6%  •  $224M / #92  [TRENDING+UP][BREAKOUT]
+2. PUMP (Pump.fun) — $0.003055  +16.8% / 7d +19.8% / 1h −0.1%  •  $194M / #62
+3. BTW (Bitway) — $1.015  +14.8% / 7d −71.9% / 1h −2.4%  •  $15.5M / #76
+4. APEPE (Ape and Pepe) — $0.000001770  +13.2% / 7d +3.4% / 1h −0.5%  •  $12.2M / #107
+5. SENT (Sentient) — $0.02870  +11.7% / 7d +3.6% / 1h +0.4%  •  $15.3M / #142
+6. ZEC (Zcash) — $784.0  +11.7% / 7d +18.5% / 1h +1.5%  •  $951M / #11  [TRENDING+UP][MAJOR]
+7. BR (Bedrock) — $0.3561  +11.4% / 7d −8.2% / 1h −0.9%  •  $3.2M / #217
+8. MET (Meteora) — $0.1695  +10.9% / 7d +10.9% / 1h +0.2%  •  $8.5M / #230
+9. XMR (Monero) — $389.8  +10.2% / 7d +10.7% / 1h +2.4%  •  $54.4M / #15  [MAJOR]
+10. VVV (Venice Token) — $33.46  +9.8% / 7d +28.5% / 1h −1.0%  •  $71.3M / #47  [TRENDING+UP]
 
 *Top Losers (24h)*
-1. BTW (Bitway) — $0.8776  −25.1% / 7d −74.5% / 1h +10.3%  •  $24.8M / #82
-2. CC (Canton) — $0.07797  −7.8% / 7d +10.4% / 1h −0.1%  •  $10.7M / #24
-3. RAIN (Rain) — $0.001549  −6.6% / 7d −7.7% / 1h −1.5%  •  $2.26M / #59
-4. XMR (Monero) — $358.02  −3.2% / 7d +0.6% / 1h −1.1%  •  $71.1M / #15  [MAJOR]
-5. NIGHT (Midnight) — $0.03598  −1.8% / 7d +10.9% / 1h −0.9%  •  $13.1M / #84
+1. DRV (Derive) — $0.3305  −2.1% / 7d −0.7% / 1h +0.1%  •  $5.9M / #112
+2. DBR (deBridge) — $0.01437  −2.1% / 7d +3.7% / 1h −0.4%  •  $2.3M / #239
+3. PEARL (Pearl) — $1.42  −1.7% / 7d −13.7% / 1h +0.7%  •  $8.6M / #88
+4. MORPHO (Morpho) — $1.53  −0.9% / 7d +4.9% / 1h +1.6%  •  $17.4M / #61
+5. JST (JUST) — $0.1682  −0.6% / 7d +4.2% / 1h +0.1%  •  $17.3M / #54
 
 *Trending*
-1. ZEC (Zcash) — #11, $703, +18.5%  [TRENDING+UP]
-2. STRK (Starknet) — #100, $0.05613, +14.7%  [TRENDING+UP]
-3. BTC (Bitcoin) — #1, $46,831, +4.1%
-4. SOL (Solana) — #7, $59.04, +3.7%
-5. VVV (Venice Token) — #51, $30.80, +8.5%  [TRENDING+UP]
-6. HYPE (Hyperliquid) — #10, $68.37, +6.3%
-7. ENA (Ethena) — #43, $0.1272, +10.4%  [TRENDING+UP]
+1. ZEC (Zcash) — #11, $784, 24h +11.7%  [TRENDING+UP]
+2. BTC (Bitcoin) — #1, $49,576, 24h +5.8%
+3. TRUMP (Official Trump) — #122, $0.767, 24h +1.0%
+4. VVV (Venice Token) — #47, $33.40, 24h +9.9%  [TRENDING+UP]
+5. TAO (Bittensor) — #39, $170.4, 24h +2.8%
+6. XRP (XRP) — #6, $0.813, 24h +6.1%
+7. ONDO (Ondo) — #70, $0.167, 24h +6.2%
 
 *Notable*
-• ZEC: trending #1 + rank 11 large-cap +19.4% on $1.72B vol — strongest single signal of the session
-• ENA: reversed Dec 22 loser −5.3% → today +11.8% / 7d +29.9%, now trending — DeFi yield recovery
-• STRK: +14% / 7d +39.8% trending — ZK/Post-Quantum narrative sustaining; compounding Dec run
-• DIA: rank 658, +90%, trending — PUMP-RISK, no catalyst, treat as noise
+• STRK: trending + up 18.1% / 7d +51.7% — ZK infra [BREAKOUT] confirmed 3rd consecutive day; AI Infra > Agent Token Rotation playing out
+• ZEC: [TRENDING+UP][MAJOR] +11.7% day 2 — Bonsai/NU8 activated Dec 17 (not imminent); dev team resignation unpriced bearish overhang; watch for fade
+• BTW: reversed Dec 22 −24.0% / Dec 23 −25.1% → +14.8% today; 7d still −71.9% — no catalyst found; pump-dump pattern
+• VVV: [TRENDING+UP] +9.8% / 7d +28.5% — Dec 21 selloff recovery holds; Venice Protocol AI privacy narrative intact
