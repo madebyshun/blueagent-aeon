@@ -1,0 +1,403 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "GitHub Trending — 2026-12-24"
+      },
+      "children": [
+        "top-pick-label",
+        "orca-link",
+        "orca-desc",
+        "sep1",
+        "infra-label",
+        "infra-items",
+        "sep2",
+        "devtools-label",
+        "devtools-items",
+        "sep3",
+        "aiml-label",
+        "aiml-items",
+        "sep4",
+        "sources-text"
+      ]
+    },
+    "top-pick-label": {
+      "type": "Heading",
+      "props": {
+        "text": "Top pick",
+        "level": "h3"
+      }
+    },
+    "orca-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "stablyai/orca",
+        "href": "https://github.com/stablyai/orca"
+      }
+    },
+    "orca-desc": {
+      "type": "Text",
+      "props": {
+        "text": "The standout today is an agent fleet orchestrator — the multiplier layer between AI coding capabilities and human bandwidth, running your Claude Code and Codex subscriptions as a 24/7 bot fleet.",
+        "variant": "body"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "infra-label": {
+      "type": "Heading",
+      "props": {
+        "text": "Infra",
+        "level": "h3"
+      }
+    },
+    "infra-items": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "infra-1",
+        "infra-2",
+        "infra-3"
+      ]
+    },
+    "infra-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "infra-1-link",
+        "infra-1-meta",
+        "infra-1-desc"
+      ]
+    },
+    "infra-1-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "stablyai/orca",
+        "href": "https://github.com/stablyai/orca",
+        "source": "TypeScript"
+      }
+    },
+    "infra-1-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "infra-1-stars",
+        "infra-1-badge"
+      ]
+    },
+    "infra-1-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "210k",
+        "delta": "+3k today",
+        "trend": "up"
+      }
+    },
+    "infra-1-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "outline"
+      }
+    },
+    "infra-1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Runs Claude Code and Codex subscriptions as a persistent agent fleet across desktop, mobile, and remote — one orchestration dashboard, many parallel bots.",
+        "variant": "body"
+      }
+    },
+    "infra-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "infra-2-link",
+        "infra-2-meta",
+        "infra-2-desc"
+      ]
+    },
+    "infra-2-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "anthropics/sandbox-runtime",
+        "href": "https://github.com/anthropics/sandbox-runtime",
+        "source": "TypeScript"
+      }
+    },
+    "infra-2-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "infra-2-stars",
+        "infra-2-badge"
+      ]
+    },
+    "infra-2-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "8.2k",
+        "delta": "+429 today",
+        "trend": "up"
+      }
+    },
+    "infra-2-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "outline"
+      }
+    },
+    "infra-2-desc": {
+      "type": "Text",
+      "props": {
+        "text": "OS-level filesystem and network isolation for untrusted AI-generated code — no Docker required, lighter than a container.",
+        "variant": "body"
+      }
+    },
+    "infra-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "infra-3-link",
+        "infra-3-meta",
+        "infra-3-desc"
+      ]
+    },
+    "infra-3-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "pydantic/monty",
+        "href": "https://github.com/pydantic/monty",
+        "source": "Rust"
+      }
+    },
+    "infra-3-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "infra-3-stars",
+        "infra-3-badge"
+      ]
+    },
+    "infra-3-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "9.7k",
+        "delta": "+124 today",
+        "trend": "up"
+      }
+    },
+    "infra-3-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "outline"
+      }
+    },
+    "infra-3-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Pydantic team's Rust-native Python sandbox — isolates AI-generated code without a VM or bare subprocess exposure.",
+        "variant": "body"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "devtools-label": {
+      "type": "Heading",
+      "props": {
+        "text": "Devtools",
+        "level": "h3"
+      }
+    },
+    "devtools-items": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "devtools-1"
+      ]
+    },
+    "devtools-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "devtools-1-link",
+        "devtools-1-meta",
+        "devtools-1-desc"
+      ]
+    },
+    "devtools-1-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "pingdotgg/t3code",
+        "href": "https://github.com/pingdotgg/t3code",
+        "source": "TypeScript"
+      }
+    },
+    "devtools-1-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "devtools-1-stars",
+        "devtools-1-badge"
+      ]
+    },
+    "devtools-1-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "110k",
+        "delta": "+1k today",
+        "trend": "up"
+      }
+    },
+    "devtools-1-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "outline"
+      }
+    },
+    "devtools-1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Remote-controls Claude Code and Codex from your phone or browser — approve, redirect, or pause running agents when away from your desk.",
+        "variant": "body"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "aiml-label": {
+      "type": "Heading",
+      "props": {
+        "text": "AI/ML",
+        "level": "h3"
+      }
+    },
+    "aiml-items": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "aiml-1"
+      ]
+    },
+    "aiml-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "aiml-1-link",
+        "aiml-1-meta",
+        "aiml-1-desc"
+      ]
+    },
+    "aiml-1-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Thysrael/Horizon",
+        "href": "https://github.com/Thysrael/Horizon",
+        "source": "Python"
+      }
+    },
+    "aiml-1-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "aiml-1-stars",
+        "aiml-1-badge"
+      ]
+    },
+    "aiml-1-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "16.7k",
+        "delta": "+360 today",
+        "trend": "up"
+      }
+    },
+    "aiml-1-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "outline"
+      }
+    },
+    "aiml-1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Self-hosted AI news radar that compiles daily briefings in English and Chinese from configurable source lists.",
+        "variant": "body"
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "sources-text": {
+      "type": "Text",
+      "props": {
+        "text": "sources: trending=ok · gh_api=ok · kept 5/18",
+        "variant": "caption"
+      }
+    }
+  }
+}

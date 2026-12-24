@@ -1,17 +1,25 @@
-*GitHub Trending — 2026-12-23*
+*GitHub Trending — 2026-12-24*
 
-Thin day — most of this week's slate is still holding the chart. 2 picks after dedup.
+*Top pick* — [stablyai/orca](https://github.com/stablyai/orca)
+The standout today is an agent fleet orchestrator — the multiplier layer between AI coding capabilities and human bandwidth, running your Claude Code and Codex subscriptions as a 24/7 bot fleet.
 
-*Top pick* — [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
-Shipping a release every day while staying on trending for 5 days straight — local-first BYOK meeting notes with no cloud dependency.
+*Infra*
+• [stablyai/orca](https://github.com/stablyai/orca) — ★ 3k today (210k total) · TypeScript · [ACCELERATING]
+Runs Claude Code and Codex subscriptions as a persistent agent fleet across desktop, mobile, and remote — one orchestration dashboard, many parallel bots.
+
+• [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime) — ★ 429 today (8.2k total) · TypeScript · [RETURNING]
+OS-level filesystem and network isolation for untrusted AI-generated code — no Docker required, lighter than a container.
+
+• [pydantic/monty](https://github.com/pydantic/monty) — ★ 124 today (9.7k total) · Rust · [RETURNING]
+Pydantic team's Rust-native Python sandbox — isolates AI-generated code without a VM or bare subprocess exposure.
 
 *Devtools*
-• [fastrepl/anarlog](https://github.com/fastrepl/anarlog) — ★ 648 today (13.7k total) · Rust · [RETURNING]
-v2.0.21 out today — desktop meeting notes with BYOK, native export, and localized controls; zero cloud dependency.
+• [pingdotgg/t3code](https://github.com/pingdotgg/t3code) — ★ 1k today (110k total) · TypeScript · [ACCELERATING]
+Remote-controls Claude Code and Codex from your phone or browser — approve, redirect, or pause running agents when away from your desk.
 
-*Web/Apps*
-• [twbs/bootstrap](https://github.com/twbs/bootstrap) — ★ 310 today (176k total) · JavaScript · [RETURNING]
-Bootstrap 6 alpha is adding a native Datepicker — the framework's most-requested missing piece in 15 years.
+*AI/ML*
+• [Thysrael/Horizon](https://github.com/Thysrael/Horizon) — ★ 360 today (16.7k total) · Python · [ACCELERATING]
+Self-hosted AI news radar that compiles daily briefings in English and Chinese from configurable source lists.
 
 ---
-sources: trending=ok · gh_api=ok · kept 2/20
+sources: trending=ok · gh_api=ok · kept 5/18
