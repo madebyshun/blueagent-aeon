@@ -1,0 +1,920 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Narrative Tracker — 2026-12-25"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "transitions-section",
+        "sep1",
+        "reflexivity-section",
+        "sep2",
+        "positions-section",
+        "sep3",
+        "map-section"
+      ]
+    },
+    "transitions-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-transitions",
+        "trans-1",
+        "trans-2",
+        "trans-3",
+        "trans-4",
+        "trans-5"
+      ]
+    },
+    "heading-transitions": {
+      "type": "Heading",
+      "props": {
+        "text": "TRANSITIONS",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "trans-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "trans1-badge",
+        "trans1-title",
+        "trans1-stats",
+        "trans1-text"
+      ]
+    },
+    "trans1-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "NEW",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "trans1-title": {
+      "type": "Text",
+      "props": {
+        "text": "Real DeFi Yield / Protocol Buybacks",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "trans1-stats": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "trans1-cap",
+        "trans1-bat",
+        "trans1-trac"
+      ]
+    },
+    "trans1-cap": {
+      "type": "Stat",
+      "props": {
+        "label": "CAP",
+        "value": "+18.8%",
+        "trend": "up"
+      },
+      "children": []
+    },
+    "trans1-bat": {
+      "type": "Stat",
+      "props": {
+        "label": "BAT",
+        "value": "+7.7%",
+        "trend": "up"
+      },
+      "children": []
+    },
+    "trans1-trac": {
+      "type": "Stat",
+      "props": {
+        "label": "TRAC",
+        "value": "+5.2%",
+        "trend": "up"
+      },
+      "children": []
+    },
+    "trans1-text": {
+      "type": "Text",
+      "props": {
+        "text": "Real yield mechanics lead when AI/infra tokens pause. Cap V2 Jan 2027: fixed-rate lending + token buybacks.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "trans-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "trans2-badge",
+        "trans2-title",
+        "trans2-text"
+      ]
+    },
+    "trans2-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "UPDATED",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "trans2-title": {
+      "type": "Text",
+      "props": {
+        "text": "BTC Macro / Santa Rally",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "trans2-text": {
+      "type": "Text",
+      "props": {
+        "text": "Christmas Day ~70% red confirms thesis dead. Velocity down. FADE exit hardening. Santa Rally buried.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "trans-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "trans3-badge",
+        "trans3-title",
+        "trans3-stats3",
+        "trans3-text"
+      ]
+    },
+    "trans3-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "UPDATED",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "trans3-title": {
+      "type": "Text",
+      "props": {
+        "text": "Post-Quantum / ZK Infra",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "trans3-stats3": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "trans3-strk",
+        "trans3-7d"
+      ]
+    },
+    "trans3-strk": {
+      "type": "Stat",
+      "props": {
+        "label": "STRK (3d)",
+        "value": "−7.2%",
+        "trend": "down"
+      },
+      "children": []
+    },
+    "trans3-7d": {
+      "type": "Stat",
+      "props": {
+        "label": "STRK (7d)",
+        "value": "+43%",
+        "trend": "up"
+      },
+      "children": []
+    },
+    "trans3-text": {
+      "type": "Text",
+      "props": {
+        "text": "3-day run pause on thin Christmas vol. ZEC Day 3 reflexive risk elevated. Velocity up then down. Peak thesis unchanged but momentum pause.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "trans-4": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "trans4-badge",
+        "trans4-title",
+        "trans4-text"
+      ]
+    },
+    "trans4-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "UPDATED",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "trans4-title": {
+      "type": "Text",
+      "props": {
+        "text": "Decentralized AI / Bittensor Subnets",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "trans4-text": {
+      "type": "Text",
+      "props": {
+        "text": "TAO re-enters trending Dec 25 (absent Dec 24). Velocity up. WATCH maintained.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "trans-5": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "trans5-badge",
+        "trans5-title",
+        "trans5-text"
+      ]
+    },
+    "trans5-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "UPDATED",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "trans5-title": {
+      "type": "Text",
+      "props": {
+        "text": "AI Infra > Agent Token Rotation",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "trans5-text": {
+      "type": "Text",
+      "props": {
+        "text": "Velocity up then down on Christmas volume drop. STRK/ONDO on losers list (thin volume context). Structural thesis intact.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "reflexivity-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-reflexivity",
+        "refl-alert",
+        "refl-inku"
+      ]
+    },
+    "heading-reflexivity": {
+      "type": "Heading",
+      "props": {
+        "text": "REFLEXIVITY ALERT",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "refl-alert": {
+      "type": "Alert",
+      "props": {
+        "title": "ZEC Day 3",
+        "message": "Dev resignation (governance dispute) still unpriced. 3-day reflexive rally extends on thin Christmas liquidity. FADE setup building — no new fundamental catalyst since NU8 activated Dec 17.",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "refl-inku": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "refl-inku-stat",
+        "refl-inku-text"
+      ]
+    },
+    "refl-inku-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "INKU",
+        "value": "+346%",
+        "delta": "rank 882"
+      },
+      "children": []
+    },
+    "refl-inku-text": {
+      "type": "Text",
+      "props": {
+        "text": "Pure thin-volume Christmas pump, zero catalyst — noise.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "positions-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-positions",
+        "pos-1",
+        "pos-2",
+        "pos-3",
+        "pos-4",
+        "pos-5",
+        "pos-6"
+      ]
+    },
+    "heading-positions": {
+      "type": "Heading",
+      "props": {
+        "text": "POSITIONS",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "pos-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos1-badges",
+        "pos1-title",
+        "pos1-text"
+      ]
+    },
+    "pos1-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "pos1-watch",
+        "pos1-mindshare",
+        "pos1-bull"
+      ]
+    },
+    "pos1-watch": {
+      "type": "Badge",
+      "props": {
+        "text": "WATCH",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "pos1-mindshare": {
+      "type": "Badge",
+      "props": {
+        "text": "Mindshare 1 ↑↑",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "pos1-bull": {
+      "type": "Badge",
+      "props": {
+        "text": "Bull",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "pos1-title": {
+      "type": "Text",
+      "props": {
+        "text": "Real DeFi Yield/Protocol Buybacks",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "pos1-text": {
+      "type": "Text",
+      "props": {
+        "text": "CAP/BAT/TRAC lead Christmas losers field. Needs Dec 26 confirmation before FRONT-RUN. Bear case: single-day event, Cap V2 not live until Jan.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "pos-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos2-badges",
+        "pos2-title",
+        "pos2-text"
+      ]
+    },
+    "pos2-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "pos2-ride",
+        "pos2-rank",
+        "pos2-bull"
+      ]
+    },
+    "pos2-ride": {
+      "type": "Badge",
+      "props": {
+        "text": "RIDE",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "pos2-rank": {
+      "type": "Badge",
+      "props": {
+        "text": "3 →",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "pos2-bull": {
+      "type": "Badge",
+      "props": {
+        "text": "Bull",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "pos2-title": {
+      "type": "Text",
+      "props": {
+        "text": "Agentic Trading",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "pos2-text": {
+      "type": "Text",
+      "props": {
+        "text": "x402 structural. Coinbase agentic wallets live. Holiday quiet won't break thesis.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "pos-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos3-badges",
+        "pos3-title",
+        "pos3-text"
+      ]
+    },
+    "pos3-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "pos3-ride",
+        "pos3-rank",
+        "pos3-bull"
+      ]
+    },
+    "pos3-ride": {
+      "type": "Badge",
+      "props": {
+        "text": "RIDE",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "pos3-rank": {
+      "type": "Badge",
+      "props": {
+        "text": "4 →",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "pos3-bull": {
+      "type": "Badge",
+      "props": {
+        "text": "Bull",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "pos3-title": {
+      "type": "Text",
+      "props": {
+        "text": "AI Infra > Agent Token Rotation",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "pos3-text": {
+      "type": "Text",
+      "props": {
+        "text": "Christmas pause. CMC headline Dec 24 intact. STRK/ONDO retracement ≠ reversal.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "pos-4": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos4-badges",
+        "pos4-title",
+        "pos4-text"
+      ]
+    },
+    "pos4-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "pos4-watch",
+        "pos4-rank",
+        "pos4-mixed"
+      ]
+    },
+    "pos4-watch": {
+      "type": "Badge",
+      "props": {
+        "text": "WATCH",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "pos4-rank": {
+      "type": "Badge",
+      "props": {
+        "text": "2 ↑",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "pos4-mixed": {
+      "type": "Badge",
+      "props": {
+        "text": "Mixed",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "pos4-title": {
+      "type": "Text",
+      "props": {
+        "text": "Decentralized AI/Bittensor Subnets",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "pos4-text": {
+      "type": "Text",
+      "props": {
+        "text": "TAO re-entering trending. CMC 'Bittensor leads AI sector' consistent. Watch Dec 26.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "pos-5": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos5-badges",
+        "pos5-title",
+        "pos5-text"
+      ]
+    },
+    "pos5-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "pos5-fade",
+        "pos5-rank",
+        "pos5-bear"
+      ]
+    },
+    "pos5-fade": {
+      "type": "Badge",
+      "props": {
+        "text": "FADE",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "pos5-rank": {
+      "type": "Badge",
+      "props": {
+        "text": "4 ↓",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "pos5-bear": {
+      "type": "Badge",
+      "props": {
+        "text": "Bear",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "pos5-title": {
+      "type": "Text",
+      "props": {
+        "text": "BTC Macro/Santa Rally",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "pos5-text": {
+      "type": "Text",
+      "props": {
+        "text": "Christmas Day confirms thesis. FADE.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "pos-6": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos6-badges",
+        "pos6-title",
+        "pos6-text"
+      ]
+    },
+    "pos6-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "pos6-fade",
+        "pos6-rank",
+        "pos6-cope"
+      ]
+    },
+    "pos6-fade": {
+      "type": "Badge",
+      "props": {
+        "text": "FADE",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "pos6-rank": {
+      "type": "Badge",
+      "props": {
+        "text": "3 ↓↓",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "pos6-cope": {
+      "type": "Badge",
+      "props": {
+        "text": "Cope",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "pos6-title": {
+      "type": "Text",
+      "props": {
+        "text": "Stablecoins/RWA+Federal Licensing",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "pos6-text": {
+      "type": "Text",
+      "props": {
+        "text": "No catalyst. Structural decay.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "map-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-map",
+        "map-emerging",
+        "map-rising",
+        "map-peak",
+        "map-fading"
+      ]
+    },
+    "heading-map": {
+      "type": "Heading",
+      "props": {
+        "text": "MAP",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "map-emerging": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "map-emerging-label",
+        "map-emerging-items"
+      ]
+    },
+    "map-emerging-label": {
+      "type": "Badge",
+      "props": {
+        "text": "Emerging",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "map-emerging-items": {
+      "type": "Text",
+      "props": {
+        "text": "Real DeFi Yield/Protocol Buybacks, AI Agents/Micropayments, AI Agent Security/Rogue Agents, Crypto Hacks Record 2026, Decentralized AI/Bittensor Subnets",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "map-rising": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "map-rising-label",
+        "map-rising-items"
+      ]
+    },
+    "map-rising-label": {
+      "type": "Badge",
+      "props": {
+        "text": "Rising",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "map-rising-items": {
+      "type": "Text",
+      "props": {
+        "text": "Agentic Trading, AI Token Economics Compression, Base MCP/AI-wallet-DeFi, AI×Privacy Infra",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "map-peak": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "map-peak-label",
+        "map-peak-items"
+      ]
+    },
+    "map-peak-label": {
+      "type": "Badge",
+      "props": {
+        "text": "Peak",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "map-peak-items": {
+      "type": "Text",
+      "props": {
+        "text": "Post-Quantum/ZK Infra, AI Infra>Agent Token Rotation",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "map-fading": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "map-fading-label",
+        "map-fading-items"
+      ]
+    },
+    "map-fading-label": {
+      "type": "Badge",
+      "props": {
+        "text": "Fading",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "map-fading-items": {
+      "type": "Text",
+      "props": {
+        "text": "BTC Macro/Santa Rally, Stablecoins/RWA+Federal Licensing, Tokenized Equities/RWA Infra",
+        "variant": "body"
+      },
+      "children": []
+    }
+  }
+}

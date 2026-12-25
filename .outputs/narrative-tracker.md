@@ -1,23 +1,26 @@
-*Narrative Tracker — 2026-12-24*
+*Narrative Tracker — 2026-12-25*
 
 TRANSITIONS
-• PROMOTED: AI Infra > Agent Token Rotation — Rising → Peak — CMC headline "Infrastructure Tokens Take the Lead in Market Reversal" Dec 24 confirms; STRK +18.1% 3rd consecutive day/$224M vol; rotation now mainstream coverage; mindshare 3→4; FRONT-RUN closes → RIDE
-• UPDATED: Post-Quantum / ZK Infra — ZEC thesis corrected: Bonsai/NU8 activated Dec 17, not imminent; developer team resigned over governance dispute (AMBCrypto); ZEC +11.7% day 2 looks reflexive not fundamental; STRK arm still clean bullish; RIDE on STRK only
-• UPDATED: BTC Macro / Santa Rally — BTC +5.6% broad risk-on Christmas Eve; thin liquidity = FADE exit window, not new entry
-• SOFTENING: Decentralized AI / Bittensor Subnets — TAO not in Dec 24 trending; velocity ↑→→ (holiday quiet)
+• NEW: Real DeFi Yield / Protocol Buybacks — CAP +18.8% tops Christmas Day risk-off (Cap V2 Jan 2027: fixed-rate lending + token buybacks); BAT +7.7%, TRAC +5.2% — real yield mechanics lead when AI/infra tokens pause
+• UPDATED: BTC Macro / Santa Rally — Christmas Day ~70% red confirms thesis dead; velocity →↓; FADE exit hardening; Santa Rally buried
+• UPDATED: Post-Quantum / ZK Infra — STRK −7.2% (3-day run pause on thin Christmas vol; 7d +43% intact); ZEC Day 3 reflexive risk elevated; velocity ↑↑→↓; Peak thesis unchanged but momentum pause
+• UPDATED: Decentralized AI / Bittensor Subnets — TAO re-enters trending Dec 25 (absent Dec 24); velocity →↑; WATCH maintained
+• UPDATED: AI Infra > Agent Token Rotation — velocity ↑↑→→ on Christmas volume drop; STRK/ONDO on losers list (thin volume context); structural thesis intact
 
 REFLEXIVITY ALERT
-• ZEC — +11.7% day 2 on already-priced catalyst (NU8 live Dec 17) + unpriced developer resignation; Dec 23 token-pick 10/10 attention→demand cycle active; watch for reversal
+• ZEC Day 3: dev resignation (governance dispute) still unpriced; 3-day reflexive rally extends on thin Christmas liquidity; FADE setup building — no new fundamental catalyst since NU8 activated Dec 17
+• INKU +346% (rank 882, trending): pure thin-volume Christmas pump, zero catalyst — noise
 
 POSITIONS
-• RIDE: AI Infra > Agent Token Rotation (mindshare 4 ↑↑, Bull) — STRK, CMC headline, ENA Ethena Pay — bear: now mainstream, crowded
-• RIDE: Post-Quantum / ZK Infra — STRK arm only (mindshare 5 ↑↑, Mixed) — Starknet L1 migration — bear: ZEC governance risk poisons headline; XMR +10.2% independent confirmation
-• RIDE: Agentic Trading (mindshare 3 →, Bull) — x402/Coinbase structural — bear: holiday week thin; structural intact
-• FADE: BTC Macro / Santa Rally (mindshare 4 →, Bear) — Christmas Eve thin liquidity = exit window
-• FADE: Stablecoins / RWA + Federal Licensing (mindshare 3 ↓↓, Cope) — CLARITY Act background, no near-term action
+• WATCH: Real DeFi Yield/Protocol Buybacks (mindshare 1 ↑↑, Bull) — CAP/BAT/TRAC lead Christmas losers field; needs Dec 26 confirmation before FRONT-RUN; bear case: single-day event, Cap V2 not live until Jan
+• RIDE: Agentic Trading (3 →, Bull) — x402 structural; Coinbase agentic wallets live; holiday quiet won't break thesis
+• RIDE: AI Infra > Agent Token Rotation (4 →, Bull) — Christmas pause; CMC headline Dec 24 intact; STRK/ONDO retracement ≠ reversal
+• WATCH: Decentralized AI/Bittensor Subnets (2 ↑, Mixed) — TAO re-entering trending; CMC "Bittensor leads AI sector" consistent; watch Dec 26
+• FADE: BTC Macro/Santa Rally (4 ↓, Bear) — Christmas Day confirms thesis; FADE
+• FADE: Stablecoins/RWA+Federal Licensing (3 ↓↓, Cope) — no catalyst; structural decay
 
 MAP
-Emerging: AI Agents/Micropayments, AI Agent Security/Rogue Agents, Crypto Hacks Record 2026, Decentralized AI/Bittensor Subnets
-Rising: AI x Privacy Infra, Agentic Trading, Base MCP/AI-wallet-DeFi, AI Token Economics Compression
-Peak: Post-Quantum/ZK Infra, AI Infra > Agent Token Rotation
+Emerging: Real DeFi Yield/Protocol Buybacks, AI Agents/Micropayments, AI Agent Security/Rogue Agents, Crypto Hacks Record 2026, Decentralized AI/Bittensor Subnets
+Rising: Agentic Trading, AI Token Economics Compression, Base MCP/AI-wallet-DeFi, AI×Privacy Infra
+Peak: Post-Quantum/ZK Infra, AI Infra>Agent Token Rotation
 Fading: BTC Macro/Santa Rally, Stablecoins/RWA+Federal Licensing, Tokenized Equities/RWA Infra
