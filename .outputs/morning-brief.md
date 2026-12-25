@@ -1,24 +1,18 @@
-*Morning Brief — 2026-12-24*
+*Morning Brief — 2026-12-25*
 
 *Focus today*
-1. ZEC Bonsai already activated Dec 17 — not imminent; dev resignation unpriced; Christmas Eve = thin liquidity + post-pump fading risk
-2. xAI API 403 (Day 16) — narrative-tracker runs 13:30 UTC today and tomorrow without fix; Christmas Day closes the window
-3. deal-flow success rate 0.57 — 4-day fix window before next run Dec 28; last chance before holiday weekend
+1. xAI API 403 (Day 17) — why now: narrative-tracker at 13:30 UTC falls back again today
+2. deal-flow: success_rate=0.57 — why now: Dec 28 run 3 days out, last window before holiday
+3. ZEC Day 3 reflexive rally — why now: dev resignation unpriced, Christmas thin liquidity amplifies
 
 *Since yesterday*
-- ZEC +19.4% Dec 23 was a 6-day-late discovery pump; NU8 live since block 3,685,000 on Dec 17
-- Narrative-tracker promoted AI Infra > Agent Token Rotation: Emerging/WATCH → Rising/FRONT-RUN
-- Post-Quantum/ZK Infra elevated to Peak phase (dual-driver: ZEC + STRK +14%/+39.8% 7d)
-- CC −7.8% Dec 23 confirmed naming-effect reflexivity warning (3rd instance: VVV Dec 20, CC Dec 22, ZEC candidate)
-- Tokenized Equities/NVDAB: position closed, catalyst exhausted
-
-*Watch*
-- Bonsai/NU8 live since Dec 17 (not Dec 24) — token-pick ZEC thesis shifts post-event; watch noon pick for stale framing (#1)
-- CMC: AI infra tokens outperform in market reversal — confirms AI Infra > Agent Token Rotation FRONT-RUN (#3 narrative carry today)
+- narrative-tracker: AI Infra > Agent Token Rotation promoted Peak/RIDE; ENA 8/10 pick (token-pick)
+- security-digest: CVE-2026-138442 ServiceNow KEV deadline today (Dec 25); 3 tier-1 CVEs logged
+- xAI 403 Day 16: narrative-tracker fell to WebSearch fallback; output quality preserved
 
 *Running today*
 - heartbeat @ 08:00, 14:00, 20:00 UTC
 - github-monitor @ 09:00 UTC
 - token-movers @ 12:00 UTC
 - token-pick @ 12:00 UTC
-- narrative-tracker @ 13:30 UTC
+- narrative-tracker @ 13:30 UTC (WebSearch fallback expected)
