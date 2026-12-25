@@ -1,0 +1,440 @@
+{
+  "root": "main-card",
+  "state": {},
+  "elements": {
+    "main-card": {
+      "type": "Card",
+      "props": {
+        "title": "Security Digest",
+        "description": "2026-12-25"
+      },
+      "children": [
+        "verdict-text",
+        "separator-1",
+        "patch-today-heading",
+        "patch-today-items",
+        "separator-2",
+        "patch-week-heading",
+        "patch-week-items"
+      ]
+    },
+    "verdict-text": {
+      "type": "Text",
+      "props": {
+        "text": "Verdict: 3 actively exploited (KEV), 2 to schedule, 0 to monitor. Sources: KEV, GH Advisory, EPSS",
+        "variant": "lead"
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "patch-today-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "PATCH TODAY",
+        "level": "h2"
+      }
+    },
+    "patch-today-items": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "cve-146888-stack",
+        "cve-152079-stack",
+        "cve-138442-stack"
+      ]
+    },
+    "cve-146888-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-146888-link",
+        "cve-146888-product",
+        "cve-146888-meta",
+        "cve-146888-scores",
+        "cve-146888-desc",
+        "cve-146888-action"
+      ]
+    },
+    "cve-146888-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-146888",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+        "source": "NIST"
+      }
+    },
+    "cve-146888-product": {
+      "type": "Text",
+      "props": {
+        "text": "Mitel MiCollab AWV"
+      }
+    },
+    "cve-146888-meta": {
+      "type": "Text",
+      "props": {
+        "text": "KEV Dec 18 · CISA deadline Dec 21 OVERDUE 4d",
+        "variant": "caption"
+      }
+    },
+    "cve-146888-scores": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "cve-146888-epss",
+        "cve-146888-cvss"
+      ]
+    },
+    "cve-146888-epss": {
+      "type": "Stat",
+      "props": {
+        "label": "EPSS",
+        "value": "0.038"
+      }
+    },
+    "cve-146888-cvss": {
+      "type": "Stat",
+      "props": {
+        "label": "CVSS",
+        "value": "9.0"
+      }
+    },
+    "cve-146888-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Unauth OS cmd injection via conference ID in AWV component. Any caller with a valid conference ID can run commands as the web server. Active exploitation confirmed."
+      }
+    },
+    "cve-146888-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ upgrade MiCollab to ≥10.3 HF1 (10.3.0.105) and redeploy.",
+        "variant": "muted"
+      }
+    },
+    "cve-152079-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-152079-link",
+        "cve-152079-product",
+        "cve-152079-meta",
+        "cve-152079-scores",
+        "cve-152079-desc",
+        "cve-152079-action"
+      ]
+    },
+    "cve-152079-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-152079",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+        "source": "NIST"
+      }
+    },
+    "cve-152079-product": {
+      "type": "Text",
+      "props": {
+        "text": "Acronis Backup (cPanel/WHM plugin)"
+      }
+    },
+    "cve-152079-meta": {
+      "type": "Text",
+      "props": {
+        "text": "KEV Dec 18 · CISA deadline Jan 1",
+        "variant": "caption"
+      }
+    },
+    "cve-152079-scores": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "cve-152079-epss",
+        "cve-152079-cvss"
+      ]
+    },
+    "cve-152079-epss": {
+      "type": "Stat",
+      "props": {
+        "label": "EPSS",
+        "value": "0.035"
+      }
+    },
+    "cve-152079-cvss": {
+      "type": "Stat",
+      "props": {
+        "label": "CVSS",
+        "value": "~8.0"
+      }
+    },
+    "cve-152079-desc": {
+      "type": "Text",
+      "props": {
+        "text": "OS cmd injection in cPanel plugin → local privilege escalation to root. Active exploitation confirmed by CISA."
+      }
+    },
+    "cve-152079-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ apply Acronis Backup vendor patch; isolate backup servers.",
+        "variant": "muted"
+      }
+    },
+    "cve-138442-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-138442-link",
+        "cve-138442-product",
+        "cve-138442-meta",
+        "cve-138442-scores",
+        "cve-138442-desc",
+        "cve-138442-action"
+      ]
+    },
+    "cve-138442-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-138442",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+        "source": "NIST"
+      }
+    },
+    "cve-138442-product": {
+      "type": "Text",
+      "props": {
+        "text": "ServiceNow AI Platform"
+      }
+    },
+    "cve-138442-meta": {
+      "type": "Text",
+      "props": {
+        "text": "KEV Dec 22 · CISA deadline Dec 25 TODAY (overdue)",
+        "variant": "caption"
+      }
+    },
+    "cve-138442-scores": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "cve-138442-epss",
+        "cve-138442-cvss"
+      ]
+    },
+    "cve-138442-epss": {
+      "type": "Stat",
+      "props": {
+        "label": "EPSS",
+        "value": "0.031"
+      }
+    },
+    "cve-138442-cvss": {
+      "type": "Stat",
+      "props": {
+        "label": "CVSS",
+        "value": "9.3"
+      }
+    },
+    "cve-138442-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Unauthenticated sandbox escape via unsafe reflection; run arbitrary code on instance. Limited exploitation confirmed by ServiceNow."
+      }
+    },
+    "cve-138442-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ apply KB3241765 (Dec 2026 ServiceNow patch) immediately.",
+        "variant": "muted"
+      }
+    },
+    "separator-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "patch-week-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "PATCH THIS WEEK",
+        "level": "h2"
+      }
+    },
+    "patch-week-items": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "cve-145459-stack",
+        "ghsa-cj6c-stack"
+      ]
+    },
+    "cve-145459-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-145459-link",
+        "cve-145459-product",
+        "cve-145459-meta",
+        "cve-145459-scores",
+        "cve-145459-desc",
+        "cve-145459-action"
+      ]
+    },
+    "cve-145459-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-145459",
+        "href": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+        "source": "NIST"
+      }
+    },
+    "cve-145459-product": {
+      "type": "Text",
+      "props": {
+        "text": "Apple iOS and iPadOS"
+      }
+    },
+    "cve-145459-meta": {
+      "type": "Text",
+      "props": {
+        "text": "KEV Dec 22 · CISA deadline Dec 25 TODAY (overdue)",
+        "variant": "caption"
+      }
+    },
+    "cve-145459-scores": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "cve-145459-epss",
+        "cve-145459-cvss"
+      ]
+    },
+    "cve-145459-epss": {
+      "type": "Stat",
+      "props": {
+        "label": "EPSS",
+        "value": "0.018"
+      }
+    },
+    "cve-145459-cvss": {
+      "type": "Stat",
+      "props": {
+        "label": "CVSS",
+        "value": "~8.0"
+      }
+    },
+    "cve-145459-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Malicious SQLite database processed during backup → SQL injection → arbitrary code execution. Active exploitation in the wild."
+      }
+    },
+    "cve-145459-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ update iOS/iPadOS via Settings → General → Software Update.",
+        "variant": "muted"
+      }
+    },
+    "ghsa-cj6c-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ghsa-cj6c-link",
+        "ghsa-cj6c-product",
+        "ghsa-cj6c-meta",
+        "ghsa-cj6c-scores",
+        "ghsa-cj6c-desc",
+        "ghsa-cj6c-action"
+      ]
+    },
+    "ghsa-cj6c-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "GHSA-cj6c-8r52-wgg4",
+        "href": "https://github.com/advisories/GHSA-cj6c-8r52-wgg4",
+        "source": "GitHub"
+      }
+    },
+    "ghsa-cj6c-product": {
+      "type": "Text",
+      "props": {
+        "text": "AbstractIntegratedModule (pip)"
+      }
+    },
+    "ghsa-cj6c-meta": {
+      "type": "Text",
+      "props": {
+        "text": "CVSS 9.2 · EPSS pending · no public PoC",
+        "variant": "caption"
+      }
+    },
+    "ghsa-cj6c-scores": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "ghsa-cj6c-cvss"
+      ]
+    },
+    "ghsa-cj6c-cvss": {
+      "type": "Stat",
+      "props": {
+        "label": "CVSS",
+        "value": "9.2"
+      }
+    },
+    "ghsa-cj6c-desc": {
+      "type": "Text",
+      "props": {
+        "text": "P2P socket deserializes pickle data before verifying signature; unauth attacker with socket access gets RCE."
+      }
+    },
+    "ghsa-cj6c-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ upgrade abstract-integrated-module to ≥0.8.2.",
+        "variant": "muted"
+      }
+    }
+  }
+}
