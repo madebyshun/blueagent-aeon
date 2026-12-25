@@ -1,25 +1,27 @@
-*GitHub Trending — 2026-12-24*
+*GitHub Trending — 2026-12-25*
 
-*Top pick* — [stablyai/orca](https://github.com/stablyai/orca)
-The standout today is an agent fleet orchestrator — the multiplier layer between AI coding capabilities and human bandwidth, running your Claude Code and Codex subscriptions as a 24/7 bot fleet.
-
-*Infra*
-• [stablyai/orca](https://github.com/stablyai/orca) — ★ 3k today (210k total) · TypeScript · [ACCELERATING]
-Runs Claude Code and Codex subscriptions as a persistent agent fleet across desktop, mobile, and remote — one orchestration dashboard, many parallel bots.
-
-• [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime) — ★ 429 today (8.2k total) · TypeScript · [RETURNING]
-OS-level filesystem and network isolation for untrusted AI-generated code — no Docker required, lighter than a container.
-
-• [pydantic/monty](https://github.com/pydantic/monty) — ★ 124 today (9.7k total) · Rust · [RETURNING]
-Pydantic team's Rust-native Python sandbox — isolates AI-generated code without a VM or bare subprocess exposure.
-
-*Devtools*
-• [pingdotgg/t3code](https://github.com/pingdotgg/t3code) — ★ 1k today (110k total) · TypeScript · [ACCELERATING]
-Remote-controls Claude Code and Codex from your phone or browser — approve, redirect, or pause running agents when away from your desk.
+*Top pick* — [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)
+An on-device DeepSeek agent that also controls your desktop from a phone — mobile hardware entering the agentic stack as a first-class node.
 
 *AI/ML*
-• [Thysrael/Horizon](https://github.com/Thysrael/Horizon) — ★ 360 today (16.7k total) · Python · [ACCELERATING]
-Self-hosted AI news radar that compiles daily briefings in English and Chinese from configurable source lists.
+• [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — ★ 2,386 today (77k total) · Dart · [ACCELERATING]
+DeepSeek agents on-device with native remote desktop control — offline agentic stack that bypasses cloud entirely.
+
+• [alibaba/open-code-review](https://github.com/alibaba/open-code-review) — ★ 455 today (61.1k total) · Go · [ACCELERATING]
+Pairs deterministic AST analysis with an LLM agent so review output is structurally grounded, not hallucinated.
+
+*Devtools*
+• [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) — ★ 1,522 today (11k total) · Python · [RETURNING]
+Intercepts browser traffic, infers types, and spits out a fully typed API client — zero manual work.
+
+*Web/Apps*
+• [thesysdev/openui](https://github.com/thesysdev/openui) — ★ 301 today (25.7k total) · TypeScript · [RETURNING]
+Proposes a vendor-neutral wire format for AI-generated UI so components work across any model or framework.
+
+*Other*
+• [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) — ★ 293 today (3.6k total) · C · [RETURNING]
+Repurposes Echo Dots as fully local Home Assistant voice satellites — no audio leaves the LAN.
+(Home automation/IoT — doesn't fit cleanly into AI/ML, Devtools, Infra, or Web/Apps.)
 
 ---
-sources: trending=ok · gh_api=ok · kept 5/18
+sources: trending=ok · gh_api=ok · kept 5/14

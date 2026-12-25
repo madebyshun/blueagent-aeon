@@ -1,0 +1,476 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "GitHub Trending — 2026-12-25"
+      },
+      "children": [
+        "top-pick-section",
+        "sep1",
+        "ai-ml-section",
+        "sep2",
+        "devtools-section",
+        "sep3",
+        "web-apps-section",
+        "sep4",
+        "other-section",
+        "sep5",
+        "footer-section"
+      ]
+    },
+    "top-pick-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "top-pick-title",
+        "tp-repo-stack"
+      ]
+    },
+    "top-pick-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Top Pick",
+        "level": "h3"
+      }
+    },
+    "tp-repo-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "tp-link",
+        "tp-desc"
+      ]
+    },
+    "tp-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "ccch1mneyyy/dsh-Go",
+        "href": "https://github.com/ccch1mneyyy/dsh-Go"
+      }
+    },
+    "tp-desc": {
+      "type": "Text",
+      "props": {
+        "text": "An on-device DeepSeek agent that also controls your desktop from a phone — mobile hardware entering the agentic stack as a first-class node.",
+        "variant": "body"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "ai-ml-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "aiml-title",
+        "aiml-repo1",
+        "aiml-repo2"
+      ]
+    },
+    "aiml-title": {
+      "type": "Heading",
+      "props": {
+        "text": "AI/ML",
+        "level": "h3"
+      }
+    },
+    "aiml-repo1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "aiml-r1-link",
+        "aiml-r1-meta",
+        "aiml-r1-desc"
+      ]
+    },
+    "aiml-r1-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "ccch1mneyyy/dsh-Go",
+        "href": "https://github.com/ccch1mneyyy/dsh-Go"
+      }
+    },
+    "aiml-r1-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "aiml-r1-stars",
+        "aiml-r1-lang",
+        "aiml-r1-status"
+      ]
+    },
+    "aiml-r1-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars today (total)",
+        "value": "2,386 (77k)"
+      }
+    },
+    "aiml-r1-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "Dart"
+      }
+    },
+    "aiml-r1-status": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "outline"
+      }
+    },
+    "aiml-r1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "DeepSeek agents on-device with native remote desktop control — offline agentic stack that bypasses cloud entirely.",
+        "variant": "body"
+      }
+    },
+    "aiml-repo2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "aiml-r2-link",
+        "aiml-r2-meta",
+        "aiml-r2-desc"
+      ]
+    },
+    "aiml-r2-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "alibaba/open-code-review",
+        "href": "https://github.com/alibaba/open-code-review"
+      }
+    },
+    "aiml-r2-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "aiml-r2-stars",
+        "aiml-r2-lang",
+        "aiml-r2-status"
+      ]
+    },
+    "aiml-r2-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars today (total)",
+        "value": "455 (61.1k)"
+      }
+    },
+    "aiml-r2-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "Go"
+      }
+    },
+    "aiml-r2-status": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "outline"
+      }
+    },
+    "aiml-r2-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Pairs deterministic AST analysis with an LLM agent so review output is structurally grounded, not hallucinated.",
+        "variant": "body"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "devtools-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "devtools-title",
+        "devtools-repo1"
+      ]
+    },
+    "devtools-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Devtools",
+        "level": "h3"
+      }
+    },
+    "devtools-repo1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "devtools-r1-link",
+        "devtools-r1-meta",
+        "devtools-r1-desc"
+      ]
+    },
+    "devtools-r1-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "kalil0321/reverse-api-engineer",
+        "href": "https://github.com/kalil0321/reverse-api-engineer"
+      }
+    },
+    "devtools-r1-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "devtools-r1-stars",
+        "devtools-r1-lang",
+        "devtools-r1-status"
+      ]
+    },
+    "devtools-r1-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars today (total)",
+        "value": "1,522 (11k)"
+      }
+    },
+    "devtools-r1-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "Python"
+      }
+    },
+    "devtools-r1-status": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "outline"
+      }
+    },
+    "devtools-r1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Intercepts browser traffic, infers types, and spits out a fully typed API client — zero manual work.",
+        "variant": "body"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "web-apps-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "web-apps-title",
+        "web-apps-repo1"
+      ]
+    },
+    "web-apps-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Web/Apps",
+        "level": "h3"
+      }
+    },
+    "web-apps-repo1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "web-apps-r1-link",
+        "web-apps-r1-meta",
+        "web-apps-r1-desc"
+      ]
+    },
+    "web-apps-r1-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "thesysdev/openui",
+        "href": "https://github.com/thesysdev/openui"
+      }
+    },
+    "web-apps-r1-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "web-apps-r1-stars",
+        "web-apps-r1-lang",
+        "web-apps-r1-status"
+      ]
+    },
+    "web-apps-r1-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars today (total)",
+        "value": "301 (25.7k)"
+      }
+    },
+    "web-apps-r1-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "TypeScript"
+      }
+    },
+    "web-apps-r1-status": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "outline"
+      }
+    },
+    "web-apps-r1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Proposes a vendor-neutral wire format for AI-generated UI so components work across any model or framework.",
+        "variant": "body"
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "other-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "other-title",
+        "other-repo1",
+        "other-note"
+      ]
+    },
+    "other-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Other",
+        "level": "h3"
+      }
+    },
+    "other-repo1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "other-r1-link",
+        "other-r1-meta",
+        "other-r1-desc"
+      ]
+    },
+    "other-r1-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Gamer92000/echo-dot-assist",
+        "href": "https://github.com/Gamer92000/echo-dot-assist"
+      }
+    },
+    "other-r1-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "other-r1-stars",
+        "other-r1-lang",
+        "other-r1-status"
+      ]
+    },
+    "other-r1-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars today (total)",
+        "value": "293 (3.6k)"
+      }
+    },
+    "other-r1-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "C"
+      }
+    },
+    "other-r1-status": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "outline"
+      }
+    },
+    "other-r1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Repurposes Echo Dots as fully local Home Assistant voice satellites — no audio leaves the LAN.",
+        "variant": "body"
+      }
+    },
+    "other-note": {
+      "type": "Text",
+      "props": {
+        "text": "(Home automation/IoT — doesn't fit cleanly into AI/ML, Devtools, Infra, or Web/Apps.)",
+        "variant": "caption"
+      }
+    },
+    "sep5": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "footer-section": {
+      "type": "Text",
+      "props": {
+        "text": "sources: trending=ok · gh_api=ok · kept 5/14",
+        "variant": "caption"
+      }
+    }
+  }
+}
