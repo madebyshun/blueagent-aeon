@@ -1,0 +1,352 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Daily Pick — 2026-12-25"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "token-section",
+        "sep1",
+        "market-section",
+        "sep2",
+        "sources-section"
+      ]
+    },
+    "token-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "token-heading",
+        "token-price-stat",
+        "token-mcap-stat",
+        "token-vol-stat",
+        "score-breakdown",
+        "catalyst-block",
+        "risk-token-block"
+      ]
+    },
+    "token-heading": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-cap",
+        "badge-high",
+        "signal-stat"
+      ]
+    },
+    "heading-cap": {
+      "type": "Heading",
+      "props": {
+        "text": "CAP",
+        "level": "h2"
+      }
+    },
+    "badge-high": {
+      "type": "Badge",
+      "props": {
+        "text": "HIGH",
+        "variant": "destructive"
+      }
+    },
+    "signal-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Signal",
+        "value": "9/10"
+      }
+    },
+    "token-price-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Price",
+        "value": "$0.107",
+        "delta": "+19.4% 24h / +16.3% 7d",
+        "trend": "up"
+      }
+    },
+    "token-mcap-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Market Cap",
+        "value": "$134M"
+      }
+    },
+    "token-vol-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Volume",
+        "value": "$69M",
+        "delta": "vol/mcap 0.52"
+      }
+    },
+    "score-breakdown": {
+      "type": "Text",
+      "props": {
+        "text": "Score breakdown: [24h>0+1, 7d>0+1, both>5%+2, vol/mcap≥0.20+3, RS vs BTC/ETH+2] = 9/10",
+        "variant": "caption"
+      }
+    },
+    "catalyst-block": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "catalyst-label",
+        "catalyst-content"
+      ]
+    },
+    "catalyst-label": {
+      "type": "Heading",
+      "props": {
+        "text": "Catalyst",
+        "level": "h4"
+      }
+    },
+    "catalyst-content": {
+      "type": "Text",
+      "props": {
+        "text": "Cap V2 launches January 2027 with fixed-rate lending and token buybacks — first time the CAP token gets direct protocol-level demand via buybacks and governance",
+        "variant": "body"
+      }
+    },
+    "risk-token-block": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "risk-token-label",
+        "risk-token-content"
+      ]
+    },
+    "risk-token-label": {
+      "type": "Heading",
+      "props": {
+        "text": "Risk",
+        "level": "h4"
+      }
+    },
+    "risk-token-content": {
+      "type": "Text",
+      "props": {
+        "text": "TVL declining despite price strength; 1.56B circulating vs 10B total supply = dilution if unlock schedule accelerates",
+        "variant": "body"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "market-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "market-heading",
+        "market-odds-info",
+        "market-fair-block",
+        "market-thesis-block",
+        "market-risk-block"
+      ]
+    },
+    "market-heading": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-market",
+        "badge-medium",
+        "edge-stat"
+      ]
+    },
+    "heading-market": {
+      "type": "Heading",
+      "props": {
+        "text": "US strike on Cuba by December 31?",
+        "level": "h2"
+      }
+    },
+    "badge-medium": {
+      "type": "Badge",
+      "props": {
+        "text": "MEDIUM",
+        "variant": "secondary"
+      }
+    },
+    "edge-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Edge",
+        "value": "~6pp"
+      }
+    },
+    "market-odds-info": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "odds-line",
+        "volume-line",
+        "resolution-line"
+      ]
+    },
+    "odds-line": {
+      "type": "Text",
+      "props": {
+        "text": "Current: YES 12¢ / NO 88¢",
+        "variant": "body"
+      }
+    },
+    "volume-line": {
+      "type": "Text",
+      "props": {
+        "text": "24h volume: $158k",
+        "variant": "caption"
+      }
+    },
+    "resolution-line": {
+      "type": "Text",
+      "props": {
+        "text": "Resolves: Jan 1, 2027",
+        "variant": "caption"
+      }
+    },
+    "market-fair-block": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "fair-label",
+        "fair-progress"
+      ]
+    },
+    "fair-label": {
+      "type": "Text",
+      "props": {
+        "text": "Fair YES: ~6% (inputs: Trump Dec 22 \"no immediate need\" statement; Pentagon planning but no GO order confirmed; 6-day window too tight for major military operation)",
+        "variant": "caption"
+      }
+    },
+    "fair-progress": {
+      "type": "Progress",
+      "props": {
+        "value": 6,
+        "max": 100,
+        "label": "Fair probability"
+      }
+    },
+    "market-thesis-block": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "thesis-label",
+        "thesis-content"
+      ]
+    },
+    "thesis-label": {
+      "type": "Heading",
+      "props": {
+        "text": "Thesis",
+        "level": "h4"
+      }
+    },
+    "thesis-content": {
+      "type": "Text",
+      "props": {
+        "text": "Market pricing too much escalation risk. Trump's own words dampen near-term probability despite intensifying planning rhetoric — bet NO",
+        "variant": "body"
+      }
+    },
+    "market-risk-block": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "market-risk-label",
+        "market-risk-content"
+      ]
+    },
+    "market-risk-label": {
+      "type": "Heading",
+      "props": {
+        "text": "Risk",
+        "level": "h4"
+      }
+    },
+    "market-risk-content": {
+      "type": "Text",
+      "props": {
+        "text": "Surprise incident at Guantanamo or covert action trigger could cause rapid YES repricing in final 6 days",
+        "variant": "body"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "sources-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "sources-text",
+        "disclaimer-alert"
+      ]
+    },
+    "sources-text": {
+      "type": "Text",
+      "props": {
+        "text": "sources: cg=ok, dex=skip, poly=ok",
+        "variant": "caption"
+      }
+    },
+    "disclaimer-alert": {
+      "type": "Alert",
+      "props": {
+        "type": "info",
+        "message": "not financial advice — pattern-matching only"
+      }
+    }
+  }
+}
