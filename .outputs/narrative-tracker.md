@@ -1,26 +1,23 @@
-*Narrative Tracker — 2026-12-25*
+*Narrative Tracker — 2026-12-26*
 
 TRANSITIONS
-• NEW: Real DeFi Yield / Protocol Buybacks — CAP +18.8% tops Christmas Day risk-off (Cap V2 Jan 2027: fixed-rate lending + token buybacks); BAT +7.7%, TRAC +5.2% — real yield mechanics lead when AI/infra tokens pause
-• UPDATED: BTC Macro / Santa Rally — Christmas Day ~70% red confirms thesis dead; velocity →↓; FADE exit hardening; Santa Rally buried
-• UPDATED: Post-Quantum / ZK Infra — STRK −7.2% (3-day run pause on thin Christmas vol; 7d +43% intact); ZEC Day 3 reflexive risk elevated; velocity ↑↑→↓; Peak thesis unchanged but momentum pause
-• UPDATED: Decentralized AI / Bittensor Subnets — TAO re-enters trending Dec 25 (absent Dec 24); velocity →↑; WATCH maintained
-• UPDATED: AI Infra > Agent Token Rotation — velocity ↑↑→→ on Christmas volume drop; STRK/ONDO on losers list (thin volume context); structural thesis intact
+• PROMOTED: Real DeFi Yield / Protocol Buybacks WATCH → FRONT-RUN — Day 2 confirmation: CAP +3.3% sustains Dec 25 +18.8%; HYPE Dec 26 token-pick (AQAv2 buyback $1.16B+ burned, $32.8M weekly rev); two protocols with explicit buyback mechanics leading consecutive risk-off days
+• DEMOTED: Post-Quantum / ZK Infra Peak → Fading — ZEC Day 4 flat (+0.4%, dev resignation unpriced overhang activating); STRK -2.8% Day 2 decline; Christmas-pause momentum not recovering
+• DEMOTED: AI × Privacy Infra Rising → Fading — ZEC reflexivity fading, XMR absent Dec 26 trending, VVV deduped 3rd day; privacy arm losing steam
 
 REFLEXIVITY ALERT
-• ZEC Day 3: dev resignation (governance dispute) still unpriced; 3-day reflexive rally extends on thin Christmas liquidity; FADE setup building — no new fundamental catalyst since NU8 activated Dec 17
-• INKU +346% (rank 882, trending): pure thin-volume Christmas pump, zero catalyst — noise
+• ZEC Day 4: dev team resignation still unpriced; 4-day reflexive rally on thin post-Christmas volume; momentum flattening (+0.4% Dec 26); FADE setup hardening — watch Dec 27
+• SKYAI +39.4% rank 208: zero catalyst on thin volume — confirms AI Token Economics Compression thesis; green AI day = manipulation not renaissance
 
 POSITIONS
-• WATCH: Real DeFi Yield/Protocol Buybacks (mindshare 1 ↑↑, Bull) — CAP/BAT/TRAC lead Christmas losers field; needs Dec 26 confirmation before FRONT-RUN; bear case: single-day event, Cap V2 not live until Jan
-• RIDE: Agentic Trading (3 →, Bull) — x402 structural; Coinbase agentic wallets live; holiday quiet won't break thesis
-• RIDE: AI Infra > Agent Token Rotation (4 →, Bull) — Christmas pause; CMC headline Dec 24 intact; STRK/ONDO retracement ≠ reversal
-• WATCH: Decentralized AI/Bittensor Subnets (2 ↑, Mixed) — TAO re-entering trending; CMC "Bittensor leads AI sector" consistent; watch Dec 26
-• FADE: BTC Macro/Santa Rally (4 ↓, Bear) — Christmas Day confirms thesis; FADE
-• FADE: Stablecoins/RWA+Federal Licensing (3 ↓↓, Cope) — no catalyst; structural decay
+• FRONT-RUN: Real DeFi Yield / Protocol Buybacks (mindshare 2 ↑↑, Bull) — CAP/HYPE/AQAv2 buyback $1.16B+, Hyperliquid $32.8M weekly rev — bear case: holiday vol inflating moves; real test when liquidity returns Jan 2027
+• RIDE: AI Infra > Agent Token Rotation (4 →, Bull) — SKYAI pump-as-confirmation of rotation thesis — bear case: STRK/ONDO losing momentum
+• RIDE: Agentic Trading (3 →, Bull) — x402 10K% monthly, Coinbase agentic wallets — bear case: holiday quiet masking demand
+• FADE: BTC Macro / Santa Rally (3 ↓↓, Bear) — Dec 25-26 consecutive red confirms exhaust; no reversal catalyst year-end
+• FADE: ZEC/Post-Quantum arm — dev resignation unpriced, Day 4 reflexive, governance risk rising
 
 MAP
-Emerging: Real DeFi Yield/Protocol Buybacks, AI Agents/Micropayments, AI Agent Security/Rogue Agents, Crypto Hacks Record 2026, Decentralized AI/Bittensor Subnets
-Rising: Agentic Trading, AI Token Economics Compression, Base MCP/AI-wallet-DeFi, AI×Privacy Infra
-Peak: Post-Quantum/ZK Infra, AI Infra>Agent Token Rotation
-Fading: BTC Macro/Santa Rally, Stablecoins/RWA+Federal Licensing, Tokenized Equities/RWA Infra
+Emerging: Real DeFi Yield ↑↑ FRONT-RUN, AI Agents/Micropayments, AI Agent Security, Crypto Hacks 2026, Decentralized AI/Bittensor Subnets
+Rising: Agentic Trading, AI Token Economics Compression, Base MCP/AI-wallet-DeFi
+Peak: AI Infra > Agent Token Rotation
+Fading: BTC Macro/Santa Rally, Stablecoins/RWA, Post-Quantum/ZK Infra, AI × Privacy Infra
