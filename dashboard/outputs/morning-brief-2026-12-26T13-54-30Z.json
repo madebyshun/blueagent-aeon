@@ -1,0 +1,420 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Morning Brief — 2026-12-26"
+      },
+      "children": [
+        "stack-root"
+      ]
+    },
+    "stack-root": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "section-focus",
+        "sep-1",
+        "section-yesterday",
+        "sep-2",
+        "section-running"
+      ]
+    },
+    "section-focus": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "h-focus",
+        "focus-1",
+        "focus-2",
+        "focus-3"
+      ]
+    },
+    "h-focus": {
+      "type": "Heading",
+      "props": {
+        "text": "Focus today",
+        "level": "h2"
+      }
+    },
+    "focus-1": {
+      "type": "Text",
+      "props": {
+        "text": "Real DeFi Yield narrative — confirm or demote at 13:30 UTC narrative-tracker run"
+      }
+    },
+    "focus-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "focus-2-text",
+        "focus-2-badge"
+      ]
+    },
+    "focus-2-text": {
+      "type": "Text",
+      "props": {
+        "text": "deal-flow repair — Dec 28 Monday run 2 days out; fix or disable window closing"
+      }
+    },
+    "focus-2-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "57%"
+      }
+    },
+    "focus-3": {
+      "type": "Text",
+      "props": {
+        "text": "ZEC FADE confirmation — Dec 26 was the flagged watch date for dev-resignation price reversal"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-yesterday": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "h-yesterday",
+        "yesterday-1",
+        "yesterday-2",
+        "yesterday-3",
+        "yesterday-4"
+      ]
+    },
+    "h-yesterday": {
+      "type": "Heading",
+      "props": {
+        "text": "Since yesterday",
+        "level": "h2"
+      }
+    },
+    "yesterday-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "xs"
+      },
+      "children": [
+        "yesterday-1-main",
+        "yesterday-1-sub"
+      ]
+    },
+    "yesterday-1-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "yesterday-1-text",
+        "yesterday-1-badge1",
+        "yesterday-1-badge2"
+      ]
+    },
+    "yesterday-1-text": {
+      "type": "Text",
+      "props": {
+        "text": "CAP +18.8% Dec 25 (Christmas top winner)"
+      }
+    },
+    "yesterday-1-badge1": {
+      "type": "Badge",
+      "props": {
+        "text": "9/10 pick"
+      }
+    },
+    "yesterday-1-badge2": {
+      "type": "Badge",
+      "props": {
+        "text": "TOP"
+      }
+    },
+    "yesterday-1-sub": {
+      "type": "Text",
+      "props": {
+        "text": "Cap V2 Jan 2027 buybacks are the first protocol-level demand driver",
+        "variant": "caption"
+      }
+    },
+    "yesterday-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "xs"
+      },
+      "children": [
+        "yesterday-2-main",
+        "yesterday-2-sub"
+      ]
+    },
+    "yesterday-2-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "yesterday-2-text",
+        "yesterday-2-badge1",
+        "yesterday-2-badge2",
+        "yesterday-2-badge3"
+      ]
+    },
+    "yesterday-2-text": {
+      "type": "Text",
+      "props": {
+        "text": "narrative-tracker: Real DeFi Yield"
+      }
+    },
+    "yesterday-2-badge1": {
+      "type": "Badge",
+      "props": {
+        "text": "NEW",
+        "variant": "secondary"
+      }
+    },
+    "yesterday-2-badge2": {
+      "type": "Badge",
+      "props": {
+        "text": "narrative added"
+      }
+    },
+    "yesterday-2-sub": {
+      "type": "Text",
+      "props": {
+        "text": "Santa Rally → FADE confirmed; AI Infra > Agent Rotation RIDE held",
+        "variant": "caption"
+      }
+    },
+    "yesterday-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "yesterday-3-text",
+        "yesterday-3-badge"
+      ]
+    },
+    "yesterday-3-text": {
+      "type": "Text",
+      "props": {
+        "text": "xAI 403 — narrative-tracker falls back to WebSearch at 13:30 again"
+      }
+    },
+    "yesterday-3-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "Day 18",
+        "variant": "outline"
+      }
+    },
+    "yesterday-4": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "yesterday-4-text",
+        "yesterday-4-badge"
+      ]
+    },
+    "yesterday-4-text": {
+      "type": "Text",
+      "props": {
+        "text": "CVE-2026-138442 ServiceNow + CVE-2026-145459 Apple iOS: CISA deadlines both passed Dec 25"
+      }
+    },
+    "yesterday-4-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "OVERDUE",
+        "variant": "destructive"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-running": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "h-running",
+        "running-list"
+      ]
+    },
+    "h-running": {
+      "type": "Heading",
+      "props": {
+        "text": "Running today",
+        "level": "h2"
+      }
+    },
+    "running-list": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "run-1",
+        "run-2",
+        "run-3",
+        "run-4",
+        "run-5"
+      ]
+    },
+    "run-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "run-1-name",
+        "run-1-time"
+      ]
+    },
+    "run-1-name": {
+      "type": "Badge",
+      "props": {
+        "text": "heartbeat",
+        "variant": "secondary"
+      }
+    },
+    "run-1-time": {
+      "type": "Text",
+      "props": {
+        "text": "@ 08:00, 14:00, 20:00 UTC",
+        "variant": "caption"
+      }
+    },
+    "run-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "run-2-name",
+        "run-2-time"
+      ]
+    },
+    "run-2-name": {
+      "type": "Badge",
+      "props": {
+        "text": "github-monitor",
+        "variant": "secondary"
+      }
+    },
+    "run-2-time": {
+      "type": "Text",
+      "props": {
+        "text": "@ 09:00 UTC",
+        "variant": "caption"
+      }
+    },
+    "run-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "run-3-name",
+        "run-3-time"
+      ]
+    },
+    "run-3-name": {
+      "type": "Badge",
+      "props": {
+        "text": "token-movers",
+        "variant": "secondary"
+      }
+    },
+    "run-3-time": {
+      "type": "Text",
+      "props": {
+        "text": "@ 12:00 UTC",
+        "variant": "caption"
+      }
+    },
+    "run-4": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "run-4-name",
+        "run-4-time"
+      ]
+    },
+    "run-4-name": {
+      "type": "Badge",
+      "props": {
+        "text": "token-pick",
+        "variant": "secondary"
+      }
+    },
+    "run-4-time": {
+      "type": "Text",
+      "props": {
+        "text": "@ 12:00 UTC",
+        "variant": "caption"
+      }
+    },
+    "run-5": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "run-5-name",
+        "run-5-time"
+      ]
+    },
+    "run-5-name": {
+      "type": "Badge",
+      "props": {
+        "text": "narrative-tracker",
+        "variant": "secondary"
+      }
+    },
+    "run-5-time": {
+      "type": "Text",
+      "props": {
+        "text": "@ 13:30 UTC",
+        "variant": "caption"
+      }
+    }
+  }
+}
