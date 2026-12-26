@@ -1,27 +1,22 @@
-*GitHub Trending — 2026-12-25*
+*GitHub Trending — 2026-12-26*
 
-*Top pick* — [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)
-An on-device DeepSeek agent that also controls your desktop from a phone — mobile hardware entering the agentic stack as a first-class node.
+*Top pick* — [future-agi/future-agi](https://github.com/future-agi/future-agi)
+Highest genuine signal today at 1,180★ — self-hosted LLM eval + observability stack, pushed this morning, taking on Braintrust and LangSmith as open-source.
 
 *AI/ML*
-• [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — ★ 2,386 today (77k total) · Dart · [ACCELERATING]
-DeepSeek agents on-device with native remote desktop control — offline agentic stack that bypasses cloud entirely.
+• [future-agi/future-agi](https://github.com/future-agi/future-agi) — ★ 1,180 today (6.2k total) · Python · [RETURNING]
+Self-hosted LLM eval + observability covering evals, traces, and improvement loops — competes with Braintrust/LangSmith without the vendor lock-in.
 
-• [alibaba/open-code-review](https://github.com/alibaba/open-code-review) — ★ 455 today (61.1k total) · Go · [ACCELERATING]
-Pairs deterministic AST analysis with an LLM agent so review output is structurally grounded, not hallucinated.
+• [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) — ★ 519 today (7.8k total) · Python · [RETURNING]
+End-to-end agent pipeline that turns a text prompt into browser-playable 2D sprites, maps, and games — no game engine, no manual art assets needed.
 
 *Devtools*
-• [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) — ★ 1,522 today (11k total) · Python · [RETURNING]
-Intercepts browser traffic, infers types, and spits out a fully typed API client — zero manual work.
+• [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) — ★ 251 today (10.9k total) · TypeScript · [RETURNING]
+Runs Claude Code natively inside GitHub Actions — adds AI-assisted code review and agent tasks to any CI pipeline in one workflow step.
 
 *Web/Apps*
-• [thesysdev/openui](https://github.com/thesysdev/openui) — ★ 301 today (25.7k total) · TypeScript · [RETURNING]
-Proposes a vendor-neutral wire format for AI-generated UI so components work across any model or framework.
-
-*Other*
-• [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) — ★ 293 today (3.6k total) · C · [RETURNING]
-Repurposes Echo Dots as fully local Home Assistant voice satellites — no audio leaves the LAN.
-(Home automation/IoT — doesn't fit cleanly into AI/ML, Devtools, Infra, or Web/Apps.)
+• [meta/astryx](https://github.com/meta/astryx) — ★ 271 today (37.7k total) · TypeScript · [ACCELERATING]
+Meta's open design system built with agent-readiness as a core feature — components structured so LLM tools can implement UIs correctly without custom scaffolding.
 
 ---
-sources: trending=ok · gh_api=ok · kept 5/14
+sources: trending=ok · gh_api=ok · kept 4/14

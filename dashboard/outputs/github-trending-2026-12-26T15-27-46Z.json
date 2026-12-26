@@ -1,0 +1,296 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "GitHub Trending",
+        "description": "2026-12-26"
+      },
+      "children": [
+        "heading-title",
+        "stack-top-pick",
+        "sep-1",
+        "heading-ai-ml",
+        "stack-ai-ml",
+        "heading-devtools",
+        "stack-devtools",
+        "heading-web",
+        "stack-web",
+        "sep-2",
+        "text-sources"
+      ]
+    },
+    "heading-title": {
+      "type": "Heading",
+      "props": {
+        "text": "GitHub Trending — 2026-12-26",
+        "level": "h1"
+      },
+      "children": []
+    },
+    "stack-top-pick": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "text-top-pick-label",
+        "storylink-future-agi",
+        "text-future-agi-desc"
+      ]
+    },
+    "text-top-pick-label": {
+      "type": "Text",
+      "props": {
+        "text": "Top pick",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "storylink-future-agi": {
+      "type": "StoryLink",
+      "props": {
+        "title": "future-agi/future-agi",
+        "href": "https://github.com/future-agi/future-agi",
+        "source": "Python",
+        "score": "★ 1,180 today (6.2k total)"
+      },
+      "children": []
+    },
+    "text-future-agi-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Highest genuine signal today at 1,180★ — self-hosted LLM eval + observability stack, pushed this morning, taking on Braintrust and LangSmith as open-source."
+      },
+      "children": []
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "heading-ai-ml": {
+      "type": "Heading",
+      "props": {
+        "text": "AI/ML",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "stack-ai-ml": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "item-aiml-1",
+        "item-aiml-2"
+      ]
+    },
+    "item-aiml-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "storylink-aiml-1",
+        "badge-returning-1",
+        "text-aiml-1-desc"
+      ]
+    },
+    "storylink-aiml-1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "future-agi/future-agi",
+        "href": "https://github.com/future-agi/future-agi",
+        "source": "Python",
+        "score": "★ 1,180 today (6.2k total)"
+      },
+      "children": []
+    },
+    "badge-returning-1": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "text-aiml-1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Self-hosted LLM eval + observability covering evals, traces, and improvement loops — competes with Braintrust/LangSmith without the vendor lock-in."
+      },
+      "children": []
+    },
+    "item-aiml-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "storylink-aiml-2",
+        "badge-returning-2",
+        "text-aiml-2-desc"
+      ]
+    },
+    "storylink-aiml-2": {
+      "type": "StoryLink",
+      "props": {
+        "title": "0x0funky/agent-sprite-forge",
+        "href": "https://github.com/0x0funky/agent-sprite-forge",
+        "source": "Python",
+        "score": "★ 519 today (7.8k total)"
+      },
+      "children": []
+    },
+    "badge-returning-2": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "text-aiml-2-desc": {
+      "type": "Text",
+      "props": {
+        "text": "End-to-end agent pipeline that turns a text prompt into browser-playable 2D sprites, maps, and games — no game engine, no manual art assets needed."
+      },
+      "children": []
+    },
+    "heading-devtools": {
+      "type": "Heading",
+      "props": {
+        "text": "Devtools",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "stack-devtools": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "item-devtools-1"
+      ]
+    },
+    "item-devtools-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "storylink-devtools-1",
+        "badge-returning-3",
+        "text-devtools-1-desc"
+      ]
+    },
+    "storylink-devtools-1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "anthropics/claude-code-action",
+        "href": "https://github.com/anthropics/claude-code-action",
+        "source": "TypeScript",
+        "score": "★ 251 today (10.9k total)"
+      },
+      "children": []
+    },
+    "badge-returning-3": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "text-devtools-1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Runs Claude Code natively inside GitHub Actions — adds AI-assisted code review and agent tasks to any CI pipeline in one workflow step."
+      },
+      "children": []
+    },
+    "heading-web": {
+      "type": "Heading",
+      "props": {
+        "text": "Web/Apps",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "stack-web": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "item-web-1"
+      ]
+    },
+    "item-web-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "storylink-web-1",
+        "badge-accelerating-1",
+        "text-web-1-desc"
+      ]
+    },
+    "storylink-web-1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "meta/astryx",
+        "href": "https://github.com/meta/astryx",
+        "source": "TypeScript",
+        "score": "★ 271 today (37.7k total)"
+      },
+      "children": []
+    },
+    "badge-accelerating-1": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "text-web-1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Meta's open design system built with agent-readiness as a core feature — components structured so LLM tools can implement UIs correctly without custom scaffolding."
+      },
+      "children": []
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "text-sources": {
+      "type": "Text",
+      "props": {
+        "text": "sources: trending=ok · gh_api=ok · kept 4/14",
+        "variant": "caption"
+      },
+      "children": []
+    }
+  }
+}
