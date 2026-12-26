@@ -1,0 +1,209 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Security Digest — 2026-12-26",
+        "description": "nothing urgent today. 2 to schedule."
+      },
+      "children": [
+        "text-sources",
+        "sep-1",
+        "heading-patch",
+        "cve-container"
+      ]
+    },
+    "text-sources": {
+      "type": "Text",
+      "props": {
+        "text": "Sources: KEV, GH Advisory, EPSS",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "heading-patch": {
+      "type": "Heading",
+      "props": {
+        "text": "PATCH THIS WEEK",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "cve-container": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "cve-1",
+        "sep-2",
+        "cve-2"
+      ]
+    },
+    "cve-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-1-link",
+        "cve-1-badges",
+        "cve-1-desc",
+        "cve-1-upgrade"
+      ]
+    },
+    "cve-1-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-86600 — Snowflake SDKs (npm/pip/go)",
+        "href": "https://github.com/advisories/GHSA-q57w-g8rw-8595",
+        "source": "GitHub Advisory"
+      },
+      "children": []
+    },
+    "cve-1-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-cvss-1",
+        "badge-epss-1",
+        "badge-poc-1"
+      ]
+    },
+    "badge-cvss-1": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 8.2",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "badge-epss-1": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.003",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "badge-poc-1": {
+      "type": "Badge",
+      "props": {
+        "text": "no public PoC",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "cve-1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Workload identity attestation sent before TLS host validation — MitM can intercept auth tokens during cloud workload handshake.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "cve-1-upgrade": {
+      "type": "Text",
+      "props": {
+        "text": "→ upgrade: snowflake-sdk ≥3.3.0 (npm), snowflake-connector-python ≥4.7.3 (pip), gosnowflake/v2 ≥2.2.0 (go). Note: bare gosnowflake ≤1.19.1 has no patch — migrate to /v2.",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "cve-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-2-link",
+        "cve-2-badges",
+        "cve-2-desc",
+        "cve-2-upgrade"
+      ]
+    },
+    "cve-2-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-85735 — mcp-shell-server (pip)",
+        "href": "https://github.com/advisories/GHSA-56qh-7rgp-wfgr",
+        "source": "GitHub Advisory"
+      },
+      "children": []
+    },
+    "cve-2-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-cvss-2",
+        "badge-epss-2",
+        "badge-poc-2"
+      ]
+    },
+    "badge-cvss-2": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 7.7",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "badge-epss-2": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.013",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "badge-poc-2": {
+      "type": "Badge",
+      "props": {
+        "text": "no public PoC",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "cve-2-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Allowlisted git command permits arbitrary exec via git -c core.gitProxy injection — sandbox bypass.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "cve-2-upgrade": {
+      "type": "Text",
+      "props": {
+        "text": "→ upgrade mcp-shell-server to ≥1.1.2.",
+        "variant": "caption"
+      },
+      "children": []
+    }
+  }
+}
