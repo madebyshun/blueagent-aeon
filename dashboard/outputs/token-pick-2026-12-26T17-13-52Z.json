@@ -1,0 +1,238 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Daily Pick — 2026-12-26"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "section-token",
+        "sep-1",
+        "section-market",
+        "sep-2",
+        "section-sources"
+      ]
+    },
+    "section-token": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-token",
+        "stack-token-header",
+        "text-price",
+        "progress-signal",
+        "text-score",
+        "alert-catalyst",
+        "alert-risk",
+        "text-vs-recent"
+      ]
+    },
+    "heading-token": {
+      "type": "Heading",
+      "props": {
+        "text": "Token: HYPE",
+        "level": "h2"
+      }
+    },
+    "stack-token-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "badge-medium"
+      ]
+    },
+    "badge-medium": {
+      "type": "Badge",
+      "props": {
+        "text": "MEDIUM",
+        "variant": "secondary"
+      }
+    },
+    "text-price": {
+      "type": "Text",
+      "props": {
+        "text": "Price: $69.97 (+1.4% 24h / +6.2% 7d) | mcap $16.45B | vol $320M (vol/mcap 0.019)",
+        "variant": "body"
+      }
+    },
+    "progress-signal": {
+      "type": "Progress",
+      "props": {
+        "value": 4,
+        "max": 10,
+        "label": "signal"
+      }
+    },
+    "text-score": {
+      "type": "Text",
+      "props": {
+        "text": "Score breakdown: [24h>0 +1, 7d>0 +1, RS vs BTC/ETH 7d +2] = 4/10",
+        "variant": "caption"
+      }
+    },
+    "alert-catalyst": {
+      "type": "Alert",
+      "props": {
+        "title": "Catalyst",
+        "message": "AQAv2 buyback engine has burned $1.16B+ in HYPE cumulative; Hyperliquid at record weekly revenue $32.8M; structural deflationary pressure from protocol fees",
+        "type": "info"
+      }
+    },
+    "alert-risk": {
+      "type": "Alert",
+      "props": {
+        "title": "Risk",
+        "message": "Monthly team vesting unlocks continue — 1.2M HYPE moved to exchanges ahead of Jan 6 vesting; contributor selling could offset buyback",
+        "type": "warning"
+      }
+    },
+    "text-vs-recent": {
+      "type": "Text",
+      "props": {
+        "text": "Vs recent picks: first time",
+        "variant": "caption"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-market": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-market",
+        "stack-market-header",
+        "text-odds",
+        "progress-fair",
+        "text-fair-details",
+        "alert-thesis",
+        "alert-market-risk"
+      ]
+    },
+    "heading-market": {
+      "type": "Heading",
+      "props": {
+        "text": "Market: \"What price will Bitcoin hit in December?\" (threshold ↓$47,500)",
+        "level": "h2"
+      }
+    },
+    "stack-market-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "badge-high",
+        "stat-edge"
+      ]
+    },
+    "badge-high": {
+      "type": "Badge",
+      "props": {
+        "text": "HIGH",
+        "variant": "destructive"
+      }
+    },
+    "stat-edge": {
+      "type": "Stat",
+      "props": {
+        "label": "edge",
+        "value": "31pp"
+      }
+    },
+    "text-odds": {
+      "type": "Text",
+      "props": {
+        "text": "Current: YES 59¢ / NO 41¢ | 24h vol $390K | resolves: Jan 1, 2027",
+        "variant": "body"
+      }
+    },
+    "progress-fair": {
+      "type": "Progress",
+      "props": {
+        "value": 28,
+        "max": 100,
+        "label": "Fair YES"
+      }
+    },
+    "text-fair-details": {
+      "type": "Text",
+      "props": {
+        "text": "Inputs: BTC at $49,363 needs -3.9% to touch $47.5k; 7d momentum +4.45% intact; Christmas week historically low-vol / flat-to-positive for BTC",
+        "variant": "caption"
+      }
+    },
+    "alert-thesis": {
+      "type": "Alert",
+      "props": {
+        "title": "Thesis",
+        "message": "Market overprices downside — buy NO; BTC uptrend + holiday drift makes sub-$47.5k close by Dec 31 unlikely",
+        "type": "info"
+      }
+    },
+    "alert-market-risk": {
+      "type": "Alert",
+      "props": {
+        "title": "Risk",
+        "message": "Market structure uncertainty (may be a bracket or touch-based market; misreading structure flips the edge)",
+        "type": "warning"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-sources": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-sources",
+        "text-disclaimer"
+      ]
+    },
+    "text-sources": {
+      "type": "Text",
+      "props": {
+        "text": "sources: cg=ok, dex=fail, poly=ok",
+        "variant": "caption"
+      }
+    },
+    "text-disclaimer": {
+      "type": "Text",
+      "props": {
+        "text": "not financial advice — pattern-matching only",
+        "variant": "muted"
+      }
+    }
+  }
+}
