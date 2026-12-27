@@ -1,0 +1,454 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Daily Pick — 2026-12-27"
+      },
+      "children": [
+        "section-strk",
+        "separator-1",
+        "section-market"
+      ]
+    },
+    "section-strk": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-strk",
+        "strk-top-row",
+        "strk-price-row",
+        "strk-mcap-vol",
+        "score-section",
+        "catalyst-section",
+        "risk-strk-section",
+        "recent-picks"
+      ]
+    },
+    "heading-strk": {
+      "type": "Heading",
+      "props": {
+        "text": "Token: STRK",
+        "level": "h2"
+      }
+    },
+    "strk-top-row": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "badge-high-strk",
+        "stat-signal"
+      ]
+    },
+    "badge-high-strk": {
+      "type": "Badge",
+      "props": {
+        "text": "HIGH",
+        "variant": "destructive"
+      }
+    },
+    "stat-signal": {
+      "type": "Stat",
+      "props": {
+        "label": "Signal",
+        "value": "9/10"
+      }
+    },
+    "strk-price-row": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stat-price",
+        "text-price-changes"
+      ]
+    },
+    "stat-price": {
+      "type": "Stat",
+      "props": {
+        "label": "Price",
+        "value": "$0.061"
+      }
+    },
+    "text-price-changes": {
+      "type": "Text",
+      "props": {
+        "text": "±1.4% (24h) / ±19.1% (7d)",
+        "variant": "body"
+      }
+    },
+    "strk-mcap-vol": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "stat-mcap",
+        "stat-volume",
+        "stat-vol-ratio"
+      ]
+    },
+    "stat-mcap": {
+      "type": "Stat",
+      "props": {
+        "label": "Market Cap",
+        "value": "$493M"
+      }
+    },
+    "stat-volume": {
+      "type": "Stat",
+      "props": {
+        "label": "24h Volume",
+        "value": "$135M"
+      }
+    },
+    "stat-vol-ratio": {
+      "type": "Stat",
+      "props": {
+        "label": "Vol/MCap Ratio",
+        "value": "0.27"
+      }
+    },
+    "score-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "score-heading",
+        "score-table"
+      ]
+    },
+    "score-heading": {
+      "type": "Text",
+      "props": {
+        "text": "Score Breakdown: 9/10",
+        "variant": "lead"
+      }
+    },
+    "score-table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Factor",
+          "Points"
+        ],
+        "rows": [
+          [
+            "Trending",
+            "+2"
+          ],
+          [
+            "Vol/MCap (0.27)",
+            "+3"
+          ],
+          [
+            "RS vs BTC/ETH 7d",
+            "+2"
+          ],
+          [
+            "24h > 0",
+            "+1"
+          ],
+          [
+            "7d > 0",
+            "+1"
+          ]
+        ]
+      }
+    },
+    "catalyst-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "catalyst-heading",
+        "catalyst-text"
+      ]
+    },
+    "catalyst-heading": {
+      "type": "Text",
+      "props": {
+        "text": "Catalyst",
+        "variant": "lead"
+      }
+    },
+    "catalyst-text": {
+      "type": "Text",
+      "props": {
+        "text": "Governance vote on Bitcoin merge-mined L1 design closes Dec 29 — prior poll got 93.5% support, Q1 2027 mainnet target locked in",
+        "variant": "body"
+      }
+    },
+    "risk-strk-section": {
+      "type": "Alert",
+      "props": {
+        "title": "Risk",
+        "message": "Sell-the-news after Dec 29 vote result; already up ~322% from recent lows — extended if vote passes without upside surprise",
+        "type": "warning"
+      }
+    },
+    "recent-picks": {
+      "type": "Text",
+      "props": {
+        "text": "Vs recent picks: First pick of STRK in last 7 days",
+        "variant": "muted"
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-market": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-market",
+        "market-top-row",
+        "market-odds-section",
+        "market-metadata",
+        "fair-yes-section",
+        "thesis-section",
+        "market-risk-section",
+        "sources-section"
+      ]
+    },
+    "heading-market": {
+      "type": "Heading",
+      "props": {
+        "text": "Market: \"Will the Fed increase interest rates by 25 bps after the January 2027 meeting?\"",
+        "level": "h2"
+      }
+    },
+    "market-top-row": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "badge-high-market",
+        "stat-edge"
+      ]
+    },
+    "badge-high-market": {
+      "type": "Badge",
+      "props": {
+        "text": "HIGH",
+        "variant": "destructive"
+      }
+    },
+    "stat-edge": {
+      "type": "Stat",
+      "props": {
+        "label": "Edge",
+        "value": "10.5pp"
+      }
+    },
+    "market-odds-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-odds-label",
+        "odds-table",
+        "odds-chart"
+      ]
+    },
+    "text-odds-label": {
+      "type": "Text",
+      "props": {
+        "text": "Current Odds",
+        "variant": "lead"
+      }
+    },
+    "odds-table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Outcome",
+          "Price"
+        ],
+        "rows": [
+          [
+            "YES",
+            "90.5¢"
+          ],
+          [
+            "NO",
+            "9.5¢"
+          ]
+        ]
+      }
+    },
+    "odds-chart": {
+      "type": "Progress",
+      "props": {
+        "value": 90.5,
+        "max": 100,
+        "label": "YES Probability"
+      }
+    },
+    "market-metadata": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "stat-market-vol",
+        "stat-resolve"
+      ]
+    },
+    "stat-market-vol": {
+      "type": "Stat",
+      "props": {
+        "label": "24h Volume",
+        "value": "$262k"
+      }
+    },
+    "stat-resolve": {
+      "type": "Stat",
+      "props": {
+        "label": "Resolves",
+        "value": "2027-01-28"
+      }
+    },
+    "fair-yes-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "fair-heading",
+        "stat-fair-yes",
+        "fair-inputs"
+      ]
+    },
+    "fair-heading": {
+      "type": "Text",
+      "props": {
+        "text": "Fair YES Estimate",
+        "variant": "lead"
+      }
+    },
+    "stat-fair-yes": {
+      "type": "Stat",
+      "props": {
+        "label": "Fair Value",
+        "value": "~80%"
+      }
+    },
+    "fair-inputs": {
+      "type": "Text",
+      "props": {
+        "text": "Inputs: Kalshi 85%, broader pred market range 66-82%, Fed hiked Dec 9 — one-meeting lag typical",
+        "variant": "caption"
+      }
+    },
+    "thesis-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "thesis-heading",
+        "thesis-text"
+      ]
+    },
+    "thesis-heading": {
+      "type": "Text",
+      "props": {
+        "text": "Thesis",
+        "variant": "lead"
+      }
+    },
+    "thesis-text": {
+      "type": "Text",
+      "props": {
+        "text": "Polymarket prices ~10pp above cross-market consensus — buy NO; any disinflation print before Jan 27 compresses YES fast",
+        "variant": "body"
+      }
+    },
+    "market-risk-section": {
+      "type": "Alert",
+      "props": {
+        "title": "Risk",
+        "message": "Hotter-than-expected CPI/PCE before the meeting pushes fair YES above 90.5%, making current price correct",
+        "type": "warning"
+      }
+    },
+    "sources-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "sources-label",
+        "sources-table",
+        "disclaimer"
+      ]
+    },
+    "sources-label": {
+      "type": "Text",
+      "props": {
+        "text": "Data Sources",
+        "variant": "lead"
+      }
+    },
+    "sources-table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Source",
+          "Status"
+        ],
+        "rows": [
+          [
+            "CoinGecko (cg)",
+            "ok"
+          ],
+          [
+            "DEX",
+            "fail"
+          ],
+          [
+            "Polymarket (poly)",
+            "ok"
+          ]
+        ]
+      }
+    },
+    "disclaimer": {
+      "type": "Text",
+      "props": {
+        "text": "Not financial advice — pattern-matching only",
+        "variant": "muted"
+      }
+    }
+  }
+}
