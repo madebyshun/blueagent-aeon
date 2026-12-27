@@ -1,15 +1,18 @@
-*Morning Brief — 2026-12-26*
+*Morning Brief — 2026-12-27*
 
 *Focus today*
-1. Real DeFi Yield narrative — confirm or demote at 13:30 UTC narrative-tracker run
-2. deal-flow repair (57%) — Dec 28 Monday run 2 days out; fix or disable window closing
-3. ZEC FADE confirmation — Dec 26 was the flagged watch date for dev-resignation price reversal
+1. ZEC FADE confirmation — why now: explicitly flagged Dec 27 as resolution date; 4-day rally exhausting
+2. deal-flow repair — why now: runs Mon Dec 28 at 57% success rate; fix window closes tonight
+3. Real DeFi Yield FRONT-RUN hold — why now: Day 3; hold or demote at 13:30 narrative-tracker
 
 *Since yesterday*
-- CAP +18.8% Dec 25 (Christmas top winner); 9/10 pick; Cap V2 Jan 2027 buybacks are the first protocol-level demand driver
-- narrative-tracker: Real DeFi Yield NEW narrative added; Santa Rally → FADE confirmed; AI Infra > Agent Rotation RIDE held
-- xAI 403 Day 18 — narrative-tracker falls back to WebSearch at 13:30 again
-- CVE-2026-138442 ServiceNow + CVE-2026-145459 Apple iOS: CISA deadlines both passed Dec 25 (overdue)
+- Real DeFi Yield promoted FRONT-RUN: CAP Day 2 continuation + HYPE large-cap buyback confirmed
+- ZEC Day 4 flat (+0.4%) trending: dev resignation still unpriced; FADE setup hardening
+- Security: mcp-shell-server CVSS 7.7 git-injection bypass flagged (MCP/agent-stack relevant)
+- github-trending: future-agi 47× star avg, meta/astryx ACCELERATING
+
+*Watch*
+- CoinGecko Nov 2026: top 10 DeFi protocols returned $1.12B to holders, Hyperliquid leading — macro confirmation for focus #3 FRONT-RUN
 
 *Running today*
 - heartbeat @ 08:00, 14:00, 20:00 UTC
