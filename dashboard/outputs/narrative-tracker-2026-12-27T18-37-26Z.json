@@ -1,0 +1,740 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Narrative Tracker",
+        "description": "2026-12-27"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "section-transitions",
+        "sep-1",
+        "section-reflexivity",
+        "sep-2",
+        "section-positions",
+        "sep-3",
+        "section-map"
+      ]
+    },
+    "section-transitions": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-transitions",
+        "dead-items",
+        "promoted-items",
+        "demoted-items"
+      ]
+    },
+    "heading-transitions": {
+      "type": "Heading",
+      "props": {
+        "text": "TRANSITIONS",
+        "level": "h2"
+      }
+    },
+    "dead-items": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-dead-t",
+        "text-dead-t"
+      ]
+    },
+    "badge-dead-t": {
+      "type": "Badge",
+      "props": {
+        "text": "DEAD",
+        "variant": "destructive"
+      }
+    },
+    "text-dead-t": {
+      "type": "Text",
+      "props": {
+        "text": "BTC Macro / Santa Rally — narrative concluded; BTC consolidating near $50K independently, Santa Rally thesis exhausted and no longer driving discourse",
+        "variant": "body"
+      }
+    },
+    "promoted-items": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "badge-promoted",
+        "promoted-defi",
+        "promoted-strk"
+      ]
+    },
+    "badge-promoted": {
+      "type": "Badge",
+      "props": {
+        "text": "PROMOTED",
+        "variant": "secondary"
+      }
+    },
+    "promoted-defi": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-promoted-defi-title",
+        "text-promoted-defi-desc"
+      ]
+    },
+    "text-promoted-defi-title": {
+      "type": "Text",
+      "props": {
+        "text": "Real DeFi Yield / Protocol Buybacks (Emerging→Rising)",
+        "variant": "lead"
+      }
+    },
+    "text-promoted-defi-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Day 3 confirmation; CoinGecko: top-10 DeFi protocols returned $1.12B to holders Nov 2026, Hyperliquid #1; PENDLE +2.8% RUNE +3.7% today; mindshare 2→3; position FRONT-RUN→RIDE",
+        "variant": "body"
+      }
+    },
+    "promoted-strk": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-promoted-strk-title",
+        "text-promoted-strk-desc"
+      ]
+    },
+    "text-promoted-strk-title": {
+      "type": "Text",
+      "props": {
+        "text": "ZK Infra / STRK arm (Fading→Rising)",
+        "variant": "lead"
+      }
+    },
+    "text-promoted-strk-desc": {
+      "type": "Text",
+      "props": {
+        "text": "+1.5% reversal from Dec 26 −2.8%; Dec 29 governance vote on Bitcoin merge-mined L1 (93.5% prior poll support, Q1 2027 mainnet target); 9/10 token-pick today; binary event setup; position WATCH→RIDE (STRK only)",
+        "variant": "body"
+      }
+    },
+    "demoted-items": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-demoted",
+        "text-demoted-privacy-title",
+        "text-demoted-privacy-desc"
+      ]
+    },
+    "badge-demoted": {
+      "type": "Badge",
+      "props": {
+        "text": "DEMOTED",
+        "variant": "destructive"
+      }
+    },
+    "text-demoted-privacy-title": {
+      "type": "Text",
+      "props": {
+        "text": "AI × Privacy Infra (Fading→deep Fading)",
+        "variant": "lead"
+      }
+    },
+    "text-demoted-privacy-desc": {
+      "type": "Text",
+      "props": {
+        "text": "VVV direction reversal (Dec 26 +2.0%→today −3.7%); ZEC Day 5 barely +0.9% despite being flagged FADE watch date; XMR absent Dec 27 trending; all three privacy vectors weakening; position WATCH→FADE",
+        "variant": "body"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-reflexivity": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-reflexivity",
+        "alert-zec",
+        "alert-magma"
+      ]
+    },
+    "heading-reflexivity": {
+      "type": "Heading",
+      "props": {
+        "text": "REFLEXIVITY ALERT",
+        "level": "h2"
+      }
+    },
+    "alert-zec": {
+      "type": "Alert",
+      "props": {
+        "title": "ZEC Day 5 Reflexive Bid",
+        "message": "ZEC Day 5 (+0.9%, still in trending): dev resignation (ECC governance dispute) still unpriced; thin holiday volume sustaining reflexive bid; FADE clock ticking — post-holiday volume Dec 28+ is the trigger risk; 5-day rally on a negative-catalyst backdrop",
+        "type": "warning"
+      }
+    },
+    "alert-magma": {
+      "type": "Alert",
+      "props": {
+        "title": "MAGMA→SKYAI Pump-Dump Cycle",
+        "message": "MAGMA +129.5% today (Sui DEX, rank 245, no catalyst) mirrors SKYAI +39.4% Dec 26 → −9.3% Dec 27 flush; 24hr pattern repeating on holiday thin volume; validates AI Token Economics Compression thesis",
+        "type": "warning"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-positions": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-positions",
+        "ride-items",
+        "fade-items"
+      ]
+    },
+    "heading-positions": {
+      "type": "Heading",
+      "props": {
+        "text": "POSITIONS",
+        "level": "h2"
+      }
+    },
+    "ride-items": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "badge-ride",
+        "ride-defi-yield",
+        "ride-strk",
+        "ride-agentic",
+        "ride-ai-infra"
+      ]
+    },
+    "badge-ride": {
+      "type": "Badge",
+      "props": {
+        "text": "RIDE",
+        "variant": "secondary"
+      }
+    },
+    "ride-defi-yield": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ride-defi-title",
+        "ride-defi-links",
+        "ride-defi-stat",
+        "ride-defi-bear"
+      ]
+    },
+    "ride-defi-title": {
+      "type": "Text",
+      "props": {
+        "text": "Real DeFi Yield / Protocol Buybacks (3 ↑↑, Bull)",
+        "variant": "lead"
+      }
+    },
+    "ride-defi-links": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "link-hyperliquid",
+        "link-pendle",
+        "link-thorchain"
+      ]
+    },
+    "link-hyperliquid": {
+      "type": "Link",
+      "props": {
+        "label": "@hyperliquid_xyz",
+        "href": "https://twitter.com/hyperliquid_xyz"
+      }
+    },
+    "link-pendle": {
+      "type": "Link",
+      "props": {
+        "label": "@pendle_fi",
+        "href": "https://twitter.com/pendle_fi"
+      }
+    },
+    "link-thorchain": {
+      "type": "Link",
+      "props": {
+        "label": "@THORChain",
+        "href": "https://twitter.com/THORChain"
+      }
+    },
+    "ride-defi-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Returned to holders (Nov 2026)",
+        "value": "$1.12B"
+      }
+    },
+    "ride-defi-bear": {
+      "type": "Text",
+      "props": {
+        "text": "Bear case: Nov data backward-looking; Jan reset could reduce buyback mechanics",
+        "variant": "caption"
+      }
+    },
+    "ride-strk": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ride-strk-title",
+        "ride-strk-link",
+        "ride-strk-event",
+        "ride-strk-bear"
+      ]
+    },
+    "ride-strk-title": {
+      "type": "Text",
+      "props": {
+        "text": "ZK Infra STRK (4 ↑, Bull)",
+        "variant": "lead"
+      }
+    },
+    "ride-strk-link": {
+      "type": "Link",
+      "props": {
+        "label": "@Starknet",
+        "href": "https://twitter.com/Starknet"
+      }
+    },
+    "ride-strk-event": {
+      "type": "Text",
+      "props": {
+        "text": "Dec 29 governance vote on Bitcoin L1 — 93.5% prior poll support, Q1 2027 mainnet target, binary event setup",
+        "variant": "body"
+      }
+    },
+    "ride-strk-bear": {
+      "type": "Text",
+      "props": {
+        "text": "Bear case: 93.5% support = mostly priced in; sell-the-news risk post-Dec 29",
+        "variant": "caption"
+      }
+    },
+    "ride-agentic": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ride-agentic-title",
+        "ride-agentic-links",
+        "ride-agentic-stat",
+        "ride-agentic-bear"
+      ]
+    },
+    "ride-agentic-title": {
+      "type": "Text",
+      "props": {
+        "text": "Agentic Trading (3 →, Bull)",
+        "variant": "lead"
+      }
+    },
+    "ride-agentic-links": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "link-coinbase",
+        "link-virtuals"
+      ]
+    },
+    "link-coinbase": {
+      "type": "Link",
+      "props": {
+        "label": "@coinbase x402",
+        "href": "https://twitter.com/coinbase"
+      }
+    },
+    "link-virtuals": {
+      "type": "Link",
+      "props": {
+        "label": "@virtuals_io",
+        "href": "https://twitter.com/virtuals_io"
+      }
+    },
+    "ride-agentic-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "x402 surge",
+        "value": "10K%/month"
+      }
+    },
+    "ride-agentic-bear": {
+      "type": "Text",
+      "props": {
+        "text": "Bear case: BraveNewCoin calling this a 2027 narrative = still early",
+        "variant": "caption"
+      }
+    },
+    "ride-ai-infra": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "ride-ai-infra-title",
+        "ride-ai-infra-links",
+        "ride-ai-infra-note"
+      ]
+    },
+    "ride-ai-infra-title": {
+      "type": "Text",
+      "props": {
+        "text": "AI Infra > Agent Token Rotation (4 ↑, Bull)",
+        "variant": "lead"
+      }
+    },
+    "ride-ai-infra-links": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "link-tao",
+        "link-starknet",
+        "link-pendle-2"
+      ]
+    },
+    "link-tao": {
+      "type": "Link",
+      "props": {
+        "label": "@TAO",
+        "href": "https://twitter.com/TAO"
+      }
+    },
+    "link-starknet": {
+      "type": "Link",
+      "props": {
+        "label": "@starknet",
+        "href": "https://twitter.com/starknet"
+      }
+    },
+    "link-pendle-2": {
+      "type": "Link",
+      "props": {
+        "label": "@pendle_fi",
+        "href": "https://twitter.com/pendle_fi"
+      }
+    },
+    "ride-ai-infra-note": {
+      "type": "Text",
+      "props": {
+        "text": "SKYAI pump-dump confirms rotation thesis mechanically",
+        "variant": "body"
+      }
+    },
+    "fade-items": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "badge-fade",
+        "fade-privacy",
+        "fade-stablecoins",
+        "fade-postquantum"
+      ]
+    },
+    "badge-fade": {
+      "type": "Badge",
+      "props": {
+        "text": "FADE",
+        "variant": "destructive"
+      }
+    },
+    "fade-privacy": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "fade-privacy-title",
+        "fade-privacy-desc"
+      ]
+    },
+    "fade-privacy-title": {
+      "type": "Text",
+      "props": {
+        "text": "AI × Privacy Infra (2 ↓↓, Mixed)",
+        "variant": "lead"
+      }
+    },
+    "fade-privacy-desc": {
+      "type": "Text",
+      "props": {
+        "text": "ZEC/XMR/VVV all fading simultaneously",
+        "variant": "body"
+      }
+    },
+    "fade-stablecoins": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "fade-stablecoins-title",
+        "fade-stablecoins-stat"
+      ]
+    },
+    "fade-stablecoins-title": {
+      "type": "Text",
+      "props": {
+        "text": "Stablecoins / RWA (3 ↓↓, Cope)",
+        "variant": "lead"
+      }
+    },
+    "fade-stablecoins-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Supply flat since Sep 2025",
+        "value": "$300B"
+      }
+    },
+    "fade-postquantum": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "fade-postquantum-title",
+        "fade-postquantum-desc"
+      ]
+    },
+    "fade-postquantum-title": {
+      "type": "Text",
+      "props": {
+        "text": "Post-Quantum / ZEC arm (4 ↓, Cope)",
+        "variant": "lead"
+      }
+    },
+    "fade-postquantum-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Dev resignation unpriced; Day 5 reflexive near exhaustion",
+        "variant": "body"
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-map": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-map",
+        "map-rising",
+        "map-peak",
+        "map-emerging",
+        "map-fading",
+        "map-dead"
+      ]
+    },
+    "heading-map": {
+      "type": "Heading",
+      "props": {
+        "text": "MAP",
+        "level": "h2"
+      }
+    },
+    "map-rising": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-rising",
+        "text-rising"
+      ]
+    },
+    "badge-rising": {
+      "type": "Badge",
+      "props": {
+        "text": "Rising",
+        "variant": "secondary"
+      }
+    },
+    "text-rising": {
+      "type": "Text",
+      "props": {
+        "text": "ZK Infra (STRK arm), Agentic Trading, AI Token Economics Compression, Base MCP / AI-wallet-DeFi, Real DeFi Yield / Protocol Buybacks",
+        "variant": "body"
+      }
+    },
+    "map-peak": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-peak",
+        "text-peak"
+      ]
+    },
+    "badge-peak": {
+      "type": "Badge",
+      "props": {
+        "text": "Peak",
+        "variant": "secondary"
+      }
+    },
+    "text-peak": {
+      "type": "Text",
+      "props": {
+        "text": "AI Infra > Agent Token Rotation",
+        "variant": "body"
+      }
+    },
+    "map-emerging": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-emerging",
+        "text-emerging"
+      ]
+    },
+    "badge-emerging": {
+      "type": "Badge",
+      "props": {
+        "text": "Emerging",
+        "variant": "outline"
+      }
+    },
+    "text-emerging": {
+      "type": "Text",
+      "props": {
+        "text": "AI Agents / Micropayments, AI Agent Security / Rogue Agents, Crypto Hacks Record 2026, Decentralized AI / Bittensor Subnets",
+        "variant": "body"
+      }
+    },
+    "map-fading": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-fading",
+        "text-fading"
+      ]
+    },
+    "badge-fading": {
+      "type": "Badge",
+      "props": {
+        "text": "Fading",
+        "variant": "destructive"
+      }
+    },
+    "text-fading": {
+      "type": "Text",
+      "props": {
+        "text": "Stablecoins / RWA, Post-Quantum (ZEC arm), AI × Privacy Infra",
+        "variant": "body"
+      }
+    },
+    "map-dead": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-dead",
+        "text-dead"
+      ]
+    },
+    "badge-dead": {
+      "type": "Badge",
+      "props": {
+        "text": "Dead",
+        "variant": "destructive"
+      }
+    },
+    "text-dead": {
+      "type": "Text",
+      "props": {
+        "text": "BTC Macro / Santa Rally",
+        "variant": "body"
+      }
+    }
+  }
+}
