@@ -1,0 +1,361 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "GitHub Trending — 2026-12-28"
+      },
+      "children": [
+        "top-pick-section",
+        "sep1",
+        "ai-ml-section",
+        "sep2",
+        "devtools-section",
+        "sep3",
+        "infra-section",
+        "sep4",
+        "sources-text"
+      ]
+    },
+    "top-pick-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "top-pick-heading",
+        "decepticon-toppick"
+      ]
+    },
+    "top-pick-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Top Pick",
+        "level": "h3"
+      }
+    },
+    "decepticon-toppick": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "decepticon-toppick-link",
+        "decepticon-toppick-desc"
+      ]
+    },
+    "decepticon-toppick-link": {
+      "type": "Link",
+      "props": {
+        "label": "BitterSecurity/Decepticon",
+        "href": "https://github.com/BitterSecurity/Decepticon"
+      }
+    },
+    "decepticon-toppick-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Highest-traction security tool on GitHub today — autonomous red-team agent resurfacing with a Dec 28 release push after 18 months of steady growth."
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "ai-ml-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "ai-ml-heading",
+        "ai-ml-items"
+      ]
+    },
+    "ai-ml-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "AI/ML",
+        "level": "h3"
+      }
+    },
+    "ai-ml-items": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "decepticon-aiml",
+        "agent-wechat"
+      ]
+    },
+    "decepticon-aiml": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "decepticon-aiml-header",
+        "decepticon-aiml-desc",
+        "decepticon-aiml-meta"
+      ]
+    },
+    "decepticon-aiml-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "decepticon-aiml-link",
+        "decepticon-status-badge"
+      ]
+    },
+    "decepticon-aiml-link": {
+      "type": "Link",
+      "props": {
+        "label": "BitterSecurity/Decepticon",
+        "href": "https://github.com/BitterSecurity/Decepticon"
+      }
+    },
+    "decepticon-status-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "secondary"
+      }
+    },
+    "decepticon-aiml-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Full autonomous exploit-chain planner for red-team ops — selects and pivots across hosts without a human in the loop."
+      }
+    },
+    "decepticon-aiml-meta": {
+      "type": "Text",
+      "props": {
+        "text": "★ 1.5k today (28k total) · Python",
+        "variant": "caption"
+      }
+    },
+    "agent-wechat": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "agent-wechat-header",
+        "agent-wechat-desc",
+        "agent-wechat-meta"
+      ]
+    },
+    "agent-wechat-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "agent-wechat-link",
+        "agent-wechat-status-badge"
+      ]
+    },
+    "agent-wechat-link": {
+      "type": "Link",
+      "props": {
+        "label": "thisnick/agent-wechat",
+        "href": "https://github.com/thisnick/agent-wechat"
+      }
+    },
+    "agent-wechat-status-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "secondary"
+      }
+    },
+    "agent-wechat-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Native Rust WeChat client with REST/CLI/agent API — first open interface letting AI agents drive WeChat without reverse-engineering the closed SDK."
+      }
+    },
+    "agent-wechat-meta": {
+      "type": "Text",
+      "props": {
+        "text": "★ 873 today (3.4k total) · Rust",
+        "variant": "caption"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "devtools-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "devtools-heading",
+        "moltskin"
+      ]
+    },
+    "devtools-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Devtools",
+        "level": "h3"
+      }
+    },
+    "moltskin": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "moltskin-header",
+        "moltskin-desc",
+        "moltskin-meta"
+      ]
+    },
+    "moltskin-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "moltskin-link",
+        "moltskin-status-badge"
+      ]
+    },
+    "moltskin-link": {
+      "type": "Link",
+      "props": {
+        "label": "yushui2022/Moltskin-Browser",
+        "href": "https://github.com/yushui2022/Moltskin-Browser"
+      }
+    },
+    "moltskin-status-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "secondary"
+      }
+    },
+    "moltskin-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Chromium fork patching TLS/JS fingerprints per-session with a built-in AI agent runtime — browser automation built to survive bot detection."
+      }
+    },
+    "moltskin-meta": {
+      "type": "Text",
+      "props": {
+        "text": "★ 532 today (1.6k total) · Python",
+        "variant": "caption"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "infra-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "infra-heading",
+        "lusor"
+      ]
+    },
+    "infra-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Infra",
+        "level": "h3"
+      }
+    },
+    "lusor": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "lusor-header",
+        "lusor-desc",
+        "lusor-meta"
+      ]
+    },
+    "lusor-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "lusor-link",
+        "lusor-status-badge"
+      ]
+    },
+    "lusor-link": {
+      "type": "Link",
+      "props": {
+        "label": "lusor-ai/lusor",
+        "href": "https://github.com/lusor-ai/lusor"
+      }
+    },
+    "lusor-status-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "secondary"
+      }
+    },
+    "lusor-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Rents real production iPhones and Android devices to AI agents — no emulator fingerprint risk, real hardware behavior at cloud scale."
+      }
+    },
+    "lusor-meta": {
+      "type": "Text",
+      "props": {
+        "text": "★ 922 today (2.5k total) · TypeScript",
+        "variant": "caption"
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "sources-text": {
+      "type": "Text",
+      "props": {
+        "text": "sources: trending=ok · gh_api=ok · kept 4/11",
+        "variant": "caption"
+      }
+    }
+  }
+}
