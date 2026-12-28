@@ -1,21 +1,20 @@
-*Morning Brief — 2026-12-27*
+*Morning Brief — 2026-12-28*
 
 *Focus today*
-1. ZEC FADE confirmation — why now: explicitly flagged Dec 27 as resolution date; 4-day rally exhausting
-2. deal-flow repair — why now: runs Mon Dec 28 at 57% success rate; fix window closes tonight
-3. Real DeFi Yield FRONT-RUN hold — why now: Day 3; hold or demote at 13:30 narrative-tracker
+1. ZEC FADE confirmation — why now: Day 6; post-holiday volume returning today tests reflexive bid
+2. deal-flow repair — why now: Mondays-only; disabled in aeon.yml; missing today costs 7 more days
+3. STRK Dec 29 binary — why now: 1 day to vote close; position sizing window ends tonight
 
 *Since yesterday*
-- Real DeFi Yield promoted FRONT-RUN: CAP Day 2 continuation + HYPE large-cap buyback confirmed
-- ZEC Day 4 flat (+0.4%) trending: dev resignation still unpriced; FADE setup hardening
-- Security: mcp-shell-server CVSS 7.7 git-injection bypass flagged (MCP/agent-stack relevant)
-- github-trending: future-agi 47× star avg, meta/astryx ACCELERATING
+- ZEC Day 5 ended +0.9% — FADE unconfirmed; dev resignation (ECC governance dispute) still unpriced; today is trigger
+- Real DeFi Yield promoted Emerging→Rising/RIDE — CoinGecko: $1.12B returned to holders by top-10 DeFi protocols, Hyperliquid #1
+- vm2 ×2 CVSS 10.0 + pnpm CVSS 10.0 path traversal: PATCH TODAY (flagged Dec 27 security-digest)
+- xAI 403 Day 20 — narrative-tracker falls back to WebSearch at 13:30 again
 
 *Watch*
-- CoinGecko Nov 2026: top 10 DeFi protocols returned $1.12B to holders, Hyperliquid leading — macro confirmation for focus #3 FRONT-RUN
+- STRK +13.7% cited as merged-mining vote runs to Dec 29 (unverified) — market pricing the binary; confirms focus #3 exit window closing tonight
 
 *Running today*
-- heartbeat @ 08:00, 14:00, 20:00 UTC
 - github-monitor @ 09:00 UTC
 - token-movers @ 12:00 UTC
 - token-pick @ 12:00 UTC
