@@ -1,37 +1,37 @@
-*Deal Flow — 2026-12-21*
+*Deal Flow — 2026-12-28*
 
-**Read:** Smart money this week concentrated at two layers: AI safety infrastructure (frontier model testing, agentic defense) and AI compute build-out (data centers, analytics DBs) — defense manufacturing and security closed the largest single checks.
+**Read:** Capital compressed into seed and Series C sizes this holiday week, but the infra thesis held — energy finance, edge inference, and open-source agentic runtimes all closed, with USV+Accel+Balderton leading a $25M seed that outscores everything else.
 
-1. **Irregular** — Tests frontier AI models for security risks before release
-   $200M Series B @ $1.5B post (n/d vs prior) | Lead: Greenoaks + Sequoia
-   *Why it matters:* Greenoaks and Sequoia making AI containment infrastructure a standalone category separates safety compliance from regulatory overhead.
+1. **Earendil** — open-source AI agent runtime harness ("Pi")
+   $25M seed @ n/d | Lead: USV + Accel + Balderton (co-led)
+   *Why it matters:* USV, Accel, and Balderton co-leading the same open-source agent runtime signals the neutral-layer coordination race — tier-1 LPs funding a standards layer before any proprietary platform locks in agent execution moats.
 
-2. **Doppel** — Social engineering defense for humans and AI agents
-   $150M Series D @ $1.25B post (UP from $600M+) | Lead: 9Yards Capital
-   *Why it matters:* Valuation doubled on an oversubscribed round — first security company framing AI agents as both attacker surface and defender.
+2. **Desert Ant Labs** — small AI models for on-device inference
+   €21M ($22.4M) seed @ n/d | Lead: Plural + Relentless
+   *Why it matters:* Plural and Relentless funding edge-inference research in December is a contrarian bet against cloud-inference consensus — positioning on-device models as the AI infra layer for bandwidth-constrained environments.
 
-3. **ClickHouse** — Real-time analytics database powering AI data pipelines
-   $500M Series E @ $25B post (n/d vs prior) | Lead: Goldman Sachs Alternatives
-   *Why it matters:* Goldman pricing the data layer at $25B confirms real-time analytics DBs are picks-and-shovels infrastructure for the AI cycle.
+3. **RunYoung Tech** — brain-computer interfaces + brain foundation models
+   ~$44.7M seed (RMB 300M+) @ n/d | Lead: Legend Capital; Ant Group (angel)
+   *Why it matters:* Ant Group anchoring a BCI seed as angel marks the first fintech-giant entry into neuromorphic AI hardware — mirrors the fintech-to-blockchain pivot pattern that preceded that cycle's buildout.
 
-4. **Amca** — AI-assisted defense manufacturing and supply-chain co-design
-   $960M Series C ($660M equity + $300M debt) @ n/d post | Lead: a16z + Lightspeed
-   *Why it matters:* a16z's $660M equity check confirms AI-assisted physical production is a VC-backed category, not a government R&D program.
+4. **Crux** — energy finance marketplace for AI power buildout
+   $100M Series C @ n/d | Lead: G2 Venture Partners + CalSTRS + a16z
+   *Why it matters:* CalSTRS co-leading alongside a16z is the first pension fund anchor in an AI-energy finance deal — institutional capital pricing AI power demand as infrastructure risk, not speculative tech.
 
-5. **Giga Energy** — Modular AI data centers, pivoted from Bitcoin mining
-   $465M Series B ($155M equity + $310M debt) @ $1.93B post (n/d vs prior) | Lead: CIV
-   *Why it matters:* Largest institutional bet on the crypto-to-AI compute pivot; CIV backing modular build speed as the new data-center moat.
+5. **Tractian** — industrial AI, predictive maintenance (Brazil → global)
+   $40M Series D extension @ $1.4B post (FLAT) | Lead: Qatar Investment Authority (sole)
+   *Why it matters:* QIA taking sole position in a Brazilian industrial AI unicorn extension replicates the GCC sovereign-wealth playbook from 2024–25 — that playbook is now arriving in industrial AI.
 
-6. **DatologyAI** — AI training-data curation for enterprise model pipelines
-   $100M Series B @ $1B post (n/d vs prior) | Lead: Bain Capital Ventures + NEA
-   *Why it matters:* Bain + NEA at unicorn valuation confirms training-data curation is breaking off from model providers as its own investable category.
+6. **Plaud** — AI hardware for meeting capture and voice intelligence
+   $73M Series A @ >$1B post (n/d vs prior) | Lead: undisclosed
+   *Why it matters:* AI hardware unicorn status at Series A during a broad market correction confirms the AI-capture-device thesis — same pattern Humane/Rabbit triggered in 2024 but with a Series A unicorn price tag, not consumer hype.
 
-7. **Coinflow** — Stablecoin payment rails for merchants and agents
-   $42M strategic @ n/d post | Lead: HSG
-   *Why it matters:* Institutional bet on stablecoin rails the same week x402 transaction quality is disputed confirms the rails-over-protocol thesis.
+7. **1AU Technologies** — defense AI systems, emerged from stealth
+   $325M Series A @ n/d | Lead: undisclosed (US gov prime contracts)
+   *Why it matters:* $325M at Series A is 3–4× stage median — the defense-tech funding tripled in 2026 thesis is now producing anomalous stage-size outliers, not just bigger late-stage rounds.
 
-8. **Cyera** — Data security posture management for AI-era cloud environments
-   $1B Series H @ $20B post (UP from $12B) | Lead: Cyberstarts
-   *Why it matters:* UP $12B → $20B in a risk-off December marks DSPM as the fastest-repricing enterprise software category this cycle.
+8. **ORCA Computing** — photonic quantum computing for AI workloads
+   £32M ($40M) Series B @ n/d | Lead: Quantonation
+   *Why it matters:* Quantonation leading photonic quantum in December — when most investors avoid complex quantum bets — signals niche conviction that photonic architectures will reach AI-inference viability before superconducting roadmaps deliver.
 
-*Sources:* crunchbase=ok, techcrunch=ok, cryptorank=fail (403), aift=ok | candidates=28 → kept=8
+*Sources:* crunchbase=ok, techcrunch=ok, cryptorank=fail (recurring 403), aift=ok | candidates=28 → kept=8
