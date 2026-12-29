@@ -1,23 +1,32 @@
-Done. Here's the summary:
+*Security Digest — 2026-12-29*
+Verdict: 3 actively exploited/near-exploited, 4 to schedule. _Sources: KEV (+4 Dec 22-29), GH Advisory, EPSS_
 
-## Summary
+*PATCH TODAY*
+- [CVE-2026-133968](https://github.com/advisories/GHSA-qc22-rmgc-vg94) — monailabel (pip) · KEV · EPSS 0.78 (99.6th) · CVSS 9.3
+  Path traversal via PUT /datastore/image → arbitrary file write → unauthenticated RCE. Chinese AI-agent APT exploit confirmed by CISA. Auth disabled by default.
+  → upgrade monailabel to ≥0.8.6 and redeploy.
 
-**Security Digest — 2026-12-28** executed successfully.
+- [CVE-2026-143945](https://github.com/advisories/GHSA-x786-6gw9-p85p) — node (npm) · CVSS 9.8 · EPSS 0.18 (97th) · public PoC on GitHub
+  V8 JSON parser use-after-free in Node.js 26. Malformed JSON input → process corruption → unauthenticated RCE. PoC published Dec 17.
+  → upgrade Node.js 26 to ≥26.15.1 today.
 
-**Data sources:** CISA KEV (WebFetch), GitHub Advisories (gh api), EPSS (WebFetch). All sources OK.
+- [CVE-2020-15175](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) — GLPI · KEV Dec 29 · EPSS 0.70 (99.4th)
+  Unauthenticated .htaccess removal exposes session files and admin credentials. KEV-confirmed exploitation.
+  → upgrade GLPI per vendor advisory, isolate admin interface.
 
-**PATCH TODAY (3 — all KEV Dec 28, confirmed exploitation in the wild):**
-- CVE-2026-152654: SonicWall SMA1000 — auth bypass via REST API, OS takeover if SSH exposed (EPSS 0.020)
-- CVE-2026-139968: Six Apart Movable Type — unauth'd Perl code injection (EPSS 0.022)
-- CVE-2026-155261: Rocket Software Terminal Emulator — WebSocket proxy to any internal host (EPSS 0.006)
+*PATCH THIS WEEK*
+- [CVE-2026-52728](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) — pluginsGLPI GenericObject · KEV Dec 29 · EPSS 0.007
+  Authenticated PHP injection in GLPI plugin; documented chain to unauthenticated RCE.
+  → upgrade GenericObject plugin per GLPI vendor guidance.
 
-**PATCH THIS WEEK (3):**
-- vnu-jar `npm` CVSS 9.8 — schema URL → Saxon RCE; upgrade to `≥26.12.22`
-- tapflow/relay `npm` CVSS 7.5 — unauth'd DoS via truncated multipart; upgrade to `≥0.27.1`
-- node-forge `npm` CVSS 7.4 — two TLS bugs (SAN bypass + cert signature bypass); upgrade to `≥1.5.0`
+- [CVE-2026-149358](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) — CAREL boss Supervisors · KEV Dec 29
+  Predictable built-in privileged account credentials allow remote admin access to BMS/HVAC systems.
+  → rotate credentials and network-isolate CAREL devices per BOD 26-04.
 
-**MONITOR (2 — no fix available):**
-- python-arango-async `pip` CVSS 8.8 — AQL injection, all versions ≤1.2.3
-- tapflow `npm` CVSS 7.5 — memory exhaustion, all versions ≤0.32.0
+- [CVE-2026-97386](https://github.com/advisories/GHSA-cj6c-8r52-wgg4) — AbstractIntegratedModule (pip) · CVSS 9.2 · EPSS 0.011
+  pickle.loads() before signature verification in P2P layer → pre-auth RCE if P2P socket reachable.
+  → upgrade AbstractIntegratedModule to ≥0.8.2.
 
-**Files updated:** `memory/logs/2026-12-28.md` (log appended), `.pending-notify/security-digest-20261228.md` (queued for delivery).
+- [CVE-2026-9147](https://github.com/advisories/GHSA-6946-mq52-g438) — uproot (pip) · severity HIGH
+  Python code injection via crafted ROOT file TStreamerInfo metadata during open/read.
+  → upgrade uproot to ≥5.7.5 if processing ROOT files.

@@ -1,0 +1,496 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Security Digest — 2026-12-29"
+      },
+      "children": [
+        "alert-verdict",
+        "sep1",
+        "heading-today",
+        "stack-today",
+        "sep2",
+        "heading-week",
+        "stack-week"
+      ]
+    },
+    "alert-verdict": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "title": "Verdict",
+        "message": "3 actively exploited/near-exploited, 4 to schedule. Sources: KEV (+4 Dec 22-29), GH Advisory, EPSS"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {}
+    },
+    "heading-today": {
+      "type": "Heading",
+      "props": {
+        "text": "PATCH TODAY",
+        "level": "h2"
+      }
+    },
+    "stack-today": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "cve-133968",
+        "cve-143945",
+        "cve-20-15175"
+      ]
+    },
+    "cve-133968": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-133968-link",
+        "cve-133968-metrics",
+        "cve-133968-desc",
+        "cve-133968-rec"
+      ]
+    },
+    "cve-133968-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-133968",
+        "href": "https://github.com/advisories/GHSA-qc22-rmgc-vg94",
+        "source": "monailabel (pip)"
+      }
+    },
+    "cve-133968-metrics": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-133968-kev",
+        "cve-133968-epss",
+        "cve-133968-cvss"
+      ]
+    },
+    "cve-133968-kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV",
+        "variant": "destructive"
+      }
+    },
+    "cve-133968-epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.78 (99.6th)",
+        "variant": "destructive"
+      }
+    },
+    "cve-133968-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 9.3",
+        "variant": "destructive"
+      }
+    },
+    "cve-133968-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Path traversal via PUT /datastore/image → arbitrary file write → unauthenticated RCE. Chinese AI-agent APT exploit confirmed by CISA. Auth disabled by default.",
+        "variant": "body"
+      }
+    },
+    "cve-133968-rec": {
+      "type": "Text",
+      "props": {
+        "text": "→ upgrade monailabel to ≥0.8.6 and redeploy.",
+        "variant": "caption"
+      }
+    },
+    "cve-143945": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-143945-link",
+        "cve-143945-metrics",
+        "cve-143945-desc",
+        "cve-143945-rec"
+      ]
+    },
+    "cve-143945-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-143945",
+        "href": "https://github.com/advisories/GHSA-x786-6gw9-p85p",
+        "source": "node (npm)"
+      }
+    },
+    "cve-143945-metrics": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-143945-cvss",
+        "cve-143945-epss",
+        "cve-143945-poc"
+      ]
+    },
+    "cve-143945-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 9.8",
+        "variant": "destructive"
+      }
+    },
+    "cve-143945-epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.18 (97th)",
+        "variant": "destructive"
+      }
+    },
+    "cve-143945-poc": {
+      "type": "Badge",
+      "props": {
+        "text": "public PoC on GitHub",
+        "variant": "destructive"
+      }
+    },
+    "cve-143945-desc": {
+      "type": "Text",
+      "props": {
+        "text": "V8 JSON parser use-after-free in Node.js 26. Malformed JSON input → process corruption → unauthenticated RCE. PoC published Dec 17.",
+        "variant": "body"
+      }
+    },
+    "cve-143945-rec": {
+      "type": "Text",
+      "props": {
+        "text": "→ upgrade Node.js 26 to ≥26.15.1 today.",
+        "variant": "caption"
+      }
+    },
+    "cve-20-15175": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-20-15175-link",
+        "cve-20-15175-metrics",
+        "cve-20-15175-desc",
+        "cve-20-15175-rec"
+      ]
+    },
+    "cve-20-15175-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2020-15175",
+        "href": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "source": "GLPI"
+      }
+    },
+    "cve-20-15175-metrics": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-20-15175-kev",
+        "cve-20-15175-epss"
+      ]
+    },
+    "cve-20-15175-kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV Dec 29",
+        "variant": "destructive"
+      }
+    },
+    "cve-20-15175-epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.70 (99.4th)",
+        "variant": "destructive"
+      }
+    },
+    "cve-20-15175-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Unauthenticated .htaccess removal exposes session files and admin credentials. KEV-confirmed exploitation.",
+        "variant": "body"
+      }
+    },
+    "cve-20-15175-rec": {
+      "type": "Text",
+      "props": {
+        "text": "→ upgrade GLPI per vendor advisory, isolate admin interface.",
+        "variant": "caption"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {}
+    },
+    "heading-week": {
+      "type": "Heading",
+      "props": {
+        "text": "PATCH THIS WEEK",
+        "level": "h2"
+      }
+    },
+    "stack-week": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "cve-52728",
+        "cve-149358",
+        "cve-97386",
+        "cve-9147"
+      ]
+    },
+    "cve-52728": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-52728-link",
+        "cve-52728-metrics",
+        "cve-52728-desc",
+        "cve-52728-rec"
+      ]
+    },
+    "cve-52728-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-52728",
+        "href": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "source": "pluginsGLPI GenericObject"
+      }
+    },
+    "cve-52728-metrics": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-52728-kev",
+        "cve-52728-epss"
+      ]
+    },
+    "cve-52728-kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV Dec 29",
+        "variant": "destructive"
+      }
+    },
+    "cve-52728-epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.007",
+        "variant": "outline"
+      }
+    },
+    "cve-52728-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Authenticated PHP injection in GLPI plugin; documented chain to unauthenticated RCE.",
+        "variant": "body"
+      }
+    },
+    "cve-52728-rec": {
+      "type": "Text",
+      "props": {
+        "text": "→ upgrade GenericObject plugin per GLPI vendor guidance.",
+        "variant": "caption"
+      }
+    },
+    "cve-149358": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-149358-link",
+        "cve-149358-metrics",
+        "cve-149358-desc",
+        "cve-149358-rec"
+      ]
+    },
+    "cve-149358-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-149358",
+        "href": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "source": "CAREL boss Supervisors"
+      }
+    },
+    "cve-149358-metrics": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-149358-kev"
+      ]
+    },
+    "cve-149358-kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV Dec 29",
+        "variant": "destructive"
+      }
+    },
+    "cve-149358-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Predictable built-in privileged account credentials allow remote admin access to BMS/HVAC systems.",
+        "variant": "body"
+      }
+    },
+    "cve-149358-rec": {
+      "type": "Text",
+      "props": {
+        "text": "→ rotate credentials and network-isolate CAREL devices per BOD 26-04.",
+        "variant": "caption"
+      }
+    },
+    "cve-97386": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-97386-link",
+        "cve-97386-metrics",
+        "cve-97386-desc",
+        "cve-97386-rec"
+      ]
+    },
+    "cve-97386-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-97386",
+        "href": "https://github.com/advisories/GHSA-cj6c-8r52-wgg4",
+        "source": "AbstractIntegratedModule (pip)"
+      }
+    },
+    "cve-97386-metrics": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-97386-cvss",
+        "cve-97386-epss"
+      ]
+    },
+    "cve-97386-cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 9.2",
+        "variant": "destructive"
+      }
+    },
+    "cve-97386-epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.011",
+        "variant": "outline"
+      }
+    },
+    "cve-97386-desc": {
+      "type": "Text",
+      "props": {
+        "text": "pickle.loads() before signature verification in P2P layer → pre-auth RCE if P2P socket reachable.",
+        "variant": "body"
+      }
+    },
+    "cve-97386-rec": {
+      "type": "Text",
+      "props": {
+        "text": "→ upgrade AbstractIntegratedModule to ≥0.8.2.",
+        "variant": "caption"
+      }
+    },
+    "cve-9147": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-9147-link",
+        "cve-9147-metrics",
+        "cve-9147-desc",
+        "cve-9147-rec"
+      ]
+    },
+    "cve-9147-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-9147",
+        "href": "https://github.com/advisories/GHSA-6946-mq52-g438",
+        "source": "uproot (pip)"
+      }
+    },
+    "cve-9147-metrics": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve-9147-severity"
+      ]
+    },
+    "cve-9147-severity": {
+      "type": "Badge",
+      "props": {
+        "text": "severity HIGH",
+        "variant": "destructive"
+      }
+    },
+    "cve-9147-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Python code injection via crafted ROOT file TStreamerInfo metadata during open/read.",
+        "variant": "body"
+      }
+    },
+    "cve-9147-rec": {
+      "type": "Text",
+      "props": {
+        "text": "→ upgrade uproot to ≥5.7.5 if processing ROOT files.",
+        "variant": "caption"
+      }
+    }
+  }
+}
