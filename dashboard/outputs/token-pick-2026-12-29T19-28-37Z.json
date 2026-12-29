@@ -1,0 +1,298 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Daily Pick — 2026-12-29"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "stack-strk-header",
+        "grid-strk-metrics",
+        "text-breakdown",
+        "heading-catalyst",
+        "text-catalyst",
+        "alert-risk-strk",
+        "text-vs-picks",
+        "separator-1",
+        "stack-market-header",
+        "grid-market-odds",
+        "text-resolution",
+        "text-fair-yes",
+        "heading-thesis",
+        "text-thesis",
+        "alert-risk-market",
+        "text-sources",
+        "separator-2",
+        "text-disclaimer"
+      ]
+    },
+    "stack-strk-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "heading-strk",
+        "badge-strk-high",
+        "text-signal"
+      ]
+    },
+    "heading-strk": {
+      "type": "Heading",
+      "props": {
+        "text": "Token: STRK",
+        "level": "h2"
+      }
+    },
+    "badge-strk-high": {
+      "type": "Badge",
+      "props": {
+        "text": "HIGH",
+        "variant": "default"
+      }
+    },
+    "text-signal": {
+      "type": "Text",
+      "props": {
+        "text": "signal 10/10",
+        "variant": "lead"
+      }
+    },
+    "grid-strk-metrics": {
+      "type": "Grid",
+      "props": {
+        "columns": 3,
+        "gap": "md"
+      },
+      "children": [
+        "stat-price",
+        "stat-change-24h",
+        "stat-change-7d",
+        "stat-mcap",
+        "stat-vol",
+        "stat-vol-ratio"
+      ]
+    },
+    "stat-price": {
+      "type": "Stat",
+      "props": {
+        "label": "Price",
+        "value": "$0.060"
+      }
+    },
+    "stat-change-24h": {
+      "type": "Stat",
+      "props": {
+        "label": "24h Change",
+        "value": "+11.4%",
+        "trend": "up"
+      }
+    },
+    "stat-change-7d": {
+      "type": "Stat",
+      "props": {
+        "label": "7d Change",
+        "value": "+23.9%",
+        "trend": "up"
+      }
+    },
+    "stat-mcap": {
+      "type": "Stat",
+      "props": {
+        "label": "Market Cap",
+        "value": "$480M"
+      }
+    },
+    "stat-vol": {
+      "type": "Stat",
+      "props": {
+        "label": "24h Volume",
+        "value": "$180M"
+      }
+    },
+    "stat-vol-ratio": {
+      "type": "Stat",
+      "props": {
+        "label": "Volume/MCap Ratio",
+        "value": "0.37"
+      }
+    },
+    "text-breakdown": {
+      "type": "Text",
+      "props": {
+        "text": "Score breakdown: trending+2, vol/mcap≥0.20+3, both>5%+2, RS vs BTC/ETH+2, 24h/7d+1+1 = 10/10",
+        "variant": "caption"
+      }
+    },
+    "heading-catalyst": {
+      "type": "Heading",
+      "props": {
+        "text": "Catalyst",
+        "level": "h3"
+      }
+    },
+    "text-catalyst": {
+      "type": "Text",
+      "props": {
+        "text": "STRK governance vote on Bitcoin merge-mined L1 (paying BTC miners in STRK) closed Dec 29 at ~91% approval, confirming Q1 2027 mainnet roadmap and triggering a buy-the-news reversal from Dec 28's −11.2% sell-into-event",
+        "variant": "body"
+      }
+    },
+    "alert-risk-strk": {
+      "type": "Alert",
+      "props": {
+        "title": "Risk",
+        "message": "Vote is non-binding — actual L1 migration requires a second binding governance vote; merged-mining code unaudited and not running on live pools yet",
+        "type": "warning"
+      }
+    },
+    "text-vs-picks": {
+      "type": "Text",
+      "props": {
+        "text": "Vs recent picks: repeat with new catalyst (Dec 27 was pre-vote setup; Dec 29 is confirmed result at 91%)",
+        "variant": "caption"
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stack-market-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "heading-market",
+        "badge-market-high",
+        "text-edge"
+      ]
+    },
+    "heading-market": {
+      "type": "Heading",
+      "props": {
+        "text": "Will Satoshi move any Bitcoin by June 30, 2027?",
+        "level": "h2"
+      }
+    },
+    "badge-market-high": {
+      "type": "Badge",
+      "props": {
+        "text": "HIGH",
+        "variant": "default"
+      }
+    },
+    "text-edge": {
+      "type": "Text",
+      "props": {
+        "text": "edge 14pp",
+        "variant": "lead"
+      }
+    },
+    "grid-market-odds": {
+      "type": "Grid",
+      "props": {
+        "columns": 3,
+        "gap": "md"
+      },
+      "children": [
+        "stat-yes-odds",
+        "stat-no-odds",
+        "stat-vol-24h"
+      ]
+    },
+    "stat-yes-odds": {
+      "type": "Stat",
+      "props": {
+        "label": "YES",
+        "value": "16¢"
+      }
+    },
+    "stat-no-odds": {
+      "type": "Stat",
+      "props": {
+        "label": "NO",
+        "value": "84¢"
+      }
+    },
+    "stat-vol-24h": {
+      "type": "Stat",
+      "props": {
+        "label": "24h Volume",
+        "value": "$147k"
+      }
+    },
+    "text-resolution": {
+      "type": "Text",
+      "props": {
+        "text": "Resolves: 2027-07-01",
+        "variant": "caption"
+      }
+    },
+    "text-fair-yes": {
+      "type": "Text",
+      "props": {
+        "text": "Fair YES: ~2% (inputs: 15+ years zero onchain movement, no Dec 2026 signals, Dec 31 version of same bet prices at 0.4¢)",
+        "variant": "body"
+      }
+    },
+    "heading-thesis": {
+      "type": "Heading",
+      "props": {
+        "text": "Thesis",
+        "level": "h3"
+      }
+    },
+    "text-thesis": {
+      "type": "Text",
+      "props": {
+        "text": "Market prices 16% — 8× above any defensible base rate across 15 years of precedent; buy NO",
+        "variant": "body"
+      }
+    },
+    "alert-risk-market": {
+      "type": "Alert",
+      "props": {
+        "title": "Risk",
+        "message": "Unknowable — Satoshi's intent is fundamentally unobservable; market may also carry a narrative premium",
+        "type": "warning"
+      }
+    },
+    "text-sources": {
+      "type": "Text",
+      "props": {
+        "text": "Sources: cg=ok, dex=fail, poly=ok",
+        "variant": "caption"
+      }
+    },
+    "separator-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "text-disclaimer": {
+      "type": "Text",
+      "props": {
+        "text": "Not financial advice — pattern-matching only",
+        "variant": "caption"
+      }
+    }
+  }
+}
