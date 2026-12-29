@@ -1,0 +1,442 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "GitHub Trending — 2026-12-29"
+      },
+      "children": [
+        "stack-root"
+      ]
+    },
+    "stack-root": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "top-pick-heading",
+        "top-pick-repo",
+        "top-pick-stats",
+        "top-pick-desc",
+        "sep-1",
+        "aiml-heading",
+        "aiml-stack",
+        "sep-2",
+        "devtools-heading",
+        "devtools-stack",
+        "sep-3",
+        "web-heading",
+        "web-stack",
+        "sep-4",
+        "infra-heading",
+        "infra-stack",
+        "sep-5",
+        "footer"
+      ]
+    },
+    "top-pick-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Top pick",
+        "level": "h3"
+      }
+    },
+    "top-pick-repo": {
+      "type": "StoryLink",
+      "props": {
+        "title": "0x0funky/agent-sprite-forge",
+        "href": "https://github.com/0x0funky/agent-sprite-forge",
+        "source": "GitHub"
+      }
+    },
+    "top-pick-stats": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat-top-pick-stars",
+        "badge-python",
+        "badge-accelerating"
+      ]
+    },
+    "stat-top-pick-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars today",
+        "value": "2,028",
+        "delta": "+2.0k"
+      }
+    },
+    "badge-python": {
+      "type": "Badge",
+      "props": {
+        "text": "Python"
+      }
+    },
+    "badge-accelerating": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "secondary"
+      }
+    },
+    "top-pick-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Highest single-day momentum today (2K stars); most complete demo of AI collapsing the game dev workflow end-to-end — no asset pipeline, no designer. Agent pipeline turns a single text prompt into fully playable browser games — no asset pipeline, no designer needed.",
+        "variant": "body"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "aiml-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "AI/ML",
+        "level": "h3"
+      }
+    },
+    "aiml-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "aiml-repo1"
+      ]
+    },
+    "aiml-repo1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "aiml-repo1-link",
+        "aiml-repo1-meta",
+        "aiml-repo1-desc"
+      ]
+    },
+    "aiml-repo1-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "0x0funky/agent-sprite-forge",
+        "href": "https://github.com/0x0funky/agent-sprite-forge",
+        "source": "GitHub"
+      }
+    },
+    "aiml-repo1-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "aiml-repo1-stars",
+        "aiml-repo1-lang",
+        "aiml-repo1-status"
+      ]
+    },
+    "aiml-repo1-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "12.6k",
+        "delta": "+2.0k today"
+      }
+    },
+    "aiml-repo1-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "Python"
+      }
+    },
+    "aiml-repo1-status": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "secondary"
+      }
+    },
+    "aiml-repo1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Agent pipeline turns a single text prompt into fully playable browser games — no asset pipeline, no designer needed.",
+        "variant": "caption"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "devtools-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Devtools",
+        "level": "h3"
+      }
+    },
+    "devtools-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "devtools-repo1"
+      ]
+    },
+    "devtools-repo1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "devtools-repo1-link",
+        "devtools-repo1-meta",
+        "devtools-repo1-desc"
+      ]
+    },
+    "devtools-repo1-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "pbakaus/impeccable",
+        "href": "https://github.com/pbakaus/impeccable",
+        "source": "GitHub"
+      }
+    },
+    "devtools-repo1-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "devtools-repo1-stars",
+        "devtools-repo1-lang",
+        "devtools-repo1-status"
+      ]
+    },
+    "devtools-repo1-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "132.7k",
+        "delta": "+528 today"
+      }
+    },
+    "devtools-repo1-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "Rust"
+      }
+    },
+    "devtools-repo1-status": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "secondary"
+      }
+    },
+    "devtools-repo1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Gives your coding agent a design review vocabulary — critique, polish, audit commands to flag slop before it ships.",
+        "variant": "caption"
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "web-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Web/Apps",
+        "level": "h3"
+      }
+    },
+    "web-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "web-repo1"
+      ]
+    },
+    "web-repo1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "web-repo1-link",
+        "web-repo1-meta",
+        "web-repo1-desc"
+      ]
+    },
+    "web-repo1-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "shinyobjectz/raea",
+        "href": "https://github.com/shinyobjectz/raea",
+        "source": "GitHub"
+      }
+    },
+    "web-repo1-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "web-repo1-stars",
+        "web-repo1-lang",
+        "web-repo1-status"
+      ]
+    },
+    "web-repo1-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "7.4k",
+        "delta": "+222 today"
+      }
+    },
+    "web-repo1-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "TypeScript"
+      }
+    },
+    "web-repo1-status": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "secondary"
+      }
+    },
+    "web-repo1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Runs a local Rust+Bevy GPU renderer behind a React/TS API so AI-generated 3D and motion graphics never leave your machine.",
+        "variant": "caption"
+      }
+    },
+    "sep-4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "infra-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Infra",
+        "level": "h3"
+      }
+    },
+    "infra-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "infra-repo1"
+      ]
+    },
+    "infra-repo1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "infra-repo1-link",
+        "infra-repo1-meta",
+        "infra-repo1-desc"
+      ]
+    },
+    "infra-repo1-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "infiniflow/ragflow",
+        "href": "https://github.com/infiniflow/ragflow",
+        "source": "GitHub"
+      }
+    },
+    "infra-repo1-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "infra-repo1-stars",
+        "infra-repo1-lang",
+        "infra-repo1-status"
+      ]
+    },
+    "infra-repo1-stars": {
+      "type": "Stat",
+      "props": {
+        "label": "Stars",
+        "value": "96.5k",
+        "delta": "+273 today"
+      }
+    },
+    "infra-repo1-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "Go"
+      }
+    },
+    "infra-repo1-status": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "secondary"
+      }
+    },
+    "infra-repo1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Reframes RAG as agent-native database — context that persists and retrieves across agent sessions, not just per-request.",
+        "variant": "caption"
+      }
+    },
+    "sep-5": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "footer": {
+      "type": "Text",
+      "props": {
+        "text": "sources: trending=ok · gh_api=ok · kept 4/11",
+        "variant": "muted"
+      }
+    }
+  }
+}
