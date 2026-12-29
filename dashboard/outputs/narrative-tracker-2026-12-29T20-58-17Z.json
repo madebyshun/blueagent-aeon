@@ -1,0 +1,879 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Narrative Tracker — 2026-12-29"
+      },
+      "children": [
+        "transitions-section",
+        "sep-1",
+        "reflexivity-section",
+        "sep-2",
+        "positions-section",
+        "sep-3",
+        "map-section"
+      ]
+    },
+    "transitions-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "transitions-heading",
+        "transition-strk",
+        "transition-tao",
+        "transition-hype",
+        "transition-magma",
+        "transition-zec"
+      ]
+    },
+    "transitions-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "TRANSITIONS",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "transition-strk": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "trans-strk-title",
+        "trans-strk-status",
+        "trans-strk-details"
+      ]
+    },
+    "trans-strk-title": {
+      "type": "Text",
+      "props": {
+        "text": "Post-Quantum / ZK Infra (STRK)",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "trans-strk-status": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-strk-from",
+        "badge-arrow-1",
+        "badge-strk-to"
+      ]
+    },
+    "badge-strk-from": {
+      "type": "Badge",
+      "props": {
+        "text": "WATCH",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "badge-arrow-1": {
+      "type": "Text",
+      "props": {
+        "text": "→",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "badge-strk-to": {
+      "type": "Badge",
+      "props": {
+        "text": "RIDE",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "trans-strk-details": {
+      "type": "Text",
+      "props": {
+        "text": "Governance vote closed ~91% approval; STRK +11.1% buy-the-news reversal; Q1 2027 Bitcoin merge-mined L1 roadmap confirmed; binary cleared",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "transition-tao": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "trans-tao-title",
+        "trans-tao-status",
+        "trans-tao-details"
+      ]
+    },
+    "trans-tao-title": {
+      "type": "Text",
+      "props": {
+        "text": "Decentralized AI / Bittensor (TAO)",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "trans-tao-status": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-tao-from",
+        "badge-arrow-2",
+        "badge-tao-to"
+      ]
+    },
+    "badge-tao-from": {
+      "type": "Badge",
+      "props": {
+        "text": "Emerging",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "badge-arrow-2": {
+      "type": "Text",
+      "props": {
+        "text": "→",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "badge-tao-to": {
+      "type": "Badge",
+      "props": {
+        "text": "Rising",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "trans-tao-details": {
+      "type": "Text",
+      "props": {
+        "text": "CMC 'Bittensor leads booming AI sector'; capital rotation into subnets from December lows; TAO trending",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "transition-hype": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "trans-hype-title",
+        "trans-hype-status",
+        "trans-hype-details"
+      ]
+    },
+    "trans-hype-title": {
+      "type": "Text",
+      "props": {
+        "text": "AI Infra > Agent Token Rotation (HYPE)",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "trans-hype-status": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-hype-from",
+        "badge-arrow-3",
+        "badge-hype-to"
+      ]
+    },
+    "badge-hype-from": {
+      "type": "Badge",
+      "props": {
+        "text": "RIDE",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "badge-arrow-3": {
+      "type": "Text",
+      "props": {
+        "text": "→",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "badge-hype-to": {
+      "type": "Badge",
+      "props": {
+        "text": "WATCH",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "trans-hype-details": {
+      "type": "Text",
+      "props": {
+        "text": "HYPE −6.1% large-cap fatigue cracks; GRASS +14.7% mid-cap winning; mixed signals at peak",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "transition-magma": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "trans-magma-title",
+        "trans-magma-status",
+        "trans-magma-details"
+      ]
+    },
+    "trans-magma-title": {
+      "type": "Text",
+      "props": {
+        "text": "AI Token Economics Compression (MAGMA)",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "trans-magma-status": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-magma-from",
+        "badge-arrow-4",
+        "badge-magma-to"
+      ]
+    },
+    "badge-magma-from": {
+      "type": "Badge",
+      "props": {
+        "text": "WATCH",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "badge-arrow-4": {
+      "type": "Text",
+      "props": {
+        "text": "→",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "badge-magma-to": {
+      "type": "Badge",
+      "props": {
+        "text": "FADE",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "trans-magma-details": {
+      "type": "Text",
+      "props": {
+        "text": "MAGMA Day 3 +191.8% 1h −15% flush has begun; SKYAI pattern confirmed; DO NOT CHASE micro-cap AI pumps",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "transition-zec": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "trans-zec-title",
+        "trans-zec-status",
+        "trans-zec-details"
+      ]
+    },
+    "trans-zec-title": {
+      "type": "Text",
+      "props": {
+        "text": "ZEC (Zcash)",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "trans-zec-status": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-zec-from",
+        "badge-arrow-5",
+        "badge-zec-to"
+      ]
+    },
+    "badge-zec-from": {
+      "type": "Badge",
+      "props": {
+        "text": "DEAD",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "badge-arrow-5": {
+      "type": "Text",
+      "props": {
+        "text": "→",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "badge-zec-to": {
+      "type": "Badge",
+      "props": {
+        "text": "Emerging/WATCH",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "trans-zec-details": {
+      "type": "Text",
+      "props": {
+        "text": "+6.4% 7d +42.8% back in trending; ECC governance dispute still unresolved",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "reflexivity-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "reflexivity-heading",
+        "alert-magma",
+        "alert-strk"
+      ]
+    },
+    "reflexivity-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "REFLEXIVITY ALERT",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "alert-magma": {
+      "type": "Alert",
+      "props": {
+        "title": "MAGMA Day 3 Flush — Exact SKYAI Replay",
+        "message": "MAGMA Day 3 +191.8% ($463M vol, rank 87) 1h −15% — flush beginning; exact SKYAI replay; micro-cap AI pump-dump mechanically confirms compression thesis",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "alert-strk": {
+      "type": "Alert",
+      "props": {
+        "title": "STRK Buy-the-News Reversal",
+        "message": "STRK +11.1% — narrative-driven binary: vote closed → buy-the-news reversal from Dec 28 −11.2%; $BLUEAGENT/ZK ecosystem beneficiary",
+        "type": "info"
+      },
+      "children": []
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "positions-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "positions-heading",
+        "position-strk",
+        "position-ai-micro",
+        "position-defi",
+        "position-tao",
+        "position-fade",
+        "position-watch-vvv",
+        "position-watch-zec"
+      ]
+    },
+    "positions-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "POSITIONS",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "position-strk": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-strk-status",
+        "pos-strk-title",
+        "pos-strk-mindshare",
+        "pos-strk-details",
+        "pos-strk-bear"
+      ]
+    },
+    "pos-strk-status": {
+      "type": "Badge",
+      "props": {
+        "text": "🟢 RIDE",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "pos-strk-title": {
+      "type": "Text",
+      "props": {
+        "text": "ZK Infra / STRK",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "pos-strk-mindshare": {
+      "type": "Stat",
+      "props": {
+        "label": "Mindshare",
+        "value": "4",
+        "trend": "up"
+      },
+      "children": []
+    },
+    "pos-strk-details": {
+      "type": "Text",
+      "props": {
+        "text": "Q1 2027 roadmap locked — Sentiment: Bull",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "pos-strk-bear": {
+      "type": "Text",
+      "props": {
+        "text": "⚠ Bear case: BTC miner disinterest kills the thesis",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "position-ai-micro": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-ai-micro-status",
+        "pos-ai-micro-title",
+        "pos-ai-micro-mindshare",
+        "pos-ai-micro-details",
+        "pos-ai-micro-bear"
+      ]
+    },
+    "pos-ai-micro-status": {
+      "type": "Badge",
+      "props": {
+        "text": "🟢 RIDE",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "pos-ai-micro-title": {
+      "type": "Text",
+      "props": {
+        "text": "Agentic Trading / AI Micropayments",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "pos-ai-micro-mindshare": {
+      "type": "Stat",
+      "props": {
+        "label": "Mindshare",
+        "value": "4",
+        "trend": "up"
+      },
+      "children": []
+    },
+    "pos-ai-micro-details": {
+      "type": "Text",
+      "props": {
+        "text": "Decrypt #1 tech trend 2026; x402 payments expanding — Sentiment: Bull",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "pos-ai-micro-bear": {
+      "type": "Text",
+      "props": {
+        "text": "⚠ Bear case: year-end award = top signal",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "position-defi": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-defi-status",
+        "pos-defi-title",
+        "pos-defi-mindshare",
+        "pos-defi-details",
+        "pos-defi-bear"
+      ]
+    },
+    "pos-defi-status": {
+      "type": "Badge",
+      "props": {
+        "text": "🟢 RIDE",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "pos-defi-title": {
+      "type": "Text",
+      "props": {
+        "text": "Real DeFi Yield / Buybacks",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "pos-defi-mindshare": {
+      "type": "Stat",
+      "props": {
+        "label": "Mindshare",
+        "value": "4",
+        "trend": "up"
+      },
+      "children": []
+    },
+    "pos-defi-details": {
+      "type": "Text",
+      "props": {
+        "text": "Bitcoin.com: 2026's biggest narrative; HYPE + CAP V2 — Sentiment: Bull",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "pos-defi-bear": {
+      "type": "Text",
+      "props": {
+        "text": "⚠ Bear case: year-end naming = peak",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "position-tao": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-tao-status",
+        "pos-tao-title",
+        "pos-tao-mindshare",
+        "pos-tao-details",
+        "pos-tao-bear"
+      ]
+    },
+    "pos-tao-status": {
+      "type": "Badge",
+      "props": {
+        "text": "🟢 RIDE",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "pos-tao-title": {
+      "type": "Text",
+      "props": {
+        "text": "Decentralized AI / Bittensor",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "pos-tao-mindshare": {
+      "type": "Stat",
+      "props": {
+        "label": "Mindshare",
+        "value": "3",
+        "trend": "up"
+      },
+      "children": []
+    },
+    "pos-tao-details": {
+      "type": "Text",
+      "props": {
+        "text": "CMC + subnet rotation + TAO — Sentiment: Bull",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "pos-tao-bear": {
+      "type": "Text",
+      "props": {
+        "text": "⚠ Bear case: rotation narrative thin on new builders",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "position-fade": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-fade-status",
+        "pos-fade-title"
+      ]
+    },
+    "pos-fade-status": {
+      "type": "Badge",
+      "props": {
+        "text": "🔴 FADE",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "pos-fade-title": {
+      "type": "Text",
+      "props": {
+        "text": "AI Token Economics Compression — flush has started; MAGMA = DO NOT TOUCH",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "position-watch-vvv": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-watch-vvv-status",
+        "pos-watch-vvv-title"
+      ]
+    },
+    "pos-watch-vvv-status": {
+      "type": "Badge",
+      "props": {
+        "text": "🟡 WATCH",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "pos-watch-vvv-title": {
+      "type": "Text",
+      "props": {
+        "text": "AI × Privacy Infra / VVV — Dec 29 confirmation failed; hold",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "position-watch-zec": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-watch-zec-status",
+        "pos-watch-zec-title"
+      ]
+    },
+    "pos-watch-zec-status": {
+      "type": "Badge",
+      "props": {
+        "text": "🟡 WATCH",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "pos-watch-zec-title": {
+      "type": "Text",
+      "props": {
+        "text": "ZEC Resurrection — ECC dispute unresolved; not conviction",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "map-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "map-heading",
+        "map-emerging",
+        "map-rising",
+        "map-peak",
+        "map-fading"
+      ]
+    },
+    "map-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "MAP",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "map-emerging": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "map-emerging-title",
+        "map-emerging-items"
+      ]
+    },
+    "map-emerging-title": {
+      "type": "Badge",
+      "props": {
+        "text": "Emerging",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "map-emerging-items": {
+      "type": "Text",
+      "props": {
+        "text": "AI × Privacy Infra (VVV), ZEC Resurrection, AI Agent Security",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "map-rising": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "map-rising-title",
+        "map-rising-items"
+      ]
+    },
+    "map-rising-title": {
+      "type": "Badge",
+      "props": {
+        "text": "Rising",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "map-rising-items": {
+      "type": "Text",
+      "props": {
+        "text": "ZK Infra (STRK), Decentralized AI / Bittensor, Real DeFi Yield (Day 5), Agentic Trading",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "map-peak": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "map-peak-title",
+        "map-peak-items"
+      ]
+    },
+    "map-peak-title": {
+      "type": "Badge",
+      "props": {
+        "text": "Peak",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "map-peak-items": {
+      "type": "Text",
+      "props": {
+        "text": "AI Infra > Agent Token Rotation (cracks), AI Token Economics Compression (flushing)",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "map-fading": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "map-fading-title",
+        "map-fading-items"
+      ]
+    },
+    "map-fading-title": {
+      "type": "Badge",
+      "props": {
+        "text": "Fading",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "map-fading-items": {
+      "type": "Text",
+      "props": {
+        "text": "Stablecoins/RWA",
+        "variant": "body"
+      },
+      "children": []
+    }
+  }
+}
