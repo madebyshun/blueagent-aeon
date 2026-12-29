@@ -1,43 +1,42 @@
-*Token Movers — 2026-12-28*
+*Token Movers — 2026-12-29*
 
-_Risk-off sweep — ~75% of top-100 non-stables red, median ~−2.5%; BTC −1.7% near $48.7K, most majors retreating._
+_Mixed rotation — ~35% of top-100 non-stables positive; BTC −1.3% near $47.9K, large-caps mostly red while ZK/AI names diverge (STRK +11%, ZEC +6%, ALGO +9%, MAGMA Day 3 +192%)._
 
 *Top Winners (24h)*
-1. MAGMA (Magma Finance) — $1.17  +148.1% / 7d +463.9% / 1h −1.6%  •  $240M / #134  [TRENDING+UP][PUMP-RISK]
-2. DIEM (Diem) — $2,667  +13.5% / 7d +14.9% / 1h −1.6%  •  $1.5M / #224
-3. VVV (Venice Token) — $36.68  +13.1% / 7d +20.8% / 1h −1.7%  •  $87M / #42  [TRENDING+UP]
-4. PREDICT (Predict.fun) — $0.7501  +7.8% / 7d +4.1% / 1h −1.2%  •  $7.4M / #193
-5. XCN (Onyxcoin) — $0.002719  +4.2% / 7d +6.2% / 1h −1.0%  •  $17.5M / #213
-6. PUMP (Pump.fun) — $0.003513  +4.1% / 7d +27.0% / 1h +3.4%  •  $181M / #58  [TRENDING+UP]
-7. SOSO (SoSoValue) — $0.2507  +4.1% / 7d +3.9% / 1h +0.3%  •  $4.9M / #236
-8. OKB (OKB) — $86.63  +2.5% / 7d +10.8% / 1h +0.4%  •  $23M / #43
-9. PIEVERSE (Pieverse) — $4.71  +2.3% / 7d +23.0% / 1h +1.8%  •  $11.5M / #55
-10. TRUMP (Official Trump) — $0.7578  +1.6% / 7d +0.9% / 1h +1.1%  •  $53.5M / #121
+1. MAGMA (Magma Finance) — $2.97  +191.8% / 7d +1417% / 1h −15.0%  •  $463M / #87  [TRENDING+UP][PUMP-RISK]
+2. GRASS (Grass) — $0.3356  +14.7% / 7d +11.7% / 1h +0.9%  •  $21.6M / #130
+3. STRK (Starknet) — $0.0598  +11.1% / 7d +23.9% / 1h −0.8%  •  $179M / #98  [TRENDING+UP]
+4. ALGO (Algorand) — $0.1138  +9.4% / 7d +8.2% / 1h −1.6%  •  $93.1M / #63
+5. KMNO (Kamino) — $0.01815  +8.1% / 7d +20.5% / 1h +0.2%  •  $25.2M / #202
+6. ZEC (Zcash) — $845.63  +6.4% / 7d +42.8% / 1h −1.4%  •  $808M / #11  [TRENDING+UP][MAJOR]
+7. NEAR (NEAR Protocol) — $2.27  +6.1% / 7d +11.3% / 1h −0.2%  •  $321M / #26
+8. WIF (dogwifhat) — $0.1136  +5.5% / 7d +9.2% / 1h +0.8%  •  $25.8M / #207
+9. JST (JUST) — $0.1797  +5.1% / 7d +11.1% / 1h −0.1%  •  $30.1M / #58
+10. LDO (Lido DAO) — $0.2177  +4.5% / 7d +12.4% / 1h +0.2%  •  $15.8M / #151
 
 *Top Losers (24h)*
-1. FF (Falcon Finance) — $0.03075  −16.4% / 7d −34.4% / 1h −2.6%  •  $29.8M / #200  [CAPITULATION]
-2. STRK (Starknet) — $0.05358  −11.2% / 7d +6.5% / 1h −1.6%  •  $93.8M / #99
-3. BAT (Basic Attention) — $0.06108  −9.3% / 7d +0.7% / 1h −0.2%  •  $7.4M / #238
-4. CARDS (Collector Crypt) — $0.1441  −9.0% / 7d −1.1% / 1h −0.2%  •  $5.3M / #182
-5. ZRO (LayerZero) — $0.5547  −8.5% / 7d −13.6% / 1h +0.2%  •  $62.9M / #104
-6. GRASS (Grass) — $0.2927  −7.2% / 7d −0.8% / 1h −0.2%  •  $17.5M / #136
-7. PYTH (Pyth Network) — $0.03679  −7.0% / 7d −9.4% / 1h +0.3%  •  $11.6M / #119
-8. TWT (Trust Wallet) — $0.2317  −6.7% / 7d −4.7% / 1h +0.3%  •  $2.3M / #232
-9. SN51 (lium) — $21.20  −6.5% / 7d +32.3% / 1h +1.3%  •  $9.1M / #205
-10. M (MemeCore) — $0.4533  −6.5% / 7d −16.0% / 1h −0.6%  •  $3.0M / #62
+1. LIT (Lighter) — $2.19  −14.0% / 7d +2.4% / 1h −3.1%  •  $46.5M / #88  [TRENDING+DOWN]
+2. RAIN (Rain) — $0.001485  −6.1% / 7d −10.1% / 1h −3.2%  •  $5.5M / #57
+3. HYPE (Hyperliquid) — $64.13  −6.1% / 7d −0.7% / 1h −1.4%  •  $666M / #10  [TRENDING+DOWN][MAJOR]
+4. DRV (Derive) — $0.3050  −5.4% / 7d −1.6% / 1h −3.8%  •  $4.4M / #111
+5. ZBCN (Zebec Network) — $0.001303  −5.2% / 7d −4.6% / 1h +1.5%  •  $7.2M / #180
+6. PREDICT (Predict.fun) — $0.7242  −5.0% / 7d +6.6% / 1h −0.5%  •  $5.1M / #200
+7. BP (Backpack) — $0.6290  −4.9% / 7d +1.3% / 1h −1.0%  •  $2.4M / #161
+8. APEPE (Ape and Pepe) — $0.00000148  −4.8% / 7d −19.7% / 1h −0.3%  •  $3.3M / #114
+9. KAS (Kaspa) — $0.02184  −4.2% / 7d +5.0% / 1h −0.5%  •  $6.5M / #82  [TRENDING+DOWN]
+10. FLR (Flare) — $0.003712  −4.1% / 7d −5.3% / 1h −0.3%  •  $2.8M / #109
 
 *Trending*
-1. VVV (Venice Token) — #42, $36.68, 24h +13.1%  [TRENDING+UP]
-2. MAGMA (Magma Finance) — #137, $1.12, 24h +139.2%  [TRENDING+UP][PUMP-RISK]
-3. PUMP (Pump.fun) — #58, $0.003483, 24h +2.8%  [TRENDING+UP]
-4. BTW (Bitway) — #110, $0.459, 24h −19.8%  [TRENDING+DOWN]
-5. SOL (Solana) — #7, $59.38, 24h −1.4%
-6. BTC (Bitcoin) — #1, $48,735, 24h −1.6%
-7. NEAR (NEAR Protocol) — #27, $2.16, 24h −1.9%
+1. MAGMA (Magma Finance) — #87, $3.01, +201.7%  [TRENDING+UP][PUMP-RISK]
+2. HYPE (Hyperliquid) — #10, $64.27, −5.7%  [TRENDING+DOWN][MAJOR]
+3. STRK (Starknet) — #98, $0.0599, +11.3%  [TRENDING+UP]
+4. VVV (Venice Token) — #42, $36.48, +3.5%  [TRENDING+UP]
+5. SKYAI (SkyAI) — #632, $0.02325, −60.7%  [MICROCAP]
+6. ETH (Ethereum) — #2, $1531, −0.6%  [MAJOR]
+7. ZEC (Zcash) — #11, $853, +7.7%  [TRENDING+UP][MAJOR]
 
 *Notable*
-• MAGMA day 2: trending + 148% on $240M vol (4× yesterday), rank jumped 245→134; no catalyst; mirrors SKYAI pump-dump pattern — risk very high
-• VVV: #1 trending, direction reversal from yesterday −3.7% to +13.1% on $87M vol
-• FF [CAPITULATION]: #200, −16.4% / 7d −34.4%, vol/mcap 0.26; heavy sustained selling
-• STRK: sharp reversal — yesterday +1.5% (token-pick 9/10), today −11.2% ahead of Dec 29 governance vote
-• ZEC: dropped from trending (was trending 5+ days); only +0.4% today — FADE thesis hardening
+• MAGMA Day 3 +192% on $463M vol, rank #87 from #245 in 3 days, 1h −15% — zero catalyst; SKYAI flushed −61% same session (identical pump pattern Day 3); [PUMP-RISK] despite rank promotion
+• STRK reversed +11.1% post Dec-29 governance vote after yesterday's −11.2% sell-the-news flush — event risk cleared, ZK L1 thesis intact
+• ZEC back in trending at +6.4%, 7d +42.8% — yesterday's FADE/DEAD narrative overturned; ECC governance dispute still unresolved, watch for follow-through
+• HYPE [TRENDING+DOWN][MAJOR] −6.1% at $15.1B mcap; LIT (Lighter, #88) −14% same session — perp DEX names leading losses today
