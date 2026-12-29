@@ -1,18 +1,19 @@
-*Morning Brief — 2026-12-28*
+*Morning Brief — 2026-12-29*
 
 *Focus today*
-1. ZEC FADE confirmation — why now: Day 6; post-holiday volume returning today tests reflexive bid
-2. deal-flow repair — why now: Mondays-only; disabled in aeon.yml; missing today costs 7 more days
-3. STRK Dec 29 binary — why now: 1 day to vote close; position sizing window ends tonight
+1. STRK governance vote — why now: vote closes today; $STRK sold −11.2% pre-binary
+2. VVV (Venice AI) confirmation — why now: Dec 28 ATH signal expires today; front-run or drop
+3. vm2/pnpm CVSS 10.0 patches — why now: Day 3 unpatched; sandbox escapes still open
 
 *Since yesterday*
-- ZEC Day 5 ended +0.9% — FADE unconfirmed; dev resignation (ECC governance dispute) still unpriced; today is trigger
-- Real DeFi Yield promoted Emerging→Rising/RIDE — CoinGecko: $1.12B returned to holders by top-10 DeFi protocols, Hyperliquid #1
-- vm2 ×2 CVSS 10.0 + pnpm CVSS 10.0 path traversal: PATCH TODAY (flagged Dec 27 security-digest)
-- xAI 403 Day 20 — narrative-tracker falls back to WebSearch at 13:30 again
+- MAGMA Day 2 +148.1% [PUMP-RISK]: flush risk extreme Dec 29 — do not chase (SKYAI pattern)
+- VVV 9/10 token-pick Dec 28: Base-native privacy AI ATH breakout, emissions halving March 2027
+- deal-flow ran Dec 28 (8 deals, Earendil $25M seed top pick); still disabled in aeon.yml
+- ZEC confirmed DEAD/OUT: dropped from trending, ECC governance dispute unresolved
+- 3 KEV adds Dec 28 (SonicWall auth bypass, MT code injection, Rocket missing auth)
 
 *Watch*
-- STRK +13.7% cited as merged-mining vote runs to Dec 29 (unverified) — market pricing the binary; confirms focus #3 exit window closing tonight
+- STRK governance.starknet.io: post-quantum L1 binding vote result due today — overshoot likely either direction (implication for focus #1)
 
 *Running today*
 - github-monitor @ 09:00 UTC
