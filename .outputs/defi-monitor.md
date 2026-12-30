@@ -1,3 +1,3 @@
 ## Summary
 
-`memory/on-chain-watches.yml` does not exist — no DeFi positions are configured. Per skill instructions, logged `DEFI_MONITOR_OK` to `memory/logs/2026-12-29.md` and ended. No notifications sent, no positions checked.
+No `memory/on-chain-watches.yml` exists, so there are no DeFi positions configured. Per the skill instructions, logged `DEFI_MONITOR_OK` to `memory/logs/2026-12-30.md` and ended. No notifications sent.
