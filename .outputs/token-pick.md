@@ -1,17 +1,16 @@
-*Daily Pick — 2026-12-29*
+*Daily Pick — 2026-12-30*
 
-*Token: STRK*  [HIGH]  signal 10/10
-Price: $0.060 (+11.4% 24h / +23.9% 7d) | mcap $480M | vol $180M (vol/mcap 0.37)
-Score breakdown: [trending+2, vol/mcap≥0.20+3, both>5%+2, RS vs BTC/ETH+2, 24h/7d+1+1] = 10/10
-Catalyst: STRK governance vote on Bitcoin merge-mined L1 (paying BTC miners in STRK) closed Dec 29 at ~91% approval, confirming Q1 2027 mainnet roadmap and triggering a buy-the-news reversal from Dec 28's −11.2% sell-into-event
-Risk: Vote is non-binding — actual L1 migration requires a second binding governance vote; merged-mining code unaudited and not running on live pools yet
-Vs recent picks: repeat with new catalyst (Dec 27 was pre-vote setup; Dec 29 is confirmed result at 91%)
+*Token: NEAR*  [HIGH]  signal 8/10
+Price: $2.44 (+7.8% 24h / +12.6% 7d) | mcap $3.2B | vol $610M (vol/mcap 0.19)
+Score breakdown: [24h>0+1, 7d>0+1, both>5%+2, vol/mcap>=0.10+2, RS vs BTC/ETH+2] = 8/10
+Catalyst: End-of-year positioning into AI-linked L1s ahead of NEAR's Q1 2027 post-quantum validator upgrade; Bitwise spot ETF (NRR) provides institutional floor since Sept 2026
+Risk: Dec 1 peak catalyst (~$3.30) already 29 days old — current move is recovery, not fresh breakout; a BTC pullback hits leveraged alts harder
 
-*Market: "Will Satoshi move any Bitcoin by June 30, 2027?"*  [HIGH]  edge 14pp
-Current: YES 16¢ / NO 84¢ | 24h vol $147k | resolves: 2027-07-01
-Fair YES: ~2% (inputs: 15+ years zero onchain movement, no Dec 2026 signals, Dec 31 version of same bet prices at 0.4¢)
-Thesis: Market prices 16% — 8× above any defensible base rate across 15 years of precedent; buy NO
-Risk: Unknowable — Satoshi's intent is fundamentally unobservable; market may also carry a narrative premium
+*Market: "Will China invade Taiwan by December 31, 2027?"*  [MEDIUM]  edge 5pp
+Current: YES 11.5¢ / NO 88.5¢ | 24h vol $249,828 | resolves: Jan 1, 2028
+Fair YES: ~6.5% (inputs: US intel assesses PLA not invasion-ready pre-2028; China domestic economic strain reduces risk appetite; US Pacific force posture strengthened post-2026)
+Thesis: Market prices 11.5% invasion probability — overshoots base rate given PLA readiness gaps and ongoing economic headwinds. Buy NO at 88.5¢
+Risk: Unexpected Taiwan independence declaration or escalating PLA drills could force rapid repricing
 
-sources: cg=ok, dex=fail, poly=ok
+sources: cg=ok, dex=ok (micro-caps only), poly=ok
 not financial advice — pattern-matching only
