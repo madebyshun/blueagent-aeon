@@ -1,0 +1,439 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "GitHub Trending — 2026-12-30"
+      },
+      "children": [
+        "section-toppick",
+        "sep-1",
+        "section-aiml",
+        "sep-2",
+        "section-devtools",
+        "sep-3",
+        "section-infra",
+        "sep-4",
+        "section-sources"
+      ]
+    },
+    "section-toppick": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "label-toppick",
+        "repo-cursor-plugins-toppick"
+      ]
+    },
+    "label-toppick": {
+      "type": "Text",
+      "props": {
+        "text": "Top pick",
+        "variant": "lead"
+      }
+    },
+    "repo-cursor-plugins-toppick": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-cursor-plugins-toppick",
+        "desc-cursor-plugins-toppick"
+      ]
+    },
+    "link-cursor-plugins-toppick": {
+      "type": "StoryLink",
+      "props": {
+        "title": "cursor/plugins",
+        "href": "https://github.com/cursor/plugins"
+      }
+    },
+    "desc-cursor-plugins-toppick": {
+      "type": "Text",
+      "props": {
+        "text": "Official Cursor plugin spec opens the AI editor to community-built context providers and tool extensions for the first time."
+      }
+    },
+    "section-aiml": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "label-aiml",
+        "repo-voxcpm",
+        "repo-mineru"
+      ]
+    },
+    "label-aiml": {
+      "type": "Text",
+      "props": {
+        "text": "AI/ML",
+        "variant": "lead"
+      }
+    },
+    "repo-voxcpm": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "header-voxcpm",
+        "meta-voxcpm",
+        "desc-voxcpm"
+      ]
+    },
+    "header-voxcpm": {
+      "type": "StoryLink",
+      "props": {
+        "title": "OpenBMB/VoxCPM",
+        "href": "https://github.com/OpenBMB/VoxCPM"
+      }
+    },
+    "meta-voxcpm": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "stat-voxcpm",
+        "badge-voxcpm-lang",
+        "badge-voxcpm-status"
+      ]
+    },
+    "stat-voxcpm": {
+      "type": "Stat",
+      "props": {
+        "value": "487",
+        "delta": "46.5K total"
+      }
+    },
+    "badge-voxcpm-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "Python"
+      }
+    },
+    "badge-voxcpm-status": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "secondary"
+      }
+    },
+    "desc-voxcpm": {
+      "type": "Text",
+      "props": {
+        "text": "Tokenizer-free TTS drops the phoneme pipeline entirely, enabling real-time multilingual voice cloning without fine-tuning."
+      }
+    },
+    "repo-mineru": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "header-mineru",
+        "meta-mineru",
+        "desc-mineru"
+      ]
+    },
+    "header-mineru": {
+      "type": "StoryLink",
+      "props": {
+        "title": "opendatalab/MinerU",
+        "href": "https://github.com/opendatalab/MinerU"
+      }
+    },
+    "meta-mineru": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "stat-mineru",
+        "badge-mineru-lang",
+        "badge-mineru-status"
+      ]
+    },
+    "stat-mineru": {
+      "type": "Stat",
+      "props": {
+        "value": "487",
+        "delta": "89.5K total"
+      }
+    },
+    "badge-mineru-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "Python"
+      }
+    },
+    "badge-mineru-status": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "secondary"
+      }
+    },
+    "desc-mineru": {
+      "type": "Text",
+      "props": {
+        "text": "Dec 30 release of the leading PDF-to-LLM pipeline — now handles Office formats alongside PDFs for agent context ingestion."
+      }
+    },
+    "section-devtools": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "label-devtools",
+        "repo-cursor-plugins-devtools",
+        "repo-nv-uefi"
+      ]
+    },
+    "label-devtools": {
+      "type": "Text",
+      "props": {
+        "text": "Devtools",
+        "variant": "lead"
+      }
+    },
+    "repo-cursor-plugins-devtools": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "header-cursor-plugins-devtools",
+        "meta-cursor-plugins-devtools",
+        "desc-cursor-plugins-devtools"
+      ]
+    },
+    "header-cursor-plugins-devtools": {
+      "type": "StoryLink",
+      "props": {
+        "title": "cursor/plugins",
+        "href": "https://github.com/cursor/plugins"
+      }
+    },
+    "meta-cursor-plugins-devtools": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "stat-cursor-plugins-devtools",
+        "badge-cursor-plugins-lang",
+        "badge-cursor-plugins-status"
+      ]
+    },
+    "stat-cursor-plugins-devtools": {
+      "type": "Stat",
+      "props": {
+        "value": "2,631",
+        "delta": "32.2K total"
+      }
+    },
+    "badge-cursor-plugins-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "TypeScript"
+      }
+    },
+    "badge-cursor-plugins-status": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "outline"
+      }
+    },
+    "desc-cursor-plugins-devtools": {
+      "type": "Text",
+      "props": {
+        "text": "First-party plugin spec opens modular extensions for Cursor's AI editor — devs can now ship context providers and tool integrations."
+      }
+    },
+    "repo-nv-uefi": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "header-nv-uefi",
+        "meta-nv-uefi",
+        "desc-nv-uefi"
+      ]
+    },
+    "header-nv-uefi": {
+      "type": "StoryLink",
+      "props": {
+        "title": "physicsdolphin/nv-uefi-unlocker",
+        "href": "https://github.com/physicsdolphin/nv-uefi-unlocker"
+      }
+    },
+    "meta-nv-uefi": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "stat-nv-uefi",
+        "badge-nv-uefi-lang",
+        "badge-nv-uefi-status"
+      ]
+    },
+    "stat-nv-uefi": {
+      "type": "Stat",
+      "props": {
+        "value": "1,217",
+        "delta": "5.5K total"
+      }
+    },
+    "badge-nv-uefi-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "Rust"
+      }
+    },
+    "badge-nv-uefi-status": {
+      "type": "Badge",
+      "props": {
+        "text": "ACCELERATING",
+        "variant": "outline"
+      }
+    },
+    "desc-nv-uefi": {
+      "type": "Text",
+      "props": {
+        "text": "Unlocks NVIDIA GPU feature gates locked in UEFI — resizable BAR and full PCIe bandwidth restored without flashing firmware."
+      }
+    },
+    "section-infra": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "label-infra",
+        "repo-firecrawl"
+      ]
+    },
+    "label-infra": {
+      "type": "Text",
+      "props": {
+        "text": "Infra",
+        "variant": "lead"
+      }
+    },
+    "repo-firecrawl": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "header-firecrawl",
+        "meta-firecrawl",
+        "desc-firecrawl"
+      ]
+    },
+    "header-firecrawl": {
+      "type": "StoryLink",
+      "props": {
+        "title": "firecrawl/firecrawl",
+        "href": "https://github.com/firecrawl/firecrawl"
+      }
+    },
+    "meta-firecrawl": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "stat-firecrawl",
+        "badge-firecrawl-lang",
+        "badge-firecrawl-status"
+      ]
+    },
+    "stat-firecrawl": {
+      "type": "Stat",
+      "props": {
+        "value": "504",
+        "delta": "226K total"
+      }
+    },
+    "badge-firecrawl-lang": {
+      "type": "Badge",
+      "props": {
+        "text": "TypeScript"
+      }
+    },
+    "badge-firecrawl-status": {
+      "type": "Badge",
+      "props": {
+        "text": "RETURNING",
+        "variant": "secondary"
+      }
+    },
+    "desc-firecrawl": {
+      "type": "Text",
+      "props": {
+        "text": "Dec 30 push on the leading agent-era web crawler — structured crawl and scraping APIs for grounding LLMs in live web content."
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {}
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {}
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {}
+    },
+    "sep-4": {
+      "type": "Separator",
+      "props": {}
+    },
+    "section-sources": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-sources"
+      ]
+    },
+    "text-sources": {
+      "type": "Text",
+      "props": {
+        "text": "sources: trending=ok · gh_api=ok · kept 5/16",
+        "variant": "caption"
+      }
+    }
+  }
+}
