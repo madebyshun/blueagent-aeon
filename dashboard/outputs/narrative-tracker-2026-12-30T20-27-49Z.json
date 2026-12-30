@@ -1,0 +1,1332 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Narrative Tracker — 2026-12-30",
+        "description": "Market narratives, positions, and strategic positioning"
+      },
+      "children": [
+        "alert-cache",
+        "sep-1",
+        "section-transitions",
+        "sep-2",
+        "section-reflexivity",
+        "sep-3",
+        "section-positions",
+        "sep-4",
+        "section-map"
+      ]
+    },
+    "alert-cache": {
+      "type": "Alert",
+      "props": {
+        "type": "info",
+        "message": "NARRATIVE_CACHE_MISS — xAI 403 Day 22. Fell back to WebSearch + Dec 30 skill outputs."
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {}
+    },
+    "section-transitions": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-transitions",
+        "trans-zec",
+        "trans-pq",
+        "trans-ai-demote",
+        "trans-magma"
+      ]
+    },
+    "heading-transitions": {
+      "type": "Heading",
+      "props": {
+        "text": "TRANSITIONS",
+        "level": "h2"
+      }
+    },
+    "trans-zec": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "trans-zec-title",
+        "trans-zec-badges",
+        "trans-zec-stats",
+        "trans-zec-thesis",
+        "trans-zec-bear"
+      ]
+    },
+    "trans-zec-title": {
+      "type": "Text",
+      "props": {
+        "text": "ZEC Resurrection WATCH → RIDE",
+        "variant": "lead"
+      }
+    },
+    "trans-zec-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-promoted",
+        "badge-zec-major"
+      ]
+    },
+    "badge-promoted": {
+      "type": "Badge",
+      "props": {
+        "text": "PROMOTED",
+        "variant": "secondary"
+      }
+    },
+    "badge-zec-major": {
+      "type": "Badge",
+      "props": {
+        "text": "[MAJOR]",
+        "variant": "default"
+      }
+    },
+    "trans-zec-stats": {
+      "type": "Grid",
+      "props": {
+        "columns": 3,
+        "gap": "sm"
+      },
+      "children": [
+        "stat-zec-7d",
+        "stat-zec-longer",
+        "stat-zec-vol"
+      ]
+    },
+    "stat-zec-7d": {
+      "type": "Stat",
+      "props": {
+        "label": "7-day",
+        "value": "+11.8%",
+        "trend": "up"
+      }
+    },
+    "stat-zec-longer": {
+      "type": "Stat",
+      "props": {
+        "label": "longer-term",
+        "value": "+35.3%",
+        "trend": "up"
+      }
+    },
+    "stat-zec-vol": {
+      "type": "Stat",
+      "props": {
+        "label": "Volume",
+        "value": "$1.14B"
+      }
+    },
+    "trans-zec-thesis": {
+      "type": "Text",
+      "props": {
+        "text": "Privacy coin revival confirmed at scale despite ECC governance overhang",
+        "variant": "body"
+      }
+    },
+    "trans-zec-bear": {
+      "type": "Text",
+      "props": {
+        "text": "Bear case: dev resignation still unpriced",
+        "variant": "caption"
+      }
+    },
+    "trans-pq": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "trans-pq-title",
+        "trans-pq-badges",
+        "trans-pq-stats",
+        "trans-pq-details",
+        "trans-pq-bear"
+      ]
+    },
+    "trans-pq-title": {
+      "type": "Text",
+      "props": {
+        "text": "Post-Quantum / ZK Infra (STRK + NEAR + ZAMA) RIDE accelerating",
+        "variant": "lead"
+      }
+    },
+    "trans-pq-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-promoted-pq",
+        "badge-breakout"
+      ]
+    },
+    "badge-promoted-pq": {
+      "type": "Badge",
+      "props": {
+        "text": "PROMOTED",
+        "variant": "secondary"
+      }
+    },
+    "badge-breakout": {
+      "type": "Badge",
+      "props": {
+        "text": "[BREAKOUT]",
+        "variant": "default"
+      }
+    },
+    "trans-pq-stats": {
+      "type": "Grid",
+      "props": {
+        "columns": 4,
+        "gap": "sm"
+      },
+      "children": [
+        "stat-strk-7d",
+        "stat-strk-longer",
+        "stat-zama",
+        "stat-near-upgrade"
+      ]
+    },
+    "stat-strk-7d": {
+      "type": "Stat",
+      "props": {
+        "label": "STRK 7-day",
+        "value": "+21.5%",
+        "trend": "up"
+      }
+    },
+    "stat-strk-longer": {
+      "type": "Stat",
+      "props": {
+        "label": "STRK longer",
+        "value": "+29.5%",
+        "trend": "up"
+      }
+    },
+    "stat-zama": {
+      "type": "Stat",
+      "props": {
+        "label": "ZAMA",
+        "value": "+21.8%",
+        "trend": "up"
+      }
+    },
+    "stat-near-upgrade": {
+      "type": "Stat",
+      "props": {
+        "label": "NEAR Q1 2027",
+        "value": "8/10 PQ validator"
+      }
+    },
+    "trans-pq-details": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-pq-convergence",
+        "text-pq-mindshare"
+      ]
+    },
+    "text-pq-convergence": {
+      "type": "Text",
+      "props": {
+        "text": "Multi-token convergence",
+        "variant": "body"
+      }
+    },
+    "text-pq-mindshare": {
+      "type": "Text",
+      "props": {
+        "text": "Mindshare 4 → 5; ↑↑",
+        "variant": "body"
+      }
+    },
+    "trans-pq-bear": {
+      "type": "Text",
+      "props": {
+        "text": "Bear case: ZK mainnet execution risk",
+        "variant": "caption"
+      }
+    },
+    "trans-ai-demote": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "trans-ai-title",
+        "trans-ai-badges",
+        "trans-ai-stats",
+        "trans-ai-thesis",
+        "trans-ai-need"
+      ]
+    },
+    "trans-ai-title": {
+      "type": "Text",
+      "props": {
+        "text": "Decentralized AI / Bittensor Subnets RIDE → WATCH",
+        "variant": "lead"
+      }
+    },
+    "trans-ai-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-demoted",
+        "badge-trending-down"
+      ]
+    },
+    "badge-demoted": {
+      "type": "Badge",
+      "props": {
+        "text": "DEMOTED",
+        "variant": "secondary"
+      }
+    },
+    "badge-trending-down": {
+      "type": "Badge",
+      "props": {
+        "text": "[TRENDING+DOWN]",
+        "variant": "default"
+      }
+    },
+    "trans-ai-stats": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "sm"
+      },
+      "children": [
+        "stat-tao-down",
+        "stat-tao-vol"
+      ]
+    },
+    "stat-tao-down": {
+      "type": "Stat",
+      "props": {
+        "label": "TAO",
+        "value": "−11.4%",
+        "trend": "down"
+      }
+    },
+    "stat-tao-vol": {
+      "type": "Stat",
+      "props": {
+        "label": "Volume",
+        "value": "$321M"
+      }
+    },
+    "trans-ai-thesis": {
+      "type": "Text",
+      "props": {
+        "text": "Year-end AI-token derisking; RIDE thesis cracked",
+        "variant": "body"
+      }
+    },
+    "trans-ai-need": {
+      "type": "Text",
+      "props": {
+        "text": "Needs Jan 2027 volume return",
+        "variant": "caption"
+      }
+    },
+    "trans-magma": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "trans-magma-title",
+        "trans-magma-badges",
+        "trans-magma-stats",
+        "trans-magma-thesis",
+        "trans-magma-warning"
+      ]
+    },
+    "trans-magma-title": {
+      "type": "Text",
+      "props": {
+        "text": "AI Token Economics Compression CALLED (reinstated from DEAD)",
+        "variant": "lead"
+      }
+    },
+    "trans-magma-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-magma-day4",
+        "badge-pump-risk"
+      ]
+    },
+    "badge-magma-day4": {
+      "type": "Badge",
+      "props": {
+        "text": "MAGMA Day 4",
+        "variant": "secondary"
+      }
+    },
+    "badge-pump-risk": {
+      "type": "Badge",
+      "props": {
+        "text": "[PUMP-RISK]",
+        "variant": "destructive"
+      }
+    },
+    "trans-magma-stats": {
+      "type": "Grid",
+      "props": {
+        "columns": 3,
+        "gap": "sm"
+      },
+      "children": [
+        "stat-magma-vol",
+        "stat-ban",
+        "stat-skyai-pattern"
+      ]
+    },
+    "stat-magma-vol": {
+      "type": "Stat",
+      "props": {
+        "label": "MAGMA Day 4",
+        "value": "+99%",
+        "trend": "up"
+      }
+    },
+    "stat-ban": {
+      "type": "Stat",
+      "props": {
+        "label": "BAN",
+        "value": "+30.7%",
+        "trend": "up"
+      }
+    },
+    "stat-skyai-pattern": {
+      "type": "Stat",
+      "props": {
+        "label": "Volume",
+        "value": "$332M"
+      }
+    },
+    "trans-magma-thesis": {
+      "type": "Text",
+      "props": {
+        "text": "Flush never arrived; pattern breaking SKYAI prediction",
+        "variant": "body"
+      }
+    },
+    "trans-magma-warning": {
+      "type": "Text",
+      "props": {
+        "text": "DO NOT CHASE",
+        "variant": "caption"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {}
+    },
+    "section-reflexivity": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-reflexivity",
+        "refl-strk",
+        "refl-zec",
+        "refl-magma"
+      ]
+    },
+    "heading-reflexivity": {
+      "type": "Heading",
+      "props": {
+        "text": "REFLEXIVITY ALERT",
+        "level": "h2"
+      }
+    },
+    "refl-strk": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "refl-strk-trigger",
+        "refl-strk-loop"
+      ]
+    },
+    "refl-strk-trigger": {
+      "type": "Text",
+      "props": {
+        "text": "STRK +21.5%",
+        "variant": "lead"
+      }
+    },
+    "refl-strk-loop": {
+      "type": "Text",
+      "props": {
+        "text": "Post-vote narrative → price → validation loop active; Q1 2027 roadmap locked drawing new buyers each breakout day",
+        "variant": "body"
+      }
+    },
+    "refl-zec": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "refl-zec-trigger",
+        "refl-zec-dynamics"
+      ]
+    },
+    "refl-zec-trigger": {
+      "type": "Text",
+      "props": {
+        "text": "ZEC $1.14B vol",
+        "variant": "lead"
+      }
+    },
+    "refl-zec-dynamics": {
+      "type": "Text",
+      "props": {
+        "text": "ECC governance dispute still unpriced; STRK/ZK attention overflow amplifying ZEC bid; thin year-end liquidity = exaggerated moves",
+        "variant": "body"
+      }
+    },
+    "refl-magma": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "refl-magma-trigger",
+        "refl-magma-pattern"
+      ]
+    },
+    "refl-magma-trigger": {
+      "type": "Text",
+      "props": {
+        "text": "MAGMA Day 4",
+        "variant": "lead"
+      }
+    },
+    "refl-magma-pattern": {
+      "type": "Text",
+      "props": {
+        "text": "Breaks SKYAI pattern; longer without flush → sharper eventual reversal; DO NOT CHASE",
+        "variant": "body"
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {}
+    },
+    "section-positions": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-positions",
+        "subheading-ride",
+        "pos-pq-ride",
+        "pos-zec-ride",
+        "pos-defi-ride",
+        "subheading-watch",
+        "pos-ai-infra-watch",
+        "pos-agentic-watch",
+        "pos-security-watch",
+        "pos-mcp-watch",
+        "subheading-fade",
+        "pos-stables-fade"
+      ]
+    },
+    "heading-positions": {
+      "type": "Heading",
+      "props": {
+        "text": "POSITIONS",
+        "level": "h2"
+      }
+    },
+    "subheading-ride": {
+      "type": "Heading",
+      "props": {
+        "text": "RIDE",
+        "level": "h3"
+      }
+    },
+    "pos-pq-ride": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-pq-name",
+        "pos-pq-rating",
+        "pos-pq-mentions",
+        "pos-pq-metric",
+        "pos-pq-bull"
+      ]
+    },
+    "pos-pq-name": {
+      "type": "Text",
+      "props": {
+        "text": "Post-Quantum/ZK Infra",
+        "variant": "lead"
+      }
+    },
+    "pos-pq-rating": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-pq-score",
+        "badge-pq-trend",
+        "badge-pq-bull"
+      ]
+    },
+    "badge-pq-score": {
+      "type": "Badge",
+      "props": {
+        "text": "5",
+        "variant": "secondary"
+      }
+    },
+    "badge-pq-trend": {
+      "type": "Badge",
+      "props": {
+        "text": "↑↑",
+        "variant": "secondary"
+      }
+    },
+    "badge-pq-bull": {
+      "type": "Badge",
+      "props": {
+        "text": "Bull",
+        "variant": "secondary"
+      }
+    },
+    "pos-pq-mentions": {
+      "type": "Text",
+      "props": {
+        "text": "@starknet + BTC miners + @nearprot + @zama_fhe",
+        "variant": "body"
+      }
+    },
+    "pos-pq-metric": {
+      "type": "Text",
+      "props": {
+        "text": "STRK +21.5% [BREAKOUT]; Q1 2027 roadmap locked",
+        "variant": "body"
+      }
+    },
+    "pos-pq-bull": {
+      "type": "Text",
+      "props": {
+        "text": "Bear case: ZK mainnet execution risk",
+        "variant": "caption"
+      }
+    },
+    "pos-zec-ride": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-zec-name",
+        "pos-zec-rating",
+        "pos-zec-vol",
+        "pos-zec-thesis",
+        "pos-zec-bearcase"
+      ]
+    },
+    "pos-zec-name": {
+      "type": "Text",
+      "props": {
+        "text": "ZEC Resurrection",
+        "variant": "lead"
+      }
+    },
+    "pos-zec-rating": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-zec-score",
+        "badge-zec-trend",
+        "badge-zec-mixed"
+      ]
+    },
+    "badge-zec-score": {
+      "type": "Badge",
+      "props": {
+        "text": "4",
+        "variant": "secondary"
+      }
+    },
+    "badge-zec-trend": {
+      "type": "Badge",
+      "props": {
+        "text": "↑↑",
+        "variant": "secondary"
+      }
+    },
+    "badge-zec-mixed": {
+      "type": "Badge",
+      "props": {
+        "text": "Mixed",
+        "variant": "secondary"
+      }
+    },
+    "pos-zec-vol": {
+      "type": "Stat",
+      "props": {
+        "label": "Volume 7d",
+        "value": "$1.14B +35.3%",
+        "trend": "up"
+      }
+    },
+    "pos-zec-thesis": {
+      "type": "Text",
+      "props": {
+        "text": "Privacy coin thesis revived",
+        "variant": "body"
+      }
+    },
+    "pos-zec-bearcase": {
+      "type": "Text",
+      "props": {
+        "text": "Bear case: ECC dev resignation + governance dispute unpriced",
+        "variant": "caption"
+      }
+    },
+    "pos-defi-ride": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-defi-name",
+        "pos-defi-rating",
+        "pos-defi-context",
+        "pos-defi-roadmap",
+        "pos-defi-bear"
+      ]
+    },
+    "pos-defi-name": {
+      "type": "Text",
+      "props": {
+        "text": "Real DeFi Yield / Protocol Buybacks",
+        "variant": "lead"
+      }
+    },
+    "pos-defi-rating": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-defi-score",
+        "badge-defi-trend",
+        "badge-defi-bull"
+      ]
+    },
+    "badge-defi-score": {
+      "type": "Badge",
+      "props": {
+        "text": "4",
+        "variant": "secondary"
+      }
+    },
+    "badge-defi-trend": {
+      "type": "Badge",
+      "props": {
+        "text": "→",
+        "variant": "secondary"
+      }
+    },
+    "badge-defi-bull": {
+      "type": "Badge",
+      "props": {
+        "text": "Bull",
+        "variant": "secondary"
+      }
+    },
+    "pos-defi-context": {
+      "type": "Text",
+      "props": {
+        "text": "Bitcoin.com year-end: 2026's biggest narrative",
+        "variant": "body"
+      }
+    },
+    "pos-defi-roadmap": {
+      "type": "Text",
+      "props": {
+        "text": "CAP V2 Jan 2027",
+        "variant": "body"
+      }
+    },
+    "pos-defi-bear": {
+      "type": "Text",
+      "props": {
+        "text": "Bear case: year-end macro suppresses flows short-term",
+        "variant": "caption"
+      }
+    },
+    "subheading-watch": {
+      "type": "Heading",
+      "props": {
+        "text": "WATCH",
+        "level": "h3"
+      }
+    },
+    "pos-ai-infra-watch": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-ai-infra-name",
+        "pos-ai-infra-rating",
+        "pos-ai-infra-context"
+      ]
+    },
+    "pos-ai-infra-name": {
+      "type": "Text",
+      "props": {
+        "text": "AI Infra > Agent Token Rotation",
+        "variant": "lead"
+      }
+    },
+    "pos-ai-infra-rating": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-ai-infra-score",
+        "badge-ai-infra-trend",
+        "badge-ai-infra-mixed"
+      ]
+    },
+    "badge-ai-infra-score": {
+      "type": "Badge",
+      "props": {
+        "text": "3",
+        "variant": "secondary"
+      }
+    },
+    "badge-ai-infra-trend": {
+      "type": "Badge",
+      "props": {
+        "text": "↓",
+        "variant": "secondary"
+      }
+    },
+    "badge-ai-infra-mixed": {
+      "type": "Badge",
+      "props": {
+        "text": "Mixed",
+        "variant": "secondary"
+      }
+    },
+    "pos-ai-infra-context": {
+      "type": "Text",
+      "props": {
+        "text": "Base MCP/x402 steady; TAO sell complicates; hold",
+        "variant": "body"
+      }
+    },
+    "pos-agentic-watch": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-agentic-name",
+        "pos-agentic-rating",
+        "pos-agentic-context"
+      ]
+    },
+    "pos-agentic-name": {
+      "type": "Text",
+      "props": {
+        "text": "Agentic Trading / AI Micropayments",
+        "variant": "lead"
+      }
+    },
+    "pos-agentic-rating": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-agentic-score",
+        "badge-agentic-trend",
+        "badge-agentic-mixed"
+      ]
+    },
+    "badge-agentic-score": {
+      "type": "Badge",
+      "props": {
+        "text": "3",
+        "variant": "secondary"
+      }
+    },
+    "badge-agentic-trend": {
+      "type": "Badge",
+      "props": {
+        "text": "↓",
+        "variant": "secondary"
+      }
+    },
+    "badge-agentic-mixed": {
+      "type": "Badge",
+      "props": {
+        "text": "Mixed",
+        "variant": "secondary"
+      }
+    },
+    "pos-agentic-context": {
+      "type": "Text",
+      "props": {
+        "text": "Telegram Dictator agent Dec 2026; x402 steady; AI-token derisking undermines token play; hold",
+        "variant": "body"
+      }
+    },
+    "pos-security-watch": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-security-name",
+        "pos-security-rating",
+        "pos-security-context"
+      ]
+    },
+    "pos-security-name": {
+      "type": "Text",
+      "props": {
+        "text": "AI Agent Security / Rogue Agents",
+        "variant": "lead"
+      }
+    },
+    "pos-security-rating": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-security-score",
+        "badge-security-trend",
+        "badge-security-bear"
+      ]
+    },
+    "badge-security-score": {
+      "type": "Badge",
+      "props": {
+        "text": "3",
+        "variant": "secondary"
+      }
+    },
+    "badge-security-trend": {
+      "type": "Badge",
+      "props": {
+        "text": "↑",
+        "variant": "secondary"
+      }
+    },
+    "badge-security-bear": {
+      "type": "Badge",
+      "props": {
+        "text": "Bear",
+        "variant": "secondary"
+      }
+    },
+    "pos-security-context": {
+      "type": "Text",
+      "props": {
+        "text": "Sandbox escape confirmed; 13.4% AI agent add-ons with serious risks",
+        "variant": "body"
+      }
+    },
+    "pos-mcp-watch": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-mcp-name",
+        "pos-mcp-rating",
+        "pos-mcp-context"
+      ]
+    },
+    "pos-mcp-name": {
+      "type": "Text",
+      "props": {
+        "text": "Base MCP / AI-wallet-DeFi",
+        "variant": "lead"
+      }
+    },
+    "pos-mcp-rating": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-mcp-score",
+        "badge-mcp-trend",
+        "badge-mcp-mixed"
+      ]
+    },
+    "badge-mcp-score": {
+      "type": "Badge",
+      "props": {
+        "text": "3",
+        "variant": "secondary"
+      }
+    },
+    "badge-mcp-trend": {
+      "type": "Badge",
+      "props": {
+        "text": "→",
+        "variant": "secondary"
+      }
+    },
+    "badge-mcp-mixed": {
+      "type": "Badge",
+      "props": {
+        "text": "Mixed",
+        "variant": "secondary"
+      }
+    },
+    "pos-mcp-context": {
+      "type": "Text",
+      "props": {
+        "text": "BNKR/CLANKER/AWE; VVV in trending; no Dec 30 catalyst; hold through Jan",
+        "variant": "body"
+      }
+    },
+    "subheading-fade": {
+      "type": "Heading",
+      "props": {
+        "text": "FADE",
+        "level": "h3"
+      }
+    },
+    "pos-stables-fade": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-stables-name",
+        "pos-stables-rating",
+        "pos-stables-context"
+      ]
+    },
+    "pos-stables-name": {
+      "type": "Text",
+      "props": {
+        "text": "Stablecoins / RWA + Federal Licensing",
+        "variant": "lead"
+      }
+    },
+    "pos-stables-rating": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-stables-score",
+        "badge-stables-trend",
+        "badge-stables-cope"
+      ]
+    },
+    "badge-stables-score": {
+      "type": "Badge",
+      "props": {
+        "text": "2",
+        "variant": "secondary"
+      }
+    },
+    "badge-stables-trend": {
+      "type": "Badge",
+      "props": {
+        "text": "↓↓",
+        "variant": "secondary"
+      }
+    },
+    "badge-stables-cope": {
+      "type": "Badge",
+      "props": {
+        "text": "Cope",
+        "variant": "secondary"
+      }
+    },
+    "pos-stables-context": {
+      "type": "Text",
+      "props": {
+        "text": "Dec 30 court halted stock perps at Coinbase/Kalshi/Bitnomial; regulatory grind active year's final day",
+        "variant": "body"
+      }
+    },
+    "sep-4": {
+      "type": "Separator",
+      "props": {}
+    },
+    "section-map": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-map",
+        "map-emerging",
+        "map-rising",
+        "map-peak",
+        "map-fading"
+      ]
+    },
+    "heading-map": {
+      "type": "Heading",
+      "props": {
+        "text": "MAP",
+        "level": "h2"
+      }
+    },
+    "map-emerging": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "map-emerging-stage",
+        "map-emerging-items"
+      ]
+    },
+    "map-emerging-stage": {
+      "type": "Text",
+      "props": {
+        "text": "Emerging",
+        "variant": "lead"
+      }
+    },
+    "map-emerging-items": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-emg-zec",
+        "badge-emg-security",
+        "badge-emg-privacy"
+      ]
+    },
+    "badge-emg-zec": {
+      "type": "Badge",
+      "props": {
+        "text": "ZEC Resurrection",
+        "variant": "outline"
+      }
+    },
+    "badge-emg-security": {
+      "type": "Badge",
+      "props": {
+        "text": "AI Agent Security",
+        "variant": "outline"
+      }
+    },
+    "badge-emg-privacy": {
+      "type": "Badge",
+      "props": {
+        "text": "AI × Privacy Infra (VVV)",
+        "variant": "outline"
+      }
+    },
+    "map-rising": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "map-rising-stage",
+        "map-rising-items"
+      ]
+    },
+    "map-rising-stage": {
+      "type": "Text",
+      "props": {
+        "text": "Rising",
+        "variant": "lead"
+      }
+    },
+    "map-rising-items": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-rise-pq",
+        "badge-rise-agentic",
+        "badge-rise-mcp"
+      ]
+    },
+    "badge-rise-pq": {
+      "type": "Badge",
+      "props": {
+        "text": "Post-Quantum/ZK Infra (STRK+NEAR+ZAMA)",
+        "variant": "outline"
+      }
+    },
+    "badge-rise-agentic": {
+      "type": "Badge",
+      "props": {
+        "text": "Agentic Trading/AI Micropayments",
+        "variant": "outline"
+      }
+    },
+    "badge-rise-mcp": {
+      "type": "Badge",
+      "props": {
+        "text": "Base MCP/AI-wallet-DeFi",
+        "variant": "outline"
+      }
+    },
+    "map-peak": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "map-peak-stage",
+        "map-peak-items"
+      ]
+    },
+    "map-peak-stage": {
+      "type": "Text",
+      "props": {
+        "text": "Peak",
+        "variant": "lead"
+      }
+    },
+    "map-peak-items": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-peak-defi"
+      ]
+    },
+    "badge-peak-defi": {
+      "type": "Badge",
+      "props": {
+        "text": "Real DeFi Yield/Protocol Buybacks",
+        "variant": "outline"
+      }
+    },
+    "map-fading": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "map-fading-stage",
+        "map-fading-items"
+      ]
+    },
+    "map-fading-stage": {
+      "type": "Text",
+      "props": {
+        "text": "Fading",
+        "variant": "lead"
+      }
+    },
+    "map-fading-items": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-fade-stables",
+        "badge-fade-ai"
+      ]
+    },
+    "badge-fade-stables": {
+      "type": "Badge",
+      "props": {
+        "text": "Stablecoins/RWA+Federal Licensing",
+        "variant": "outline"
+      }
+    },
+    "badge-fade-ai": {
+      "type": "Badge",
+      "props": {
+        "text": "Decentralized AI/Bittensor Subnets",
+        "variant": "outline"
+      }
+    }
+  }
+}
