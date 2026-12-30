@@ -1,19 +1,15 @@
-*Morning Brief — 2026-12-29*
+*Morning Brief — 2026-12-30*
 
 *Focus today*
-1. STRK governance vote — why now: vote closes today; $STRK sold −11.2% pre-binary
-2. VVV (Venice AI) confirmation — why now: Dec 28 ATH signal expires today; front-run or drop
-3. vm2/pnpm CVSS 10.0 patches — why now: Day 3 unpatched; sandbox escapes still open
+1. Security patches — why now: Node.js 26 V8 PoC public Dec 29; vm2/pnpm CVSS 10.0 Day 4 unpatched
+2. xAI API credits — why now: Day 22 of 403s; narrative-tracker WebSearch fallback every run
+3. background: Q1 2027 priority reset — year closes tomorrow; STRK L1 roadmap locked; Base MCP/AI-wallet rising
 
 *Since yesterday*
-- MAGMA Day 2 +148.1% [PUMP-RISK]: flush risk extreme Dec 29 — do not chase (SKYAI pattern)
-- VVV 9/10 token-pick Dec 28: Base-native privacy AI ATH breakout, emissions halving March 2027
-- deal-flow ran Dec 28 (8 deals, Earendil $25M seed top pick); still disabled in aeon.yml
-- ZEC confirmed DEAD/OUT: dropped from trending, ECC governance dispute unresolved
-- 3 KEV adds Dec 28 (SonicWall auth bypass, MT code injection, Rocket missing auth)
-
-*Watch*
-- STRK governance.starknet.io: post-quantum L1 binding vote result due today — overshoot likely either direction (implication for focus #1)
+- STRK: vote closed ~91% approval; buy-the-news +11.1% confirmed; binary cleared
+- VVV: not in Dec 29 movers; front-run call dropped; back to WATCH
+- MAGMA: Day 3 flush confirmed (+191.8% → 1h −15%); SKYAI pattern replayed exactly
+- vm2 + pnpm: Day 4 unpatched (flagged Dec 27 — still open)
 
 *Running today*
 - github-monitor @ 09:00 UTC

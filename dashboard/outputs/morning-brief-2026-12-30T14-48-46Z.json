@@ -1,0 +1,156 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Morning Brief — 2026-12-30"
+      },
+      "children": [
+        "heading-focus",
+        "stack-focus",
+        "sep1",
+        "heading-since",
+        "stack-since",
+        "sep2",
+        "heading-running",
+        "table-running"
+      ]
+    },
+    "heading-focus": {
+      "type": "Heading",
+      "props": {
+        "text": "Focus today",
+        "level": "h2"
+      }
+    },
+    "stack-focus": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "focus1",
+        "focus2",
+        "focus3"
+      ]
+    },
+    "focus1": {
+      "type": "Text",
+      "props": {
+        "text": "Security patches — why now: Node.js 26 V8 PoC public Dec 29; vm2/pnpm CVSS 10.0 Day 4 unpatched",
+        "variant": "body"
+      }
+    },
+    "focus2": {
+      "type": "Text",
+      "props": {
+        "text": "xAI API credits — why now: Day 22 of 403s; narrative-tracker WebSearch fallback every run",
+        "variant": "body"
+      }
+    },
+    "focus3": {
+      "type": "Text",
+      "props": {
+        "text": "background: Q1 2027 priority reset — year closes tomorrow; STRK L1 roadmap locked; Base MCP/AI-wallet rising",
+        "variant": "body"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-since": {
+      "type": "Heading",
+      "props": {
+        "text": "Since yesterday",
+        "level": "h2"
+      }
+    },
+    "stack-since": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "since1",
+        "since2",
+        "since3",
+        "since4"
+      ]
+    },
+    "since1": {
+      "type": "Text",
+      "props": {
+        "text": "STRK: vote closed ~91% approval; buy-the-news +11.1% confirmed; binary cleared",
+        "variant": "body"
+      }
+    },
+    "since2": {
+      "type": "Text",
+      "props": {
+        "text": "VVV: not in Dec 29 movers; front-run call dropped; back to WATCH",
+        "variant": "body"
+      }
+    },
+    "since3": {
+      "type": "Text",
+      "props": {
+        "text": "MAGMA: Day 3 flush confirmed (+191.8% → 1h −15%); SKYAI pattern replayed exactly",
+        "variant": "body"
+      }
+    },
+    "since4": {
+      "type": "Text",
+      "props": {
+        "text": "vm2 + pnpm: Day 4 unpatched (flagged Dec 27 — still open)",
+        "variant": "body"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-running": {
+      "type": "Heading",
+      "props": {
+        "text": "Running today",
+        "level": "h2"
+      }
+    },
+    "table-running": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Task",
+          "Time"
+        ],
+        "rows": [
+          [
+            "github-monitor",
+            "09:00 UTC"
+          ],
+          [
+            "token-movers",
+            "12:00 UTC"
+          ],
+          [
+            "token-pick",
+            "12:00 UTC"
+          ],
+          [
+            "narrative-tracker",
+            "13:30 UTC"
+          ]
+        ]
+      }
+    }
+  }
+}
