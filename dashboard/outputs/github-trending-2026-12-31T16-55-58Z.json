@@ -1,0 +1,352 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "GitHub Trending — 2026-12-31"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "section-toppick",
+        "section-aiml",
+        "section-devtools",
+        "footer"
+      ]
+    },
+    "section-toppick": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-toppick",
+        "repo-toppick"
+      ]
+    },
+    "heading-toppick": {
+      "type": "Heading",
+      "props": {
+        "text": "Top pick",
+        "level": "h3"
+      }
+    },
+    "repo-toppick": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-deer-toppick",
+        "desc-deer-toppick"
+      ]
+    },
+    "link-deer-toppick": {
+      "type": "Link",
+      "props": {
+        "label": "bytedance/deer-flow",
+        "href": "https://github.com/bytedance/deer-flow"
+      }
+    },
+    "desc-deer-toppick": {
+      "type": "Text",
+      "props": {
+        "text": "ByteDance's production multi-step research agent goes open-source — ships sandboxed code execution and built-in subagent coordination on a slow year-end day.",
+        "variant": "body"
+      }
+    },
+    "section-aiml": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-aiml",
+        "repo-aiml-1",
+        "repo-aiml-2"
+      ]
+    },
+    "heading-aiml": {
+      "type": "Heading",
+      "props": {
+        "text": "AI/ML",
+        "level": "h3"
+      }
+    },
+    "repo-aiml-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-aiml-1",
+        "desc-aiml-1",
+        "meta-aiml-1"
+      ]
+    },
+    "link-aiml-1": {
+      "type": "Link",
+      "props": {
+        "label": "bytedance/deer-flow",
+        "href": "https://github.com/bytedance/deer-flow"
+      }
+    },
+    "desc-aiml-1": {
+      "type": "Text",
+      "props": {
+        "text": "ByteDance's open-source multi-step research agent ships with sandboxed execution and subagent coordination — closest open alternative to Manus.",
+        "variant": "body"
+      }
+    },
+    "meta-aiml-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-stars-aiml-1",
+        "badge-lang-aiml-1",
+        "badge-status-aiml-1"
+      ]
+    },
+    "badge-stars-aiml-1": {
+      "type": "Badge",
+      "props": {
+        "text": "★ 403 today (88K total)",
+        "variant": "secondary"
+      }
+    },
+    "badge-lang-aiml-1": {
+      "type": "Badge",
+      "props": {
+        "text": "Python",
+        "variant": "outline"
+      }
+    },
+    "badge-status-aiml-1": {
+      "type": "Badge",
+      "props": {
+        "text": "[ACCELERATING]",
+        "variant": "secondary"
+      }
+    },
+    "repo-aiml-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-aiml-2",
+        "desc-aiml-2",
+        "meta-aiml-2"
+      ]
+    },
+    "link-aiml-2": {
+      "type": "Link",
+      "props": {
+        "label": "OpenBMB/MiniCPM-o",
+        "href": "https://github.com/OpenBMB/MiniCPM-o"
+      }
+    },
+    "desc-aiml-2": {
+      "type": "Text",
+      "props": {
+        "text": "Packs vision, speech, and tool actions into one small model — practical on-device multimodal reasoning without cloud dependency.",
+        "variant": "body"
+      }
+    },
+    "meta-aiml-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-stars-aiml-2",
+        "badge-lang-aiml-2",
+        "badge-status-aiml-2"
+      ]
+    },
+    "badge-stars-aiml-2": {
+      "type": "Badge",
+      "props": {
+        "text": "★ 208 today (28K total)",
+        "variant": "secondary"
+      }
+    },
+    "badge-lang-aiml-2": {
+      "type": "Badge",
+      "props": {
+        "text": "Python",
+        "variant": "outline"
+      }
+    },
+    "badge-status-aiml-2": {
+      "type": "Badge",
+      "props": {
+        "text": "[RETURNING]",
+        "variant": "secondary"
+      }
+    },
+    "section-devtools": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-devtools",
+        "repo-dev-1",
+        "repo-dev-2"
+      ]
+    },
+    "heading-devtools": {
+      "type": "Heading",
+      "props": {
+        "text": "Devtools",
+        "level": "h3"
+      }
+    },
+    "repo-dev-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-dev-1",
+        "desc-dev-1",
+        "meta-dev-1"
+      ]
+    },
+    "link-dev-1": {
+      "type": "Link",
+      "props": {
+        "label": "KeygraphHQ/shannon",
+        "href": "https://github.com/KeygraphHQ/shannon"
+      }
+    },
+    "desc-dev-1": {
+      "type": "Text",
+      "props": {
+        "text": "Runs live exploits against your app to confirm vulns — eliminates false-positive scanner noise with real exploit proof.",
+        "variant": "body"
+      }
+    },
+    "meta-dev-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-stars-dev-1",
+        "badge-lang-dev-1",
+        "badge-status-dev-1"
+      ]
+    },
+    "badge-stars-dev-1": {
+      "type": "Badge",
+      "props": {
+        "text": "★ 178 today (56K total)",
+        "variant": "secondary"
+      }
+    },
+    "badge-lang-dev-1": {
+      "type": "Badge",
+      "props": {
+        "text": "TypeScript",
+        "variant": "outline"
+      }
+    },
+    "badge-status-dev-1": {
+      "type": "Badge",
+      "props": {
+        "text": "[ACCELERATING]",
+        "variant": "secondary"
+      }
+    },
+    "repo-dev-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "link-dev-2",
+        "desc-dev-2",
+        "meta-dev-2"
+      ]
+    },
+    "link-dev-2": {
+      "type": "Link",
+      "props": {
+        "label": "soxoj/maigret",
+        "href": "https://github.com/soxoj/maigret"
+      }
+    },
+    "desc-dev-2": {
+      "type": "Text",
+      "props": {
+        "text": "Maps a username across 30K+ websites into a full person profile — most comprehensive open-source OSINT people-finder available.",
+        "variant": "body"
+      }
+    },
+    "meta-dev-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-stars-dev-2",
+        "badge-lang-dev-2",
+        "badge-status-dev-2"
+      ]
+    },
+    "badge-stars-dev-2": {
+      "type": "Badge",
+      "props": {
+        "text": "★ 134 today (43K total)",
+        "variant": "secondary"
+      }
+    },
+    "badge-lang-dev-2": {
+      "type": "Badge",
+      "props": {
+        "text": "Python",
+        "variant": "outline"
+      }
+    },
+    "badge-status-dev-2": {
+      "type": "Badge",
+      "props": {
+        "text": "[RETURNING]",
+        "variant": "secondary"
+      }
+    },
+    "footer": {
+      "type": "Text",
+      "props": {
+        "text": "sources: trending=ok · gh_api=ok · kept 4/11",
+        "variant": "caption"
+      }
+    }
+  }
+}
