@@ -1,0 +1,333 @@
+{
+  "root": "main_card",
+  "state": {},
+  "elements": {
+    "main_card": {
+      "type": "Card",
+      "props": {
+        "title": "Security Digest",
+        "description": "2026-12-31"
+      },
+      "children": [
+        "verdict_alert",
+        "sep1",
+        "patch_today_heading",
+        "cve_160777",
+        "sep2",
+        "patch_week_heading",
+        "cve_15978",
+        "cve_161965",
+        "sep3",
+        "monitor_heading",
+        "cve_161201"
+      ]
+    },
+    "verdict_alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Verdict",
+        "message": "1 actively exploited, 2 to schedule, 1 to monitor. Sources: KEV, GH Advisory, EPSS",
+        "type": "warning"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "patch_today_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "PATCH TODAY",
+        "level": "h2"
+      }
+    },
+    "cve_160777": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "cve_160777_id",
+        "cve_160777_meta",
+        "cve_160777_desc",
+        "cve_160777_action"
+      ]
+    },
+    "cve_160777_id": {
+      "type": "Heading",
+      "props": {
+        "text": "CVE-2026-160777 — HaloPSA",
+        "level": "h3"
+      }
+    },
+    "cve_160777_meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve_160777_kev",
+        "cve_160777_epss",
+        "cve_160777_cvss"
+      ]
+    },
+    "cve_160777_kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV added 2026-12-31",
+        "variant": "destructive"
+      }
+    },
+    "cve_160777_epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.014 (75th pctile)",
+        "variant": "secondary"
+      }
+    },
+    "cve_160777_cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS unscored",
+        "variant": "outline"
+      }
+    },
+    "cve_160777_desc": {
+      "type": "Text",
+      "props": {
+        "text": "Unauthenticated attacker bypasses auth via /api/Tickets, runs arbitrary SQL as the database login — enables admin creation, password resets, ticket deletion. Confirmed exploitation in the wild per CISA (due date 2027-01-03).",
+        "variant": "body"
+      }
+    },
+    "cve_160777_action": {
+      "type": "Alert",
+      "props": {
+        "message": "Apply HaloPSA vendor patch today.",
+        "type": "error"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "patch_week_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "PATCH THIS WEEK",
+        "level": "h2"
+      }
+    },
+    "cve_15978": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "cve_15978_id",
+        "cve_15978_meta",
+        "cve_15978_desc",
+        "cve_15978_action"
+      ]
+    },
+    "cve_15978_id": {
+      "type": "Heading",
+      "props": {
+        "text": "GHSA-cpqq-22v3-2wfm (CVE-2026-15978) — sglang (pip)",
+        "level": "h3"
+      }
+    },
+    "cve_15978_meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve_15978_cvss",
+        "cve_15978_epss",
+        "cve_15978_poc"
+      ]
+    },
+    "cve_15978_cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 9.1",
+        "variant": "secondary"
+      }
+    },
+    "cve_15978_epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.007",
+        "variant": "secondary"
+      }
+    },
+    "cve_15978_poc": {
+      "type": "Badge",
+      "props": {
+        "text": "no public PoC",
+        "variant": "outline"
+      }
+    },
+    "cve_15978_desc": {
+      "type": "Text",
+      "props": {
+        "text": "Any HTTP caller can exfiltrate full model weights or silently replace them on default installs (<1.0.0); companion CVE-2026-15977 exposes configured API keys via /server_info. Both fixed in 1.0.0.",
+        "variant": "body"
+      }
+    },
+    "cve_15978_action": {
+      "type": "Alert",
+      "props": {
+        "message": "upgrade sglang to >=1.0.0.",
+        "type": "warning"
+      }
+    },
+    "cve_161965": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "cve_161965_id",
+        "cve_161965_meta",
+        "cve_161965_desc",
+        "cve_161965_action"
+      ]
+    },
+    "cve_161965_id": {
+      "type": "Heading",
+      "props": {
+        "text": "GHSA-g8j9-wcpg-fwqf (CVE-2026-161965) — rnrun (npm)",
+        "level": "h3"
+      }
+    },
+    "cve_161965_meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve_161965_cvss",
+        "cve_161965_epss",
+        "cve_161965_poc"
+      ]
+    },
+    "cve_161965_cvss": {
+      "type": "Badge",
+      "props": {
+        "text": "CVSS 8.6",
+        "variant": "secondary"
+      }
+    },
+    "cve_161965_epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS 0.008",
+        "variant": "secondary"
+      }
+    },
+    "cve_161965_poc": {
+      "type": "Badge",
+      "props": {
+        "text": "no public PoC",
+        "variant": "outline"
+      }
+    },
+    "cve_161965_desc": {
+      "type": "Text",
+      "props": {
+        "text": "Dev server executes untrusted npm lifecycle scripts server-side and binds all interfaces on React Native builds — any LAN host can reach it.",
+        "variant": "body"
+      }
+    },
+    "cve_161965_action": {
+      "type": "Alert",
+      "props": {
+        "message": "upgrade rnrun to >=0.4.0.",
+        "type": "warning"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "monitor_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "MONITOR",
+        "level": "h2"
+      }
+    },
+    "cve_161201": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "cve_161201_id",
+        "cve_161201_meta",
+        "cve_161201_desc",
+        "cve_161201_action"
+      ]
+    },
+    "cve_161201_id": {
+      "type": "Heading",
+      "props": {
+        "text": "GHSA-q7pr-3hx6-cgc4 (CVE-2026-161201) — smallvec (crates.io)",
+        "level": "h3"
+      }
+    },
+    "cve_161201_meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "cve_161201_type",
+        "cve_161201_fix"
+      ]
+    },
+    "cve_161201_type": {
+      "type": "Badge",
+      "props": {
+        "text": "use-after-free",
+        "variant": "secondary"
+      }
+    },
+    "cve_161201_fix": {
+      "type": "Badge",
+      "props": {
+        "text": "no stable fix (2.0.0-rc.1 only)",
+        "variant": "warning"
+      }
+    },
+    "cve_161201_desc": {
+      "type": "Text",
+      "props": {
+        "text": "Safe Cow::Owned conversion leaves SmallVec owning freed memory. Stable patch not yet released.",
+        "variant": "body"
+      }
+    },
+    "cve_161201_action": {
+      "type": "Alert",
+      "props": {
+        "message": "track smallvec 2.0.0 stable; audit Cargo workspace for direct smallvec users.",
+        "type": "info"
+      }
+    }
+  }
+}
