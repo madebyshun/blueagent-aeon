@@ -1,15 +1,16 @@
-*Morning Brief — 2026-12-30*
+*Morning Brief — 2026-12-31*
 
 *Focus today*
-1. Security patches — why now: Node.js 26 V8 PoC public Dec 29; vm2/pnpm CVSS 10.0 Day 4 unpatched
-2. xAI API credits — why now: Day 22 of 403s; narrative-tracker WebSearch fallback every run
-3. background: Q1 2027 priority reset — year closes tomorrow; STRK L1 roadmap locked; Base MCP/AI-wallet rising
+1. Q1 2027 memory reset — why now: last day of 2026; stale priorities misdirect Q1 from day one
+2. Node.js 26 CVE-2026-143945 (CVSS 9.8) patch — why now: public PoC 3 days old, exploitation window grows
+3. xAI credits (Day 23 of 403s) — why now: year-end is the natural moment to fix or swap before Q1
 
 *Since yesterday*
-- STRK: vote closed ~91% approval; buy-the-news +11.1% confirmed; binary cleared
-- VVV: not in Dec 29 movers; front-run call dropped; back to WATCH
-- MAGMA: Day 3 flush confirmed (+191.8% → 1h −15%); SKYAI pattern replayed exactly
-- vm2 + pnpm: Day 4 unpatched (flagged Dec 27 — still open)
+- STRK +21.5%/7d post-vote [BREAKOUT] RIDE confirmed Day 2
+- ZEC $1.14B vol +35.3%/7d [MAJOR] RIDE; ECC governance dispute still unpriced overhang
+- BTC ~$48.4K YTD −45% (worst since 2022); Fear & Greed = 10 Extreme Fear
+- 8 fresh KEV Dec 30 (Trellix ×3 + PaperCut ×4 + VMware ×1) — busiest single-day since Dec 28
+- TAO −11.4% $321M vol — Bittensor RIDE demoted to WATCH
 
 *Running today*
 - github-monitor @ 09:00 UTC

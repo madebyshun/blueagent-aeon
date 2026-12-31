@@ -1,0 +1,402 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Morning Brief — 2026-12-31"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "section-focus",
+        "separator-1",
+        "section-yesterday",
+        "separator-2",
+        "section-running"
+      ]
+    },
+    "section-focus": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-focus",
+        "focus-item-1",
+        "focus-item-2",
+        "focus-item-3"
+      ]
+    },
+    "heading-focus": {
+      "type": "Heading",
+      "props": {
+        "text": "Focus today",
+        "level": "h2"
+      }
+    },
+    "focus-item-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-focus-1-title",
+        "text-focus-1-reason"
+      ]
+    },
+    "text-focus-1-title": {
+      "type": "Text",
+      "props": {
+        "text": "1. Q1 2027 memory reset",
+        "variant": "lead"
+      }
+    },
+    "text-focus-1-reason": {
+      "type": "Text",
+      "props": {
+        "text": "why now: last day of 2026; stale priorities misdirect Q1 from day one",
+        "variant": "caption"
+      }
+    },
+    "focus-item-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-focus-2-title",
+        "text-focus-2-reason"
+      ]
+    },
+    "text-focus-2-title": {
+      "type": "Text",
+      "props": {
+        "text": "2. Node.js 26 CVE-2026-143945 (CVSS 9.8) patch",
+        "variant": "lead"
+      }
+    },
+    "text-focus-2-reason": {
+      "type": "Text",
+      "props": {
+        "text": "why now: public PoC 3 days old, exploitation window grows",
+        "variant": "caption"
+      }
+    },
+    "focus-item-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-focus-3-title",
+        "text-focus-3-reason"
+      ]
+    },
+    "text-focus-3-title": {
+      "type": "Text",
+      "props": {
+        "text": "3. xAI credits (Day 23 of 403s)",
+        "variant": "lead"
+      }
+    },
+    "text-focus-3-reason": {
+      "type": "Text",
+      "props": {
+        "text": "why now: year-end is the natural moment to fix or swap before Q1",
+        "variant": "caption"
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-yesterday": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-yesterday",
+        "yesterday-strk",
+        "yesterday-zec",
+        "yesterday-btc",
+        "yesterday-kev",
+        "yesterday-tao"
+      ]
+    },
+    "heading-yesterday": {
+      "type": "Heading",
+      "props": {
+        "text": "Since yesterday",
+        "level": "h2"
+      }
+    },
+    "yesterday-strk": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stack-strk-header",
+        "text-strk-detail"
+      ]
+    },
+    "stack-strk-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat-strk",
+        "badge-breakout"
+      ]
+    },
+    "stat-strk": {
+      "type": "Stat",
+      "props": {
+        "label": "STRK (7d)",
+        "value": "+21.5%",
+        "trend": "up"
+      }
+    },
+    "badge-breakout": {
+      "type": "Badge",
+      "props": {
+        "text": "BREAKOUT",
+        "variant": "secondary"
+      }
+    },
+    "text-strk-detail": {
+      "type": "Text",
+      "props": {
+        "text": "RIDE confirmed Day 2",
+        "variant": "caption"
+      }
+    },
+    "yesterday-zec": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stack-zec-header",
+        "text-zec-detail"
+      ]
+    },
+    "stack-zec-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat-zec",
+        "badge-major"
+      ]
+    },
+    "stat-zec": {
+      "type": "Stat",
+      "props": {
+        "label": "ZEC volume (7d)",
+        "value": "$1.14B",
+        "delta": "+35.3%",
+        "trend": "up"
+      }
+    },
+    "badge-major": {
+      "type": "Badge",
+      "props": {
+        "text": "MAJOR",
+        "variant": "secondary"
+      }
+    },
+    "text-zec-detail": {
+      "type": "Text",
+      "props": {
+        "text": "RIDE; ECC governance dispute still unpriced overhang",
+        "variant": "caption"
+      }
+    },
+    "yesterday-btc": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stat-btc",
+        "text-btc-context",
+        "stat-fear-greed"
+      ]
+    },
+    "stat-btc": {
+      "type": "Stat",
+      "props": {
+        "label": "BTC",
+        "value": "~$48.4K",
+        "delta": "−45% YTD",
+        "trend": "down"
+      }
+    },
+    "text-btc-context": {
+      "type": "Text",
+      "props": {
+        "text": "worst since 2022",
+        "variant": "caption"
+      }
+    },
+    "stat-fear-greed": {
+      "type": "Stat",
+      "props": {
+        "label": "Fear & Greed",
+        "value": "10",
+        "delta": "Extreme Fear"
+      }
+    },
+    "yesterday-kev": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-kev-title",
+        "text-kev-breakdown"
+      ]
+    },
+    "text-kev-title": {
+      "type": "Text",
+      "props": {
+        "text": "8 fresh KEV Dec 30 — busiest single-day since Dec 28",
+        "variant": "lead"
+      }
+    },
+    "text-kev-breakdown": {
+      "type": "Text",
+      "props": {
+        "text": "Trellix ×3 + PaperCut ×4 + VMware ×1",
+        "variant": "caption"
+      }
+    },
+    "yesterday-tao": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stack-tao-stat",
+        "text-tao-detail"
+      ]
+    },
+    "stack-tao-stat": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat-tao",
+        "badge-watch"
+      ]
+    },
+    "stat-tao": {
+      "type": "Stat",
+      "props": {
+        "label": "TAO",
+        "value": "−11.4%",
+        "delta": "$321M vol",
+        "trend": "down"
+      }
+    },
+    "badge-watch": {
+      "type": "Badge",
+      "props": {
+        "text": "WATCH",
+        "variant": "outline"
+      }
+    },
+    "text-tao-detail": {
+      "type": "Text",
+      "props": {
+        "text": "Bittensor RIDE demoted to WATCH",
+        "variant": "caption"
+      }
+    },
+    "separator-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-running": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-running",
+        "task-1",
+        "task-2",
+        "task-3",
+        "task-4"
+      ]
+    },
+    "heading-running": {
+      "type": "Heading",
+      "props": {
+        "text": "Running today",
+        "level": "h2"
+      }
+    },
+    "task-1": {
+      "type": "Text",
+      "props": {
+        "text": "github-monitor @ 09:00 UTC",
+        "variant": "body"
+      }
+    },
+    "task-2": {
+      "type": "Text",
+      "props": {
+        "text": "token-movers @ 12:00 UTC",
+        "variant": "body"
+      }
+    },
+    "task-3": {
+      "type": "Text",
+      "props": {
+        "text": "token-pick @ 12:00 UTC",
+        "variant": "body"
+      }
+    },
+    "task-4": {
+      "type": "Text",
+      "props": {
+        "text": "narrative-tracker @ 13:30 UTC",
+        "variant": "body"
+      }
+    }
+  }
+}
