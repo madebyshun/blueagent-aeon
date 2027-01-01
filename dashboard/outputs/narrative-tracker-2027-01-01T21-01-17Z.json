@@ -1,0 +1,844 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Narrative Tracker — 2027-01-01"
+      },
+      "children": [
+        "heading-transitions",
+        "sep1",
+        "section-transitions",
+        "sep2",
+        "heading-reflexivity",
+        "section-reflexivity",
+        "sep3",
+        "heading-positions",
+        "section-positions",
+        "sep4",
+        "heading-map",
+        "section-map"
+      ]
+    },
+    "heading-transitions": {
+      "type": "Heading",
+      "props": {
+        "text": "TRANSITIONS",
+        "level": "h2"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {}
+    },
+    "section-transitions": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "trans-1",
+        "trans-2",
+        "trans-3",
+        "trans-4",
+        "trans-5",
+        "trans-6"
+      ]
+    },
+    "trans-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "trans-1-badges",
+        "trans-1-text"
+      ]
+    },
+    "trans-1-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-promoted-1",
+        "badge-ai-privacy"
+      ]
+    },
+    "badge-promoted-1": {
+      "type": "Badge",
+      "props": {
+        "text": "PROMOTED",
+        "variant": "secondary"
+      }
+    },
+    "badge-ai-privacy": {
+      "type": "Badge",
+      "props": {
+        "text": "AI × Privacy Infra (VVV)",
+        "variant": "outline"
+      }
+    },
+    "trans-1-text": {
+      "type": "Text",
+      "props": {
+        "text": "Emerging → Rising — VVV +10.0% in Jan 1 winners after 4 consecutive trending days; FRONT-RUN threshold explicitly crossed per token-movers; Base-native, emissions halving March 2027",
+        "variant": "body"
+      }
+    },
+    "trans-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "trans-2-badges",
+        "trans-2-text"
+      ]
+    },
+    "trans-2-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-promoted-2",
+        "badge-pq-zk"
+      ]
+    },
+    "badge-promoted-2": {
+      "type": "Badge",
+      "props": {
+        "text": "PROMOTED",
+        "variant": "secondary"
+      }
+    },
+    "badge-pq-zk": {
+      "type": "Badge",
+      "props": {
+        "text": "Post-Quantum / ZK Infra",
+        "variant": "outline"
+      }
+    },
+    "trans-2-text": {
+      "type": "Text",
+      "props": {
+        "text": "Rising → Peak — now multi-chain: Bitcoin devs committed to draft proposals by end of January, Ethereum Glamsterdam targets January 2027, SOL/NEAR Q1 upgrades, ZEC Bonsai mainnet ongoing; sector expanded beyond STRK/NEAR to all major chains",
+        "variant": "body"
+      }
+    },
+    "trans-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "trans-3-badges",
+        "trans-3-text"
+      ]
+    },
+    "trans-3-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-promoted-3",
+        "badge-stablecoins-rwa"
+      ]
+    },
+    "badge-promoted-3": {
+      "type": "Badge",
+      "props": {
+        "text": "PROMOTED",
+        "variant": "secondary"
+      }
+    },
+    "badge-stablecoins-rwa": {
+      "type": "Badge",
+      "props": {
+        "text": "Stablecoins / RWA",
+        "variant": "outline"
+      }
+    },
+    "trans-3-text": {
+      "type": "Text",
+      "props": {
+        "text": "Fading/FADE → Emerging/WATCH — GENIUS Act implementing rule effective January 18; headwind flips to concrete regulatory resolution catalyst in 17 days",
+        "variant": "body"
+      }
+    },
+    "trans-4": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "trans-4-badges",
+        "trans-4-text"
+      ]
+    },
+    "trans-4-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-demoted",
+        "badge-decai-bittensor"
+      ]
+    },
+    "badge-demoted": {
+      "type": "Badge",
+      "props": {
+        "text": "DEMOTED",
+        "variant": "destructive"
+      }
+    },
+    "badge-decai-bittensor": {
+      "type": "Badge",
+      "props": {
+        "text": "Decentralized AI / Bittensor Subnets",
+        "variant": "outline"
+      }
+    },
+    "trans-4-text": {
+      "type": "Text",
+      "props": {
+        "text": "WATCH → FADE — TAO [TRENDING+DOWN] Day 3 consecutive; derisking entrenched even on a broad-green New Year day (+80% green, TAO still selling)",
+        "variant": "body"
+      }
+    },
+    "trans-5": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "trans-5-badges",
+        "trans-5-text"
+      ]
+    },
+    "trans-5-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-new",
+        "badge-eth-glamsterdam"
+      ]
+    },
+    "badge-new": {
+      "type": "Badge",
+      "props": {
+        "text": "NEW",
+        "variant": "secondary"
+      }
+    },
+    "badge-eth-glamsterdam": {
+      "type": "Badge",
+      "props": {
+        "text": "Ethereum Glamsterdam / ETH Upgrade Cycle",
+        "variant": "outline"
+      }
+    },
+    "trans-5-text": {
+      "type": "Text",
+      "props": {
+        "text": "Glamsterdam confirmed for January 2027; multi-chain quantum-resistance narrative expanding; BTC developer proposals due end-of-month",
+        "variant": "body"
+      }
+    },
+    "trans-6": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "trans-6-badges",
+        "trans-6-text"
+      ]
+    },
+    "trans-6-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-velocity-cool",
+        "badge-zec-res"
+      ]
+    },
+    "badge-velocity-cool": {
+      "type": "Badge",
+      "props": {
+        "text": "VELOCITY COOL",
+        "variant": "outline"
+      }
+    },
+    "badge-zec-res": {
+      "type": "Badge",
+      "props": {
+        "text": "ZEC Resurrection",
+        "variant": "outline"
+      }
+    },
+    "trans-6-text": {
+      "type": "Text",
+      "props": {
+        "text": "off Jan 1 top-winners; velocity ↑ → →; RIDE maintained but not adding here",
+        "variant": "body"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {}
+    },
+    "heading-reflexivity": {
+      "type": "Heading",
+      "props": {
+        "text": "REFLEXIVITY ALERT",
+        "level": "h2"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {}
+    },
+    "section-reflexivity": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "alert-vvv",
+        "alert-magma-ban"
+      ]
+    },
+    "alert-vvv": {
+      "type": "Alert",
+      "props": {
+        "title": "VVV +10% Day 4",
+        "message": "4 trending days with no announcement; attention driving price ahead of March 2027 halving; classic FRONT-RUN setup but fully narrative-driven, no fresh catalyst",
+        "type": "warning"
+      }
+    },
+    "alert-magma-ban": {
+      "type": "Alert",
+      "props": {
+        "title": "MAGMA +33.3% + BAN +40.8%",
+        "message": "dead-cat bounce (MAGMA) + new pump cycle (BAN); retail chasing off -54% flush while next pump already running; DO NOT CHASE either",
+        "type": "warning"
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {}
+    },
+    "heading-positions": {
+      "type": "Heading",
+      "props": {
+        "text": "POSITIONS",
+        "level": "h2"
+      }
+    },
+    "section-positions": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "pos-1",
+        "pos-2",
+        "pos-3",
+        "pos-4",
+        "pos-5",
+        "pos-6",
+        "pos-7",
+        "pos-8"
+      ]
+    },
+    "pos-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-1-header",
+        "pos-1-text"
+      ]
+    },
+    "pos-1-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-frontrun",
+        "badge-pos1-name"
+      ]
+    },
+    "badge-frontrun": {
+      "type": "Badge",
+      "props": {
+        "text": "FRONT-RUN",
+        "variant": "secondary"
+      }
+    },
+    "badge-pos1-name": {
+      "type": "Badge",
+      "props": {
+        "text": "AI × Privacy Infra VVV",
+        "variant": "outline"
+      }
+    },
+    "pos-1-text": {
+      "type": "Text",
+      "props": {
+        "text": "mindshare 4 ↑↑, Bull — @VeniceAI Base-native + Day4 trending → winners — bear: no catalyst yet, attention-only move — link: Jan 1 token-movers",
+        "variant": "body"
+      }
+    },
+    "pos-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-2-header",
+        "pos-2-text"
+      ]
+    },
+    "pos-2-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-ride-1",
+        "badge-pos2-name"
+      ]
+    },
+    "badge-ride-1": {
+      "type": "Badge",
+      "props": {
+        "text": "RIDE",
+        "variant": "secondary"
+      }
+    },
+    "badge-pos2-name": {
+      "type": "Badge",
+      "props": {
+        "text": "Post-Quantum / ZK Infra",
+        "variant": "outline"
+      }
+    },
+    "pos-2-text": {
+      "type": "Text",
+      "props": {
+        "text": "5 ↑↑, Bull — @starknet + BTC devs + ETH Glamsterdam + NEAR — bear: all chains simultaneously = peak framing risk, no coordinated flush catalyst yet",
+        "variant": "body"
+      }
+    },
+    "pos-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-3-header",
+        "pos-3-text"
+      ]
+    },
+    "pos-3-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-ride-2",
+        "badge-pos3-name"
+      ]
+    },
+    "badge-ride-2": {
+      "type": "Badge",
+      "props": {
+        "text": "RIDE",
+        "variant": "secondary"
+      }
+    },
+    "badge-pos3-name": {
+      "type": "Badge",
+      "props": {
+        "text": "AI Infra > Agent Token Rotation",
+        "variant": "outline"
+      }
+    },
+    "pos-3-text": {
+      "type": "Text",
+      "props": {
+        "text": "4 ↑, Bull — NEAR +6.2% wins vs TAO losing = rotation confirmed — bear: broad green Jan 1 may be noise, not signal",
+        "variant": "body"
+      }
+    },
+    "pos-4": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-4-header",
+        "pos-4-text"
+      ]
+    },
+    "pos-4-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-ride-3",
+        "badge-pos4-name"
+      ]
+    },
+    "badge-ride-3": {
+      "type": "Badge",
+      "props": {
+        "text": "RIDE",
+        "variant": "secondary"
+      }
+    },
+    "badge-pos4-name": {
+      "type": "Badge",
+      "props": {
+        "text": "Real DeFi Yield / Protocol Buybacks",
+        "variant": "outline"
+      }
+    },
+    "pos-4-text": {
+      "type": "Text",
+      "props": {
+        "text": "5 →, Bull — CAP V2 imminent — bear: post-Peak consolidation; hold for Jan catalyst",
+        "variant": "body"
+      }
+    },
+    "pos-5": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-5-header",
+        "pos-5-text"
+      ]
+    },
+    "pos-5-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-watch-1",
+        "badge-pos5-name"
+      ]
+    },
+    "badge-watch-1": {
+      "type": "Badge",
+      "props": {
+        "text": "WATCH",
+        "variant": "outline"
+      }
+    },
+    "badge-pos5-name": {
+      "type": "Badge",
+      "props": {
+        "text": "Stablecoins / GENIUS Act",
+        "variant": "outline"
+      }
+    },
+    "pos-5-text": {
+      "type": "Text",
+      "props": {
+        "text": "3 ↑, Mixed — Jan 18 effective date is the call; no position until closer",
+        "variant": "body"
+      }
+    },
+    "pos-6": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-6-header",
+        "pos-6-text"
+      ]
+    },
+    "pos-6-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-watch-2",
+        "badge-pos6-name"
+      ]
+    },
+    "badge-watch-2": {
+      "type": "Badge",
+      "props": {
+        "text": "WATCH",
+        "variant": "outline"
+      }
+    },
+    "badge-pos6-name": {
+      "type": "Badge",
+      "props": {
+        "text": "Ethereum Glamsterdam",
+        "variant": "outline"
+      }
+    },
+    "pos-6-text": {
+      "type": "Text",
+      "props": {
+        "text": "2 ↑, Bull — Hoodi testnet Dec 15 passed; ETH-specific, not yet in price action",
+        "variant": "body"
+      }
+    },
+    "pos-7": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-7-header",
+        "pos-7-text"
+      ]
+    },
+    "pos-7-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-fade-1",
+        "badge-pos7-name"
+      ]
+    },
+    "badge-fade-1": {
+      "type": "Badge",
+      "props": {
+        "text": "FADE",
+        "variant": "destructive"
+      }
+    },
+    "badge-pos7-name": {
+      "type": "Badge",
+      "props": {
+        "text": "Decentralized AI / Bittensor Subnets",
+        "variant": "outline"
+      }
+    },
+    "pos-7-text": {
+      "type": "Text",
+      "props": {
+        "text": "2 ↓↓, Bear — TAO 3-day trend; media 'Bittensor leads AI sector' is now a sell signal",
+        "variant": "body"
+      }
+    },
+    "pos-8": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pos-8-header",
+        "pos-8-text"
+      ]
+    },
+    "pos-8-header": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-fade-2",
+        "badge-pos8-name"
+      ]
+    },
+    "badge-fade-2": {
+      "type": "Badge",
+      "props": {
+        "text": "FADE",
+        "variant": "destructive"
+      }
+    },
+    "badge-pos8-name": {
+      "type": "Badge",
+      "props": {
+        "text": "AI Token Economics / Micro-Cap Pumps",
+        "variant": "outline"
+      }
+    },
+    "pos-8-text": {
+      "type": "Text",
+      "props": {
+        "text": "4 ↑, Bear — MAGMA dead-cat + BAN new pump = cycle repeating; structural FADE",
+        "variant": "body"
+      }
+    },
+    "heading-map": {
+      "type": "Heading",
+      "props": {
+        "text": "MAP",
+        "level": "h2"
+      }
+    },
+    "section-map": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "map-peak",
+        "map-rising",
+        "map-emerging",
+        "map-fading"
+      ]
+    },
+    "map-peak": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-peak",
+        "text-peak"
+      ]
+    },
+    "heading-peak": {
+      "type": "Heading",
+      "props": {
+        "text": "Peak",
+        "level": "h3"
+      }
+    },
+    "text-peak": {
+      "type": "Text",
+      "props": {
+        "text": "Post-Quantum / ZK Infra, Real DeFi Yield / Protocol Buybacks",
+        "variant": "body"
+      }
+    },
+    "map-rising": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-rising",
+        "text-rising"
+      ]
+    },
+    "heading-rising": {
+      "type": "Heading",
+      "props": {
+        "text": "Rising",
+        "level": "h3"
+      }
+    },
+    "text-rising": {
+      "type": "Text",
+      "props": {
+        "text": "AI × Privacy Infra (VVV), AI Infra > Agent Token Rotation, ZEC Resurrection, Base MCP / AI-wallet-DeFi",
+        "variant": "body"
+      }
+    },
+    "map-emerging": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-emerging",
+        "text-emerging"
+      ]
+    },
+    "heading-emerging": {
+      "type": "Heading",
+      "props": {
+        "text": "Emerging",
+        "level": "h3"
+      }
+    },
+    "text-emerging": {
+      "type": "Text",
+      "props": {
+        "text": "Stablecoins / GENIUS Act, Ethereum Glamsterdam, AI Agent Security / Rogue Agents",
+        "variant": "body"
+      }
+    },
+    "map-fading": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-fading",
+        "text-fading"
+      ]
+    },
+    "heading-fading": {
+      "type": "Heading",
+      "props": {
+        "text": "Fading",
+        "level": "h3"
+      }
+    },
+    "text-fading": {
+      "type": "Text",
+      "props": {
+        "text": "Agentic Trading / AI Micropayments (token layer), Decentralized AI / Bittensor Subnets, AI Token Economics Compression",
+        "variant": "body"
+      }
+    }
+  }
+}
