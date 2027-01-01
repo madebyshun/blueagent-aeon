@@ -1,21 +1,32 @@
-*GitHub Trending — 2026-12-31*
+*GitHub Trending — 2027-01-01*
 
-*Top pick* — [bytedance/deer-flow](https://github.com/bytedance/deer-flow)
-ByteDance's production multi-step research agent goes open-source — ships sandboxed code execution and built-in subagent coordination on a slow year-end day.
+*Top pick* — [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet)
+Jumped from 22★ to 313★ in one day — clearest signal something just shipped or hit HN for this Temporal-style durable workflow engine for AI agents.
 
 *AI/ML*
-• [bytedance/deer-flow](https://github.com/bytedance/deer-flow) — ★ 403 today (88K total) · Python · [ACCELERATING]
-ByteDance's open-source multi-step research agent ships with sandboxed execution and subagent coordination — closest open alternative to Manus.
+• [unslothai/unsloth](https://github.com/unslothai/unsloth) — ★ 244 today (86.5K total) · Python · [ACCELERATING]
+Fine-tunes Llama and Mistral 2–5× faster than HuggingFace with 80% less GPU memory; no code changes required.
 
-• [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) — ★ 208 today (28K total) · Python · [RETURNING]
-Packs vision, speech, and tool actions into one small model — practical on-device multimodal reasoning without cloud dependency.
+• [huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech) — ★ 225 today (14.6K total) · Python · [RETURNING]
+Chains open-source STT + LLM + TTS into a real-time local voice agent pipeline — fully offline alternative to GPT-4o voice.
+
+• [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) — ★ 153 today (5.6K total) · Python · [RETURNING]
+NVIDIA's official framework for grading AI agent skill quality — ships security scanning and CI templates alongside correctness gates.
+
+*Infra*
+• [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) — ★ 313 today (9.0K total) · Go · [RETURNING]
+Durable workflow orchestration for AI-agent background tasks — went from 22★ to 313★ today; something just shipped or surfaced.
 
 *Devtools*
-• [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) — ★ 178 today (56K total) · TypeScript · [ACCELERATING]
-Runs live exploits against your app to confirm vulns — eliminates false-positive scanner noise with real exploit proof.
+• [t8y2/motty](https://github.com/t8y2/motty) — ★ 160 today (6.8K total) · Go · [ACCELERATING]
+SSH, SFTP, VNC/RDP, port forwarding, and an MCP-native AI assistant merged into one Go binary.
 
-• [soxoj/maigret](https://github.com/soxoj/maigret) — ★ 134 today (43K total) · Python · [RETURNING]
-Maps a username across 30K+ websites into a full person profile — most comprehensive open-source OSINT people-finder available.
+*Web/Apps*
+• [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird) — ★ 168 today (73.5K total) · Rust · [RETURNING]
+The only browser not derived from WebKit, Blink, or Gecko — built entirely from scratch, no shared lineage.
+
+• [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) — ★ 374 today (56.4K total) · JavaScript · [ACCELERATING]
+Copy-paste animated React components with no heavy deps — fills the gap between plain CSS and Framer Motion.
 
 ---
-sources: trending=ok · gh_api=ok · kept 4/11
+sources: trending=ok · gh_api=ok · kept 7/15
