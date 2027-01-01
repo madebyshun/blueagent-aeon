@@ -1,8 +1,7 @@
-`memory/on-chain-watches.yml` does not exist, so there are no DeFi positions to monitor. Logged `DEFI_MONITOR_OK` to today's log and ended cleanly.
-
 ## Summary
 
-- **Checked**: `memory/on-chain-watches.yml` — file not found, no DeFi positions configured.
-- **Action**: Skipped all pool/contract queries per skill instructions.
-- **Logged**: `DEFI_MONITOR_OK` appended to `memory/logs/2026-12-31.md`.
-- **Follow-up**: To activate this skill, create `memory/on-chain-watches.yml` with wallet/pool/contract entries as shown in the skill's config template.
+- **`memory/on-chain-watches.yml` not found** — no DeFi positions are configured for this agent.
+- Per skill instructions, logged `DEFI_MONITOR_OK` to `memory/logs/2027-01-01.md` and ended.
+- No on-chain queries were made; no notifications sent.
+
+To use this skill, create `memory/on-chain-watches.yml` with wallet/pool/contract entries as shown in the skill's config example.
