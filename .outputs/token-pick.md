@@ -1,11 +1,9 @@
-*Daily Pick — 2026-12-31*
+*Daily Pick — 2027-01-01*
 
-*Token: ZEC*  [HIGH]  signal 9/10
-Price: $1,024.86 (+8.71% 24h / +31.44% 7d) | mcap $17.5B | vol $1.27B (vol/mcap 0.07)
-Score breakdown: [trending#3+2, RS vs BTC/ETH+2, both>5%+2, DexScreener confirmed+1, 24h>0+1, 7d>0+1] = 9/10
-Catalyst: Bonsai quantum-resistant upgrade (testnet Dec 11, mainnet underway); Anthropic's 222 cryptography notes (GitHub Dec 23) named Zcash — amplified attention in thin year-end markets
-Risk: EU Article 79 targets anonymity-enhancing coins on regulated European platforms — real delisting pressure; holiday-thin liquidity means January reopen likely brings rebalancing and profit-taking
-Vs recent picks: first ZEC pick
+*Token: PUMP*  [HIGH]  signal 8/10
+Price: $0.00376 (+4.2% 24h / +22.0% 7d) | mcap $1.3B | vol $138.9M (vol/mcap 0.11)
+Score breakdown: [trending+2, vol/mcap+2, RS vs BTC/ETH+2, positive24h+1, positive7d+1] = 8/10
+Catalyst: 198% surge in Polymarket integration volume (CoinGecko insight) + ongoing platform revenue buyback program burning supply; Q1 meme coin volume historically rebounds after Dec lows
+Risk: No confirmed Jan 2027-specific event — momentum is structural not event-driven; OKX/CoinGecko price divergence suggests thin cross-exchange liquidity; token is directly leveraged to Solana meme coin sentiment which can reverse sharply
 
-sources: cg=ok, dex=ok, poly=ok
-not financial advice — pattern-matching only
+*Market: Israel

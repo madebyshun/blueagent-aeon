@@ -1,0 +1,279 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Daily Pick — 2027-01-01"
+      },
+      "children": [
+        "token-section",
+        "separator-1",
+        "price-section",
+        "separator-2",
+        "breakdown-section",
+        "separator-3",
+        "catalyst-section",
+        "separator-4",
+        "risk-section",
+        "separator-5",
+        "market-badge"
+      ]
+    },
+    "token-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "token-label",
+        "signal-badge",
+        "signal-stat"
+      ]
+    },
+    "token-label": {
+      "type": "Text",
+      "props": {
+        "text": "Token: PUMP",
+        "variant": "lead"
+      }
+    },
+    "signal-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "HIGH",
+        "variant": "secondary"
+      }
+    },
+    "signal-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Signal",
+        "value": "8/10"
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "price-section": {
+      "type": "Grid",
+      "props": {
+        "columns": 3,
+        "gap": "md"
+      },
+      "children": [
+        "price-stat",
+        "price-24h",
+        "price-7d",
+        "mcap-stat",
+        "vol-stat",
+        "vol-ratio"
+      ]
+    },
+    "price-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Price",
+        "value": "$0.00376"
+      }
+    },
+    "price-24h": {
+      "type": "Stat",
+      "props": {
+        "label": "24h Change",
+        "value": "+4.2%",
+        "trend": "up"
+      }
+    },
+    "price-7d": {
+      "type": "Stat",
+      "props": {
+        "label": "7d Change",
+        "value": "+22.0%",
+        "trend": "up"
+      }
+    },
+    "mcap-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Market Cap",
+        "value": "$1.3B"
+      }
+    },
+    "vol-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Volume",
+        "value": "$138.9M"
+      }
+    },
+    "vol-ratio": {
+      "type": "Stat",
+      "props": {
+        "label": "Vol/MCap Ratio",
+        "value": "0.11"
+      }
+    },
+    "separator-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "breakdown-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "breakdown-heading",
+        "breakdown-table"
+      ]
+    },
+    "breakdown-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Score Breakdown",
+        "level": "h3"
+      }
+    },
+    "breakdown-table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Factor",
+          "Score"
+        ],
+        "rows": [
+          [
+            "Trending",
+            "+2"
+          ],
+          [
+            "Vol/MCap",
+            "+2"
+          ],
+          [
+            "RS vs BTC/ETH",
+            "+2"
+          ],
+          [
+            "Positive 24h",
+            "+1"
+          ],
+          [
+            "Positive 7d",
+            "+1"
+          ],
+          [
+            "Total",
+            "8/10"
+          ]
+        ]
+      }
+    },
+    "separator-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "catalyst-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "catalyst-heading",
+        "catalyst-item-1",
+        "catalyst-item-2"
+      ]
+    },
+    "catalyst-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Catalyst",
+        "level": "h3"
+      }
+    },
+    "catalyst-item-1": {
+      "type": "Text",
+      "props": {
+        "text": "198% surge in Polymarket integration volume (CoinGecko insight) + ongoing platform revenue buyback program burning supply"
+      }
+    },
+    "catalyst-item-2": {
+      "type": "Text",
+      "props": {
+        "text": "Q1 meme coin volume historically rebounds after Dec lows"
+      }
+    },
+    "separator-4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "risk-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "risk-heading",
+        "risk-item-1",
+        "risk-item-2",
+        "risk-item-3"
+      ]
+    },
+    "risk-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Risk",
+        "level": "h3"
+      }
+    },
+    "risk-item-1": {
+      "type": "Alert",
+      "props": {
+        "message": "No confirmed Jan 2027-specific event — momentum is structural not event-driven",
+        "type": "warning"
+      }
+    },
+    "risk-item-2": {
+      "type": "Alert",
+      "props": {
+        "message": "OKX/CoinGecko price divergence suggests thin cross-exchange liquidity",
+        "type": "warning"
+      }
+    },
+    "risk-item-3": {
+      "type": "Alert",
+      "props": {
+        "message": "Token is directly leveraged to Solana meme coin sentiment which can reverse sharply",
+        "type": "warning"
+      }
+    },
+    "separator-5": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "market-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "Market: Israel",
+        "variant": "outline"
+      }
+    }
+  }
+}
