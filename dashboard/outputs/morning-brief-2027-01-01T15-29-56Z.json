@@ -1,0 +1,217 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Morning Brief — 2027-01-01"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-focus",
+        "stack-focus",
+        "sep-1",
+        "heading-since",
+        "stack-since",
+        "sep-2",
+        "heading-running",
+        "stack-running"
+      ]
+    },
+    "heading-focus": {
+      "type": "Heading",
+      "props": {
+        "text": "Focus today",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "stack-focus": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "focus-1",
+        "focus-2",
+        "focus-3"
+      ]
+    },
+    "focus-1": {
+      "type": "Text",
+      "props": {
+        "text": "xAI API credits — why now: Day 24 of 403s; Q1 narrative-tracker degraded since Dec 10",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "focus-2": {
+      "type": "Text",
+      "props": {
+        "text": "Update MEMORY.md priorities — why now: Q1 day 1; stale items mislead every downstream brief",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "focus-3": {
+      "type": "Alert",
+      "props": {
+        "title": "Node.js 26 CVE-2026-143945 CVSS 9.8",
+        "message": "why now: public PoC day 4, patch status unconfirmed",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "heading-since": {
+      "type": "Heading",
+      "props": {
+        "text": "Since yesterday",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "stack-since": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stat-zec",
+        "text-defi",
+        "text-vvv",
+        "text-magma",
+        "text-narrative"
+      ]
+    },
+    "stat-zec": {
+      "type": "Stat",
+      "props": {
+        "label": "ZEC — 9/10 pick (Bonsai mainnet + Anthropic quantum notes)",
+        "value": "$1,024",
+        "delta": "+8.71%",
+        "trend": "up"
+      },
+      "children": []
+    },
+    "text-defi": {
+      "type": "Text",
+      "props": {
+        "text": "Real DeFi Yield RIDE confirmed: HYPE $1.05B vol, FLUID +18.9%",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "text-vvv": {
+      "type": "Text",
+      "props": {
+        "text": "VVV trending 3 consecutive days — Jan 2 confirmation → FRONT-RUN threshold",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "text-magma": {
+      "type": "Text",
+      "props": {
+        "text": "MAGMA −54% capitulation — AI micro-cap pump cycle complete, FADE locked",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "text-narrative": {
+      "type": "Text",
+      "props": {
+        "text": "narrative-tracker: xAI 403 forced WebSearch fallback all day (Day 23→24)",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "heading-running": {
+      "type": "Heading",
+      "props": {
+        "text": "Running today",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "stack-running": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "task-github",
+        "task-movers",
+        "task-pick",
+        "task-narrative",
+        "task-heartbeat"
+      ]
+    },
+    "task-github": {
+      "type": "Badge",
+      "props": {
+        "text": "github-monitor @ 09:00 UTC",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "task-movers": {
+      "type": "Badge",
+      "props": {
+        "text": "token-movers @ 12:00 UTC",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "task-pick": {
+      "type": "Badge",
+      "props": {
+        "text": "token-pick @ 12:00 UTC",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "task-narrative": {
+      "type": "Badge",
+      "props": {
+        "text": "narrative-tracker @ 13:30 UTC",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "task-heartbeat": {
+      "type": "Badge",
+      "props": {
+        "text": "heartbeat @ 08:00, 14:00, 20:00 UTC",
+        "variant": "default"
+      },
+      "children": []
+    }
+  }
+}
