@@ -1,0 +1,611 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Security Digest — 2027-01-01"
+      },
+      "children": [
+        "verdict-section",
+        "patch-section",
+        "sep1",
+        "monitor-section"
+      ]
+    },
+    "verdict-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "verdict-text",
+        "verdict-badges"
+      ]
+    },
+    "verdict-text": {
+      "type": "Text",
+      "props": {
+        "text": "Verdict: 3 actively exploited, 0 to schedule, 3 to monitor.",
+        "variant": "lead"
+      }
+    },
+    "verdict-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-kev",
+        "badge-gh",
+        "badge-epss"
+      ]
+    },
+    "badge-kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV",
+        "variant": "destructive"
+      }
+    },
+    "badge-gh": {
+      "type": "Badge",
+      "props": {
+        "text": "GH Advisory",
+        "variant": "outline"
+      }
+    },
+    "badge-epss": {
+      "type": "Badge",
+      "props": {
+        "text": "EPSS",
+        "variant": "outline"
+      }
+    },
+    "patch-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "patch-heading",
+        "cve-1",
+        "cve-2",
+        "cve-3"
+      ]
+    },
+    "patch-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "PATCH TODAY",
+        "level": "h2"
+      }
+    },
+    "cve-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve1-link",
+        "cve1-product",
+        "cve1-meta",
+        "cve1-desc",
+        "cve1-status",
+        "cve1-action"
+      ]
+    },
+    "cve1-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-149566",
+        "href": "https://github.com/advisories/GHSA-r8xh-6mq3-gv66"
+      }
+    },
+    "cve1-product": {
+      "type": "Badge",
+      "props": {
+        "text": "VMware vCenter",
+        "variant": "secondary"
+      }
+    },
+    "cve1-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "cve1-scores",
+        "cve1-kev"
+      ]
+    },
+    "cve1-scores": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "cve1-epss",
+        "cve1-cvss"
+      ]
+    },
+    "cve1-epss": {
+      "type": "Stat",
+      "props": {
+        "label": "EPSS",
+        "value": "0.045"
+      }
+    },
+    "cve1-cvss": {
+      "type": "Stat",
+      "props": {
+        "label": "CVSS",
+        "value": "7.2"
+      }
+    },
+    "cve1-kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV added 2026-12-30",
+        "variant": "destructive"
+      }
+    },
+    "cve1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Authenticated admin injects OS commands via sendmail workflow; code runs on vCenter host. Actively exploited per CISA.",
+        "variant": "body"
+      }
+    },
+    "cve1-status": {
+      "type": "Alert",
+      "props": {
+        "title": "Due: 2027-01-02",
+        "type": "warning"
+      }
+    },
+    "cve1-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ patch vCenter to ≥9.1.2.0100 or ≥8.0 U3n and redeploy.",
+        "variant": "muted"
+      }
+    },
+    "cve-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve2-link",
+        "cve2-product",
+        "cve2-meta",
+        "cve2-desc",
+        "cve2-status",
+        "cve2-action"
+      ]
+    },
+    "cve2-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-160619",
+        "href": "https://github.com/advisories/GHSA-pwc6-rh3c-5mx7"
+      }
+    },
+    "cve2-product": {
+      "type": "Badge",
+      "props": {
+        "text": "PaperCut MF",
+        "variant": "secondary"
+      }
+    },
+    "cve2-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "cve2-scores",
+        "cve2-kev"
+      ]
+    },
+    "cve2-scores": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "cve2-epss",
+        "cve2-cvss"
+      ]
+    },
+    "cve2-epss": {
+      "type": "Stat",
+      "props": {
+        "label": "EPSS",
+        "value": "0.039"
+      }
+    },
+    "cve2-cvss": {
+      "type": "Stat",
+      "props": {
+        "label": "CVSS",
+        "value": "9.8"
+      }
+    },
+    "cve2-kev": {
+      "type": "Badge",
+      "props": {
+        "text": "KEV added 2026-12-30",
+        "variant": "destructive"
+      }
+    },
+    "cve2-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Deserialization of crafted file in accessible path → unauthenticated RCE with Application Server privileges. Actively exploited per CISA.",
+        "variant": "body"
+      }
+    },
+    "cve2-status": {
+      "type": "Alert",
+      "props": {
+        "title": "Due: 2027-01-02",
+        "type": "warning"
+      }
+    },
+    "cve2-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ apply PaperCut MF security patch per vendor bulletin and redeploy.",
+        "variant": "muted"
+      }
+    },
+    "cve-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "cve3-link",
+        "cve3-product",
+        "cve3-meta",
+        "cve3-desc",
+        "cve3-action"
+      ]
+    },
+    "cve3-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "CVE-2026-143945",
+        "href": "https://github.com/advisories/GHSA-x786-6gw9-p85p"
+      }
+    },
+    "cve3-product": {
+      "type": "Badge",
+      "props": {
+        "text": "node (npm)",
+        "variant": "secondary"
+      }
+    },
+    "cve3-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "cve3-scores",
+        "cve3-poc"
+      ]
+    },
+    "cve3-scores": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "cve3-epss",
+        "cve3-cvss"
+      ]
+    },
+    "cve3-epss": {
+      "type": "Stat",
+      "props": {
+        "label": "EPSS",
+        "value": "0.18"
+      }
+    },
+    "cve3-cvss": {
+      "type": "Stat",
+      "props": {
+        "label": "CVSS",
+        "value": "9.8"
+      }
+    },
+    "cve3-poc": {
+      "type": "Badge",
+      "props": {
+        "text": "public PoC (day 5)",
+        "variant": "destructive"
+      }
+    },
+    "cve3-desc": {
+      "type": "Text",
+      "props": {
+        "text": "V8 JSON parser use-after-free in Node.js 26.x. Malformed JSON.parse() input corrupts process memory → unauthenticated RCE. Public PoC available (day 5). Fix exists.",
+        "variant": "body"
+      }
+    },
+    "cve3-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ upgrade node to ≥26.15.1 and redeploy.",
+        "variant": "muted"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "monitor-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "monitor-heading",
+        "mon-1",
+        "mon-2",
+        "mon-3"
+      ]
+    },
+    "monitor-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "MONITOR",
+        "level": "h2"
+      }
+    },
+    "mon-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "mon1-link",
+        "mon1-product",
+        "mon1-scores",
+        "mon1-desc",
+        "mon1-status",
+        "mon1-action"
+      ]
+    },
+    "mon1-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "GHSA-fqqw-8w82-9whr",
+        "href": "https://github.com/advisories/GHSA-fqqw-8w82-9whr"
+      }
+    },
+    "mon1-product": {
+      "type": "Badge",
+      "props": {
+        "text": "html-minifier-terser/html-minifier (npm)",
+        "variant": "secondary"
+      }
+    },
+    "mon1-scores": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "mon1-cvss",
+        "mon1-epss"
+      ]
+    },
+    "mon1-cvss": {
+      "type": "Stat",
+      "props": {
+        "label": "CVSS",
+        "value": "8.1"
+      }
+    },
+    "mon1-epss": {
+      "type": "Stat",
+      "props": {
+        "label": "EPSS",
+        "value": "0.012"
+      }
+    },
+    "mon1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Template injection via escaped delimiters decoded by minifier. All current versions across html-minifier/html-minifier-next/html-minifier-terser affected.",
+        "variant": "body"
+      }
+    },
+    "mon1-status": {
+      "type": "Alert",
+      "props": {
+        "message": "No fix yet",
+        "type": "warning"
+      }
+    },
+    "mon1-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ track GHSA-fqqw-8w82-9whr; block untrusted HTML from these minifiers; no patch released.",
+        "variant": "muted"
+      }
+    },
+    "mon-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "mon2-link",
+        "mon2-product",
+        "mon2-scores",
+        "mon2-desc",
+        "mon2-status",
+        "mon2-action"
+      ]
+    },
+    "mon2-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "GHSA-ff83-cvp9-h5h3",
+        "href": "https://github.com/advisories/GHSA-ff83-cvp9-h5h3"
+      }
+    },
+    "mon2-product": {
+      "type": "Badge",
+      "props": {
+        "text": "vite-plus (npm)",
+        "variant": "secondary"
+      }
+    },
+    "mon2-scores": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "mon2-cvss",
+        "mon2-epss"
+      ]
+    },
+    "mon2-cvss": {
+      "type": "Stat",
+      "props": {
+        "label": "CVSS",
+        "value": "7.8"
+      }
+    },
+    "mon2-epss": {
+      "type": "Stat",
+      "props": {
+        "label": "EPSS",
+        "value": "0.002"
+      }
+    },
+    "mon2-desc": {
+      "type": "Text",
+      "props": {
+        "text": "Repo .npmrc plants a shared pnpm binary loaded by vite-plus shim and downstream projects → supply-chain code execution on dev machines.",
+        "variant": "body"
+      }
+    },
+    "mon2-status": {
+      "type": "Alert",
+      "props": {
+        "message": "No fix yet",
+        "type": "warning"
+      }
+    },
+    "mon2-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ track GHSA-ff83-cvp9-h5h3; avoid untrusted vite-plus-powered repos; no patch yet.",
+        "variant": "muted"
+      }
+    },
+    "mon-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "mon3-link",
+        "mon3-product",
+        "mon3-scores",
+        "mon3-desc",
+        "mon3-status",
+        "mon3-action"
+      ]
+    },
+    "mon3-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "GHSA-g8jf-9mcc-x4f2",
+        "href": "https://github.com/advisories/GHSA-g8jf-9mcc-x4f2"
+      }
+    },
+    "mon3-product": {
+      "type": "Badge",
+      "props": {
+        "text": "kamal-proxy (Go)",
+        "variant": "secondary"
+      }
+    },
+    "mon3-scores": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "mon3-cvss",
+        "mon3-epss"
+      ]
+    },
+    "mon3-cvss": {
+      "type": "Stat",
+      "props": {
+        "label": "CVSS",
+        "value": "7.5"
+      }
+    },
+    "mon3-epss": {
+      "type": "Stat",
+      "props": {
+        "label": "EPSS",
+        "value": "0.005"
+      }
+    },
+    "mon3-desc": {
+      "type": "Text",
+      "props": {
+        "text": "No client connection timeouts in kamal-proxy ≤0.10.1 → DoS via slow/idle connections.",
+        "variant": "body"
+      }
+    },
+    "mon3-status": {
+      "type": "Alert",
+      "props": {
+        "message": "No fix yet",
+        "type": "warning"
+      }
+    },
+    "mon3-action": {
+      "type": "Text",
+      "props": {
+        "text": "→ track GHSA-g8jf-9mcc-x4f2; add upstream timeouts as interim; watch for kamal-proxy 0.10.2+.",
+        "variant": "muted"
+      }
+    }
+  }
+}
